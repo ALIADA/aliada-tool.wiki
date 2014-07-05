@@ -1,3 +1,6 @@
 * Introduction
 * Architecture
-* Modules 
+* User Guide
+** Web Admin 
+* Developer Guide
+** Modules
