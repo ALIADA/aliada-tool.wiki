@@ -3,5 +3,8 @@
 #### [User Guide](User_Guide)
 #### [Developer Guide](Dev_Guide)
 #### [Modules](Modules)
+##### [Links Discovery] (Links_Discovery)
+###### [REST Interface] (Links_Discovery_REST_Interface) 
+##### [Linked Data Server] (Linked_Data_server)
 #### [RoadMap](RoadMap)
 #### [Links](Links)
