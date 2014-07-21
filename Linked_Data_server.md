@@ -47,36 +47,19 @@ This table contains the following fields grouped by configuration parameters fie
     * graph: the URI of the dataset graph of Aliada.
     * dataset_base: the URI prefix of all resources URIs in the dataset.
     * isql_command_path: full path to the ISQL command.
-    * isql_commands_file: full path of the ISQl commands file to execute.
-    * isql_commands_file_default: full path of the ISQl commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used.
+    * isql_commands_file: full path of the ISQL commands file to execute.
+    * isql_commands_file_default: full path of the ISQL commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used.
 <BR>
 * State fields:
     * start_date
     * end_date
 
 # Configuration file
-The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dataset must be discovered. Here is an example of the content of such file:
+The Linked Data Server module uses an ISQL commands file that contains the ISQL commands to create the URL rewrite rules. There are two ISQL command files:
+* One is the default one of Aliada, that creates two rewrite rules:
+    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
+    + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
+* The other is the specific one for that dataset, that creates two rewrite rules:
+    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
+    + Another one for rendering the content of the resource in the same HTML format as the library and/or collection management system does. For example, the corresponding OPAC page of Artium.
 
-
-linking.name.1=LIDO_DBpedia
-<BR>
-linking.file.1=/home/aliada/SILK/config_files/aliada_lido_dbpedia_config.xml
-<BR>
-linking.ds.1=LIDO_ds
-<BR>
-linking.numthreads.1=8
-<BR>
-linking.name.2=LIDO_Geonames
-<BR>
-linking.reload.1=true
-<BR>
-linking.file.2=/home/aliada/SILK/config_files/aliada_lido_geonames_names_config.xml
-<BR>
-linking.ds.2=LIDO_ds
-
-This file contains the following fields:
-* linking.name.# : the name of the subjob to discover the links.
-* linking.file.# : the name of the configuration file for SILK. This file will contain all the information needed by SILK, except the input dataset of ALIADA from where to discover the links, and the name of the output file where to save the triples of the generated links. These missing fields will be written by the Links Discovery job instance.
-* linking.ds.# : the name of the `<DataSource>` field in the configuration file of SILK where to place the missing information regarding the input dataset of ALIADA from where to discover the links.
-* linking.numthreads.#: the number of threads to pass as input parameter to SILK. If omitted, it will be 1.
-* linking.reload.#: true/false. It will be used as input parameter to SILK. If omitted, it will be true.
