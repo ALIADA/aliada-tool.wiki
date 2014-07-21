@@ -57,11 +57,11 @@ This table contains the following fields grouped by configuration parameters fie
     * output_login: the login of SPARQL endpoint indicated by the output_uri field.
     * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
     * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
-    * config_file
-    * rdf_sink_folder
-    * rdf_sink_login
-    * rdf_sink_password
-    * tmp_dir`  VARCHAR
+    * config_file: the path to the file which contains the configuration files and parameters to be used to configure the SILK processes to be executed by the subjob instances created by this job.
+    * rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store, where to upload the files containing the triples of the generated links.
+    * rdf_sink_login: the login of the RDF Sink folder.
+    * rdf_sink_password: the password of the RDF Sink folder.
+    * tmp_dir:
     * client_app_bin_dir
 * State fields:
     * start_date
