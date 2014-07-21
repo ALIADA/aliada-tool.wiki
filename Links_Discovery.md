@@ -86,3 +86,22 @@ This table contains the following fields grouped by configuration parameters fie
     * num_links: the number of links generated.
     * start_date
     * end_date
+
+# Configuration file
+The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dadaset must be discovered. Here is an example of the content of such file:
+
+linking.name.1=LIDO_DBpedia
+linking.file.1=/home/aliada/SILK/config_files/aliada_lido_dbpedia_config.xml
+linking.ds.1=LIDO_ds
+linking.numthreads.1=8
+linking.name.2=LIDO_Geonames
+linking.reload.1=true
+linking.file.2=/home/aliada/SILK/config_files/aliada_lido_geonames_names_config.xml
+linking.ds.2=LIDO_ds
+
+This file contains the following fields:
+* linking.name.# : the name of the subjob to discover the links.
+* linking.file.# : the name of the configuration file for SILK. This file will contain all the information needed by SILK, except the input dataset of ALIADA from where to discover the links, and the name of the output file where to save the triples of the generated links. These missing fields will be written by the Links Discovery job instance.
+* linking.ds.# : the name of the `<DataSource>` field in the configuration file of SILK where to place the missing information regarding the input dataset of ALIADA from where to discover the links.
+* linking.numthreads.#: the number of threads to pass as input parameter to SILK. If omitted, it will be 1.
+* linking.reload.#: true/false. It will be used as input parameter to SILK. If omitted, it will be true.
