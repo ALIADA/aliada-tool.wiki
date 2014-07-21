@@ -26,7 +26,7 @@ The services will return an XML or JSON structure with the following information
     * idle: the job hasn´t started yet. That is, the DDBB table row exists, but the job creation REST service hasn´t been invoked yet.
     * running : the job is still running.
     * finished : the job has finished.
-<br><br>
+
 Here is an example in JSON format:<br>
 {<br>
     "endDate":"2014-07-09T10:33:43","id":1,"startDate":"2014-07-10T10:33:08","status":"finished"<br>
