@@ -3,7 +3,7 @@ The Links Discovery module programs several processes with the LINUX crontab uti
 <BR>
 The Links Discovery module programs these processes to be executed at one hour intervals. These processes will search for the links of the Aliada dataset with other datasets in the Open Linked Data Cloud, such as DBpedia, Geonames, etc. There will be one process programmed for each dataset in the Open linked Data Cloud to link with.
 <BR>
-The `links-discovery-task-runner.sh` shell script and the `eu.aliada.linksDiscovery.impl.LinkingProcess` are in the `aliada-links-discovery-application-client` software module.
+The `links-discovery-task-runner.sh` shell script and the `eu.aliada.linksDiscovery.impl.LinkingProcess` Java class are in the `aliada-links-discovery-application-client` software module.
 
 # REST Interface
 The Links Discovery module provides a RESTful interface. It offers the following services:
