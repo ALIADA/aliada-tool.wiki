@@ -73,16 +73,16 @@ This table contains the following fields grouped by configuration parameters fie
 * job_id
 * subjob_id
 * Configuration fields:
-    * name: the name of the subjob.
+    * name: the name of the subjob. This field is for descriptive purposes.
     * config_file: the whole path of the configuration file for SILK.
     * num_threads: the number of threads to be passed as input parameter to SILK.
     * reload: the flag (true-false) to be passed as input parameter to SILK.
     * rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store, where to upload the files containing the triples of the generated links.
     * rdf_sink_login: the login of the RDF Sink folder.
     * rdf_sink_password: the password of the RDF Sink folder.
-    * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to generate the subjobs configuration files and to save the files containing the triples of the generated links.
+    * tmp_dir: the name of the temporary folder. This field is not used by now.
 <BR>
  * State fields:
-    * num_links: number of links generated.
+    * num_links: the number of links generated.
     * start_date
     * end_date
