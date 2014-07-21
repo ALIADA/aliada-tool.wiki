@@ -20,7 +20,7 @@ The Links Discovery module provides a RESTful interface. It offers the following
     + URL: http://\<host\>:\<port\>/links-discovery/job/\<job identifier\>
 
 Once the Links Discovery module receives any of these service invocations, it reads the input parameters of the job from table `aliada`.`linksdiscovery_job_instances` of a relational DDBB. The parameters to connect to this DDBB are obtained from the "context.xml" file of the Links Discovery module.
-The service will return an XML or JSON structure with the following information:
+The services will return an XML or JSON structure with the following information:
 * id: the job identifier.
 * startDate: the starting date of the job.
 * endDate: the end date of the job.
