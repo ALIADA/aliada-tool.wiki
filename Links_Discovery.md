@@ -40,3 +40,4 @@ Here is an example in JSON format:<br>
     ]<br>
     ,"endDate":"2014-07-09T10:33:43","id":1,"numLinks":2,"startDate":"2014-07-10T10:33:08","status":"finished"}<br>
 
+# Relational DDBB tables used
