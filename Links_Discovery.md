@@ -58,18 +58,21 @@ This table contains the following fields grouped by configuration parameters fie
 * job_id
 * Configuration fields:
     * input_uri: the URI of the SPARQL endpoint of Aliada.
-    * input_login: the login of SPARQL endpoint indicated by the input_uri field.
+    * input_login: the login of the SPARQL endpoint indicated by the input_uri field.
     * input_password: the password of the SPARQL endpoint indicated by the input_uri field.
     * input_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the input_uri field.
     * output_uri: the URI of the SPARQL endpoint where to store the generated links of Aliada. This field will have the same value as the input_uri field.
-    * output_login: the login of SPARQL endpoint indicated by the output_uri field.
+    * output_login: the login of the SPARQL endpoint indicated by the output_uri field.
     * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
     * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
     * config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
     * rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store, where to upload the files containing the triples of the generated links.
     * rdf_sink_login: the login of the RDF Sink folder.
     * rdf_sink_password: the password of the RDF Sink folder.
-    * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to generate the subjobs configuration files and to save the files containing the triples of the generated links.
+    * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to:
+        * to generate the subjob configuration file containing the parameters to connect to the relational DDBB
+        * to generate the SILK configuration file.
+        * to save the file containing the triples of the generated links.
     * client_app_bin_dir: the name of the folder where the `links-discovery-task-runner.sh` shell script has been installed. This script executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes the SILK library functions to discover new links. This path is used to introduce the whole path of the script in the crontab of LINUX. The Links Discovery module programs several processes with the crontab to execute SILK at one hour intervals to search for the links of the Aliada dataset with DBpedia, Geonames, etc.
 <BR>
 * State fields:
