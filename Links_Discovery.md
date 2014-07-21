@@ -42,5 +42,5 @@ Here is an example in JSON format:<br>
 
 # Relational DDBB tables used
 The Links Discovery module uses two tables:
-* Table `aliada`.`linksdiscovery_job_instances`. This tables is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DDBB, that is the IU module. The state related fields are set by the job itself.
+* Table `aliada`.`linksdiscovery_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DDBB, that is the IU module. The state related fields are set by the job itself.
 * Table `aliada`.`linksdiscovery_subjob_instances`. This table is used for saving the configuration parameters and the state of each subjob instance created by the corresponding job instance.  The configuration parameters are set by the module that creates the subjob instance in the DDBB, that is the Links Discovery module. The state related fields are set by the subjob itself.
