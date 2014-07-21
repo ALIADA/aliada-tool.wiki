@@ -64,7 +64,7 @@ This table contains the following fields grouped by configuration parameters fie
     * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to generate the subjobs configuration files and to save the files containing the triples of the generated links.
     * client_app_bin_dir: the name of the folder where the `links-discovery-task-runner.sh` shell script has been installed. This script executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes the SILK library functions to discover new links. This path is used to introduce the whole path of the script in the crontab of LINUX. The Links Discovery module programs several processes with the crontab to execute SILK at one hour intervals to search for the links of the Aliada dataset with DBpedia, Geonames, etc.
 <BR>
- * State fields:
+* State fields:
     * start_date
     * end_date
 
@@ -82,7 +82,7 @@ This table contains the following fields grouped by configuration parameters fie
     * rdf_sink_password: the password of the RDF Sink folder.
     * tmp_dir: the name of the temporary folder. This field is not used by now.
 <BR>
- * State fields:
+* State fields:
     * num_links: the number of links generated.
     * start_date
     * end_date
