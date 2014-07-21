@@ -49,14 +49,14 @@ The Links Discovery module uses two tables:
 This table contains the following fields grouped by configuration parameters fields and state related fields:
 * job_id
 * Configuration fields:
-    * input_uri
-    * input_login
-    * input_password
-    * input_graph
-    * output_uri
-    * output_login
-    * output_password
-    * output_graph
+    * input_uri: the URI of the SPARQL endpoint of Aliada.
+    * input_login: the login of SPARQL endpoint indicated by the input_uri field.
+    * input_password: the password of the SPARQL endpoint indicated by the input_uri field.
+    * input_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the input_uri field.
+    * output_uri: the URI of the PARQL endpoint where to store the generated links of Aliada. This field will have the same value as the input_uri field.
+    * output_login: the login of SPARQL endpoint indicated by the output_uri field.
+    * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
+    * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
     * config_file
     * rdf_sink_folder
     * rdf_sink_login
