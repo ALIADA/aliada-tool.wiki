@@ -1,3 +1,7 @@
+# Introduction
+The Links Discovery module programs several processes with the LINUX crontab utility. Each of these processes is the `links-discovery-task-runner.sh` shell script that executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes the SILK library functions to discover new links. The Links Discovery module programs these processes to be executed at one hour intervals. These processes will search for the links of the Aliada dataset with other datasets in the Open Linked Data Cloud, such as DBpedia, Geonames, etc. There will be one process programmed for each dataset in the Open linked Data Cloud to link with.
+The `links-discovery-task-runner.sh` shell script and the `eu.aliada.linksDiscovery.impl.LinkingProcess` are in the `aliada-links-discovery-application-client`software module.
+
 # REST Interface
 The Links Discovery module provides a RESTful interface. It offers the following services:
 
@@ -89,6 +93,7 @@ This table contains the following fields grouped by configuration parameters fie
 
 # Configuration file
 The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dataset must be discovered. Here is an example of the content of such file:
+
 
 linking.name.1=LIDO_DBpedia
 <BR>
