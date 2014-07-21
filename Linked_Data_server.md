@@ -61,7 +61,7 @@ The Linked Data Server module uses an ISQL commands file that contains the ISQL 
     + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
 * The other is the specific one for that dataset, that creates two rewrite rules:
     + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
-    + Another one for rendering the content of the resource in the same HTML format as the library and/or collection management system does. For example, the corresponding OPAC page of Artium.
+    + Another one for rendering the content of the resource in the same HTML format as the library and/or collection management system does. For example, the corresponding OPAC page of Artium. For composing a new rule of this kind, "regexp" must be known, as the rule is written following the same phylosophy than regexp.
 
 In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" of Aliada´s code the following ISQL command files can be found:
 * isql_id_rewrite_rules_html_default.sql : This file contains the RDF rewrite rule and the default rewrite rule for HTML.
