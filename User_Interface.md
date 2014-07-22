@@ -32,11 +32,55 @@ In this module, the end-user configure the different settings to work with the A
 * user_role_code
 
 ## Table aliada.organisation
+* organisation_name
+* organisation_path
+* organisation_uri_domain
+* organisation_uri_resource
+* organisation_logo
+* organisation_catalog_url
 
 ## Table aliada.organisation_data_server_configuration
+* organisation_name
+* linking_config_file
+* tmp_dir
+* linking_client_app_bin_dir
+* sparql_endpoint_uri
+* sparql_endpoint_login
+* sparql_endpoint _password
+* graph_uri
+* rdf_sink_folder
+* rdf_sink_login 
+* rdf_sink_password
+* store_ip
+* store_sql_port
+* sql_login
+* sql_password
+* dataset_base
+* isql_command_path
+* isql_commands_file
+* isql_commands_file_default
+
 ## Table aliada.profile
+* profile_id
+* profile_name
+* profile_type_code
+* profile_description
+* metadata_scheme_code
+* file_type_code
+* file_format_code
+* character_set_code
+
 ## Table aliada.template
+* template_id
+* template_name
+* template_description
+
 ## Table aliada.xml_tag
+* xml_tag_id
+* xml_tag_mandatory
+* xml_tag_description
+* xml_tag_type_code
+
 ## Table aliada.template_xml_tag 
 ## Table aliada.t_character_set
 ## Table aliada.t_external_dataset
