@@ -167,6 +167,7 @@ triples-throughput | Triples production throughput in terms of triples / sec.
 ## Module Configuration
 
 ## JMX
+RDFizer internally relies on JMX for managing and monitoring domain objects and their lifecycle. At the time of writing two main MBeans types are available on the module. The first is the MBean associated with the RDFizer itself, the second is a transient entity created for each job. This latter registers, while the job is in progress, record and triples stats / throughput.  
 
 ## Extension points
 
