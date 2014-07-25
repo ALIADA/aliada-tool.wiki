@@ -2,7 +2,6 @@
 #### [Architecture](Architecture)
 #### [User Guide](User_Guide)
 #### [Developer Guide](Dev_Guide)
-#### [Modules](Modules)
 ###### [User interface] (User_Interface)
 ###### [RDFizer] (RDFizer)
 ###### [Links Discovery] (Links_Discovery)
