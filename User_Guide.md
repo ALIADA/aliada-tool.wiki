@@ -7,7 +7,6 @@ The following section will guide you through the installation steps of each modu
 The following software is assumed as available on the target machine. At the end of this page you can find a set of download links.
 
 * JDK 7 
-* Apache Maven (3.1.x): this is needed only if you want to build modules on your own.
 * MySQL 5.5.x: this is not a strict requirement since we are using JDBC and plain standard SQL. However, provided DDL scripts have been tested on MySQL so in case there's a bit of work to do for other databases;
 * Virtuoso Open-Source Edition v7.1
 * Apache Tomcat 6.x or 7.x: as with the database, this is not a strict requirement because ALIADA modules are plain and standard JEE 6 modules. That means you could use your favourite Servlet Engine or Application Server (compliant with that specs level). However this guide will refer to Apache Tomcat.  
@@ -44,12 +43,26 @@ RDFizer needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet
 		maxActive="2"
 		maxIdle="2"/> 
 
+##### Data directories
+RDFizer needs a couple of work directories where datafiles will be placed and moved. 
 
+* /var/data/pipeline/input/marcxml: MARCXML datafiles working directory;
+* /var/data/pipeline/input/lido: LIDO datafiles working directory;
+
+The user who is running RDFIzer is supposed to have all permissions on those folders.
+
+##### Deployment
+The RDFizer is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
+First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
+On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
+
+     ...
+     08:37:32,167 INFO  [ApplicationLifecycleListener] <RDF-IZER-00001> : RDF-izer is starting...    
+     08:37:32,168 INFO  [ApplicationLifecycleListener] <RDF-IZER-00010> : RDF-izer open for e-business.    
 
 ### Download links
 
 * JDK 7: http://java.com/en/download
-* Apache Maven: http://maven.apache.org
 * MySQL 5.5.x: http://dev.mysql.com/downloads/mysql
 * Virtuoso Open-Source Edition: http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main
 * Apache Tomcat: http://tomcat.apache.org
