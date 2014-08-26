@@ -63,7 +63,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 #### Links Discovery
 
 ##### Datasource
-Links Discovery needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
+The Links Discovery module needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
 
         <Resource 
 		name="**jdbc/aliada**"
@@ -100,6 +100,30 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      14:24:53,140 INFO  [LinksDiscovery] <LinksDiscovery-00030> : LinksDiscovery programming is starting.  
      14:24:53,171 INFO  [LinksDiscovery] <LinksDiscovery-00035> : Get linking processes config files.
      14:24:53,218 INFO  [LinksDiscovery] <LinksDiscovery-00036> : Creating crontab file.    
+
+#### Linked Data Server
+
+##### Datasource
+The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
+
+        <Resource 
+		name="**jdbc/aliada**"
+		auth="Container"
+		type="javax.sql.DataSource"
+		username="USERNAME HERE" password="PASSWORD HERE"
+		driverClassName="com.mysql.jdbc.Driver"
+		url="jdbc:mysql://HOST:PORT/aliada"
+		maxActive="2"
+		maxIdle="2"/> 
+
+##### Deployment
+The Linked Data Server module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
+First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
+On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
+
+     ...
+     14:24:53,140 INFO  [LinkedDataServer] <LinkedDataServer-00030> : LinkedDataServer programming is starting.  
+     14:24:53,171 INFO  [LinkedDataServer] <LinkedDataServer-00036> : Getting ISQL commands file.
 
 ### Download links
 
