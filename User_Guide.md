@@ -94,12 +94,10 @@ The user who is running the Links Discovery module is supposed to have all permi
 ##### Deployment
 The Links Discovery module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
-On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
+On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following message:
 
      ...
-     14:24:53,140 INFO  [LinksDiscovery] <LinksDiscovery-00030> : LinksDiscovery programming is starting.  
-     14:24:53,171 INFO  [LinksDiscovery] <LinksDiscovery-00035> : Get linking processes config files.
-     14:24:53,218 INFO  [LinksDiscovery] <LinksDiscovery-00036> : Creating crontab file.    
+     14:24:53,140 INFO  [ApplicationLifecycleListener] <LinksDiscovery-00001> : LinksDiscovery is starting...  
 
 #### Linked Data Server
 
@@ -122,8 +120,7 @@ First, download the war from [here](#) (link is not working because at time of w
 On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
 
      ...
-     14:24:53,140 INFO  [LinkedDataServer] <LinkedDataServer-00030> : LinkedDataServer programming is starting.  
-     14:24:53,171 INFO  [LinkedDataServer] <LinkedDataServer-00036> : Getting ISQL commands file.
+     14:24:53,140 INFO  [ApplicationLifecycleListener] <LinkedDataServer-00001> : LinkedDataServer is starting...  
 
 ### Download links
 
