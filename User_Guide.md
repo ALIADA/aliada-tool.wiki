@@ -28,6 +28,35 @@ At the end you will have required tables for each module.
 ### Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
+#### User Interface
+
+##### Datasource
+User Interface needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
+
+        <Resource 
+		name="**jdbc/aliada**"
+		auth="Container"
+		type="javax.sql.DataSource"
+		username="USERNAME HERE" password="PASSWORD HERE"
+		driverClassName="com.mysql.jdbc.Driver"
+		url="jdbc:mysql://HOST:PORT/aliada"
+		maxActive="2"
+		maxIdle="2"/> 
+
+##### Data directories
+User Interface needs a directory where the file will be imported. This path is defined by de user of application. 
+
+The user who is running User Interface is supposed to have all permissions on this folder.
+
+##### Deployment
+The User Interface is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
+First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
+On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
+
+     ...
+     12:47:45,229 INFO  [LogonInterceptor] <UserInterface-00001> : User Interface is starting...
+     12:47:45,229 INFO  [LogonInterceptor] <UserInterface-00003> : Intializing LogonInterceptor.
+
 #### RDFizer
 
 ##### Datasource
