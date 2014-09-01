@@ -192,9 +192,9 @@ As a general note, each script has a number as prefix: that indicates the execut
 
 ## Links and references 
 [1] https://github.com/ALIADA/aliada-tool/blob/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.xml  
-[2] https://github.com/ALIADA/aliada-tool/blob/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.rdf  
+[2] https://github.com/ALIADA/aliada-tool/blob/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.rdf   
 [3] http://erlangen-crm.org/efrbroo/  
-[4] http://www.loc.gov/cds/downloads/FRBR.PDF  
-[5] http://camel.apache.org  
-[6] http://www.cidoc-crm.org/
+[4] http://www.loc.gov/cds/downloads/FRBR.PDF   
+[5] http://camel.apache.org     
+[6] http://www.cidoc-crm.org/     
 [7] http://en.wikipedia.org/wiki/Representational_state_transfer
