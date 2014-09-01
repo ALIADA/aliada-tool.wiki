@@ -31,6 +31,7 @@ At the end of the entity detection process, for each detected entity, the system
 The conversion pipeline is composed by several steps, each of them tries to execute a little piece of the overall translation job.
 ### Input data validation 
 The input data must be available on a file, and that file needs to be checked in order to make sure a set of formal preconditions are met. Specifically, the file must exists and must have read and write permissions (the system will need to move the file during the conversion process). 
+In addition, once invoked (with an identifier), the _newJob_ service will look for a database row in _rdfizer_job_instances_ table. That row is supposed to contain all information needed for a proper  translation.   
 
 ### Records count
 The incoming stream needs to be "sized". This is not strictly important for the conversion itself but for monitoring, in order to communicate and understand the progress percentage of the overall job.
@@ -148,7 +149,7 @@ running | A value of true means that the job is still running. Although similar,
 format | The format associated with the job.
 total-records-count | The total number of records beloging to the job.
 processed-records-count | The total number of records of this job that have been processed.
-output-statements-count | the total number of statements emitted by this job.
+output-statements-count | The total number of statements emitted by this job.
 records-throughput | Record processing throughput in terms of records / sec.
 triples-throughput | Triples production throughput in terms of triples / sec.
 
@@ -157,13 +158,31 @@ triples-throughput | Triples production throughput in terms of triples / sec.
 ## JMX
 RDFizer internally relies on JMX for managing and monitoring domain objects and their lifecycle. At the time of writing two main MBeans types are available on the module. The first is the MBean associated with the RDFizer itself, the second is a transient entity created for each job. This latter registers, while the job is in progress, record and triples stats / throughput.  
 
-## Extension points
-
 ## Database tables 
 RDFizer needs an RDBMS to store job data. Specifically, it expects 2 tables: 
 
 * _rdfizer_job_instances_: each row contains all configuration data for a specific job instance;
-* _rdf_job_stats_: once a job is completed, useful stats are collected in this table. Prior to that, runtime stats about a given job are available using JMX. Note that this is an internal detail because the "GetJob" REST service will provide the necessary abstraction (i.e. if the job is completed then stats coming from table, if it isn't then the MBean will provide those information).
+
+Attribute | Description
+----|----
+id | The job identifier.
+datafile | The datafile associated with this job instance
+format | The format associated with the job. Valid values at the moment are lido / marcxml
+namespace | The prefix that will be used when generating URIs (i.e. the owning istitution namespace)
+graph_name | The name (i.e. URI) of the graph that will be associated with the job. 
+aliada_ontology | The URI of the Aliada ontology used in the translation.
+start_date | Job start date.
+end_date | Job end date.
+
+* _rdf_job_stats_: once a job is completed, useful stats are collected in this table. Prior to that, runtime stats about a given job are available using JMX. Note that this is an internal detail because the "GetJob" REST service will provide the necessary abstraction (i.e. if the job is completed then stats coming from table, if it isn't then the MBean will provide those information).    
+
+Attribute | Description
+----|----
+job_id | The job identifier.
+total_records_count | The total number of records beloging to the job.
+total_triples_produced | The total number of statements emitted by this job.
+records_throughput | Record processing throughput in terms of records / sec.
+triples_throughput | Triples production throughput in terms of triples / sec.
 
 You can find the DDL of those 2 tables under the project (beside all other needed DDL) in the following path:
 
