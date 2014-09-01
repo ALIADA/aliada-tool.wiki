@@ -172,9 +172,8 @@ namespace | The prefix that will be used when generating URIs (i.e. the owning i
 graph_name | The name (i.e. URI) of the graph that will be associated with the job. 
 aliada_ontology | The URI of the Aliada ontology used in the translation.
 sparql_endpoint_uri | The URL of the SPARQL endpoint where triples will be inserted.
-sparql_endpoint_login | The user that will be used in RDFStore connections.
-sparql_endpoint_password | The password that will be used in RDFStore connections.
-
+sparql_endpoint_login | The user that will be used in RDFStore connections.   
+sparql_endpoint_password | The password that will be used in RDFStore connections.    
 start_date | Job start date.
 end_date | Job end date.
 
