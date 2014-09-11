@@ -2,7 +2,7 @@
 
 ALIADA (Ally in Spanish, female genre) will automatize the publication in the Linked Open Data cloud of datasets hosted by different Library or Collection Management Software.
 
-ALIADA will support the whole life cycle of reuse of multilingual open data from public bodies, initially the museums and libraries involved in the consortium, providing a usable and open source tool that automatize the seleccion, publication and linking of datasets in the Linked Data Cloud by the ALIADA users: IT staff, documentalist, curators and librarians in institutions that own datasets managed by libray and/or museum management software.
+ALIADA will support the whole life cycle of reuse of multilingual open data from public bodies, initially the museums and libraries involved in the consortium, providing a usable and open source tool that automatize the selection, publication and linking of datasets in the Linked Data Cloud by the ALIADA users: IT staff, documentalist, curators and librarians in institutions that own datasets managed by library and/or museum management software.
 
 ALIADA will be an open source plugin for the library or collection management software, initially for the ones developed by the SMEs in the consortium and already installed in the public bodies. Usability in ALIADA solution will be a key aspect, as the final users will have little or no experience in Linked Data technologies and processes.
 
