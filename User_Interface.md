@@ -143,29 +143,73 @@ This table contains the following fields:
 * xml_tag_type_description: the xml tag type description.
 
 # Screenshots
-The user must logon into the ALIADA's tool through this screen
+## Login page
+This is the starting page of ALIADA. To access to the ALIADA tool it's necessary a correct username and password. Also there will be the option to chose the language, using the flags at the bottom of the page. 
 ![Logon](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logon.png)
 
-Then, the user could select the different actions to interact with ALIADA.
+## Welcome page 
+This is the welcome page that is displayed after access correctly to ALIADA. It shows the different tasks that ALIADA can do.
 ![Welcome](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/welcome.png)
 
-The first time, the user must configure the settings of his institution.
+## Institution configuration
+This page gives the option to change the configuration of the institution as: the place where the fields that will be uploaded will be located, the logo of the institution... When the user has made the changes, he has to click the save button to take effect the changes. If the changes are done well, it will display a changes apply message, otherwise it will show an error message. At the bottom it’s the users’ button to access to the users’ page. 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
-Also, the user could administrate the different users' accounts.
+## Users' page
+This page allows managing users: adding, editing or deleting them.
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/users.png)
 
-Once configured everything, we started with the import file. First, the user select the XML file and the profile to realize the conversion.
+### Add User
+To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally,  click the add button. If any value is wrong it will display an error message.
+![Add user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersAdd.png)
+
+### Edit User
+To edit a user the ALIADA user must select a user from the list and then click the edit button. After that the user must do the changes and click the edit button.
+![Edit user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersEdit.png)
+
+### Delete user
+To delete a user the ALIADA user must select a user from the list and click the delete button.
+
+## File importation
+This page imports and validates the file that will be used in the process. These fields are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. After importation, ALIADA will provide a message with the information of the process. Also, there is another button to guide you to the profile management page.
 ![Import file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
-This is the screen to view the list of the profiles.
+## Profiles management
+This pages functionality is very similar to the users’ page it allows to add, edit and delete profiles. These profiles will be used in the file importation.
 ![Profile list](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profileList.png)
 
-It is the screen to configure a profile to do the conversion.
+### Add profile
+To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
 ![Profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profile.png)
 
-In this screen, the user could view the different datasets for linking, start this process or consult the status.
-![Linking](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
+### Edit profile
+To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
 
-This is the screen of the link discoverer status.
-![Linking status](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatus.png)
+### Delete profile
+To delete a profile the user must select a profile from the list and click the delete button.
+
+## Conversion to RDF
+This page does the conversion to RDF of the records of the imported file. This step comes after the file is imported in file importation, if there isn’t any file imported there is nothing to convert. This conversion can be different depending on the template selected. To go to the management of the templates the user can click the templates button. Once the necessary template is selected the user can click the RDF-ize button to start the conversion.
+![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
+
+After, that it will show a check button, to check the status of the conversion. 
+![Conversion to check](![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png))
+
+## Template management
+This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
+![Templates management](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templates.png)
+
+## Check conversion
+In this section it’s possible to see the information of the conversion process. 
+![Check conversion](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/checkRDF.png)
+
+## Link discovery
+The next step in the application is to look for links in datasets as: DBpedia, Geonames, Freebase, BNB, BNE, Europeana, NSZL and MARC Codes List. To start the discovery job the user should click the link button. Then, it will show the check button to get the discovery information.
+![Linking page](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
+
+## Link discovery information
+This page shows the information of the discovery process. It includes the number of links generated and how much generates each dataset. Also, it shows the status of the process which can be:
+* Idle: the process hasn´t started yet.
+* Running: the process is still running.
+* Finished: the process has finished.
+
