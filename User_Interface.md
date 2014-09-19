@@ -156,7 +156,7 @@ This page gives the option to change the configuration of the institution as: th
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ## Users' page
-This page allows managing users: adding, editing or deleting them.
+This page allows to manage the users: [adding](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#add-user), [editing](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#edit-user) or [deleting](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#delete-user) them.
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/users.png)
 
 ### Add User
@@ -171,11 +171,11 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button.
 
 ## File importation
-This page imports and validates the file that will be used in the process. These fields are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. After importation, ALIADA will provide a message with the information of the process. Also, there is another button to guide you to the profile management page.
+This page imports and validates the file that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. After importation, ALIADA will provide a message with the information of the process. Also, there is another button to guide you to the [profile management page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#profiles-management).
 ![Import file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
 ## Profiles management
-This pages functionality is very similar to the users’ page it allows to add, edit and delete profiles. These profiles will be used in the file importation.
+This page functionality is very similar to the [users' page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#users-page), it allows to [add](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#add-profile), [edit](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#edit-profile) and [delete](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#delete-profile) profiles. These profiles will be used in the [file importation](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#file-importation).
 ![Profile list](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profileList.png)
 
 ### Add profile
@@ -189,14 +189,14 @@ To edit a profile the user must select a profile from the list and then click th
 To delete a profile the user must select a profile from the list and click the delete button.
 
 ## Conversion to RDF
-This page does the conversion to RDF of the records of the imported file. This step comes after the file is imported in file importation, if there isn’t any file imported there is nothing to convert. This conversion can be different depending on the template selected. To go to the management of the templates the user can click the templates button. Once the necessary template is selected the user can click the RDF-ize button to start the conversion.
+This page does the conversion to RDF of the records of the imported file. This step comes after the file has been imported in file importation, if there isn’t any file imported there is nothing to convert. This conversion can be different depending on the template selected. To go to [the management of the templates](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#template-management) the user can click the templates button. Once the necessary template is selected the user can click the RDF-ize button to start the conversion.
 ![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
 
-After, that it will show a check button, to check the status of the conversion. 
-![Conversion to check](![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png))
+After, that it will show a check button, to [check the status of the conversion](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#check-conversion). 
+![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png)
 
 ## Template management
-This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
+This pages functionality is very similar to the [profile management](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#profiles-management) it allows to add, edit and delete templates. These templates will be used in the [RDF conversion](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#conversion-to-rdf).
 ![Templates management](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templates.png)
 
 ## Check conversion
@@ -212,4 +212,3 @@ This page shows the information of the discovery process. It includes the number
 * Idle: the process hasn´t started yet.
 * Running: the process is still running.
 * Finished: the process has finished.
-
