@@ -152,7 +152,7 @@ This is the welcome page that is displayed after access correctly to ALIADA. It 
 ![Welcome](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/welcome.png)
 
 ## Institution configuration
-This page gives the option to change the configuration of the institution as: the place where the uploaded files will be located, the logo of the institution... When the user has made the changes, he has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the [users' page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#users' page) and a next button to advance to the [file importation page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#file importation). 
+This page gives the option to change the configuration of the institution as: the place where the uploaded files will be located, the logo of the institution... When the user has made the changes, he has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the [users' page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#users-page) and a next button to advance to the [file importation page](https://github.com/ALIADA/aliada-tool/wiki/User_Interface/#file-importation). 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ## Users' page
