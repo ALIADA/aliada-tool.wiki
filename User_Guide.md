@@ -25,7 +25,7 @@ Assuming you have a database user with the right grants, execute, in order the f
 
 At the end you will have required tables for each module.
 
-Initialise `aliada`.`organisation` columns with the following values:
+Initialise `aliada`.`organisation` table columns with the following values:
 
 * aliada_ontology: the URI of ALIADA ontology http://aliada-project.eu/2014/aliada-ontology/ 
 * linking_config_file:  “/home/aliada/links-discovery/config/linksdiscovery.properties”
