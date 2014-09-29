@@ -25,6 +25,29 @@ Assuming you have a database user with the right grants, execute, in order the f
 
 At the end you will have required tables for each module.
 
+Initialise `aliada`.`organisation` columns with the following values:
+
+* aliada_ontology: the URI of ALIADA ontology http://aliada-project.eu/2014/aliada-ontology/ 
+* linking_config_file:  “/home/aliada/links-discovery/config/linksdiscovery.properties”
+* tmp_dir:  “/home/aliada/tmp”
+* linking_client_app_bin_dir: “ /home/aliada/links-discovery/bin/”
+* sparql_endpoint_uri:  “http://localhost:8890/sparql-auth” 
+* sparql_endpoint_login:  SPARQL-AUTH USERNAME
+* sparql_endpoint_password:  SPARQL-AUTH PASSWORD
+* graph_uri:  “http://biblioteca.artium.org” 
+* rdf_sink_folder:  http://localhost:8890/DAV/home/aliada/rdf_sink/
+* rdf_sink_login:  RDF-SINK FOLDER USERNAME
+* rdf_sink_password:  RDF-SINK FOLDER PASSWORD
+* store_ip:  “localhost” 
+* store_sql_port: 1111 
+* sql_login: ISQL USERNAME
+* sql_password:  ISQL PASSWORD
+* dataset_base:  “http://biblioteca.artium.org” 
+* isql_command_path:  “/home/virtuoso/bin/isql”
+* isql_commands_file:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_artium.sql” 
+* isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
+
+
 ### Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
