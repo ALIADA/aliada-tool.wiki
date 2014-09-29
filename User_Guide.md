@@ -149,6 +149,15 @@ The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" 
 		maxActive="2"
 		maxIdle="2"/> 
 
+##### Data directory
+Linked Data Server needs several files to configure Virtuoso for URI dereferencing. These files are the following:
+
+* isql_id_rewrite_rules_html_default.sql file, which contains the default URL rewrite rules for Virtuoso.
+* isql_id_rewrite_rules_html_artium.sql file, which contains the ARTIUM specific URL rewrite rules for Virtuoso.
+* isql_id_rewrite_rules_html_mfab.sql file, which contains the MFAB specific URL rewrite rules for Virtuoso.
+
+The locaton of these files is specified in the `isql_commands_file` and `isql_commands_file_defult` column of the `aliada`.`linkeddataserver_job_instances` DDBB table of the corresponding job.
+
 ##### Deployment
 The Linked Data Server module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
