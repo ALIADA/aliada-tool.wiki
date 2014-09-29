@@ -111,8 +111,14 @@ It also needs to define this datasource parameters as context parameters which w
 	<Parameter name="ddbb.url" value="jdbc:mysql://HOST:PORT/aliada" override="false"/>
 
 ##### Data directory
+Links Discovery needs several files to configure the linking processes. These files are the following:
+
+* linksdiscovery.properties which contains the location of the template files to be used to program the SILK processes. The location of this file is specified in the "config_file" column of the `aliada`.`linksdiscovery_job_instances` DDBB table.
+* aliada_XXXX_config.xml template files to create the SILK configuration files. XXXX stands for the name of the external datasource to link with. Examples of these files are: aliada_dbpedia_config.xml, aliada_europeana_config.xml, etc. The locaton of these files is specified in the linksdiscovery.properties file.
+
 Links Discovery needs a working directory where several files will be created and removed. These files are: 
 
+* linksdiscovery.properties file which contains the location of the SILK configuration files to use to program the SILK processes.
 * crontab file "aliada_links_discovery.cron" for programming the SILK processes;
 * properties files for each subjob created by this module, which contain the parameters to connect to the DDBB.The DDBB will contain the configuration parameters of the corresponding subjob.
 * SILK configuration files;
