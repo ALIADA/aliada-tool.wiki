@@ -48,7 +48,7 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 
 
-### Modules installation
+### Step 2: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
 #### User Interface
