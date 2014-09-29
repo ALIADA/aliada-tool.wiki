@@ -134,6 +134,8 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      ...
      14:24:53,140 INFO  [ApplicationLifecycleListener] <LinksDiscovery-00001> : LinksDiscovery is starting...  
 
+It also consists of a standalone Java application that is invoked from the crontab programmed by the Links Discovery web application. To deploy it, just download the zip from [here](#) (link is not working because at time of writing the first milestone hasn't been reached). Unzip the file and specify the path where the `links-discovery-task-runner.sh` shell script resides in the `client_app_bin_dir` column of the `aliada`.`linksdiscovery_job_instances` DDBB table of the corresponding job.
+
 #### Linked Data Server
 
 ##### Datasource
