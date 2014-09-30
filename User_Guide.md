@@ -21,7 +21,7 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       --------------------------------
       --Install Faceted Browser VAD Package
       --------------------------------
-      vad_install('fct_dav.vad', 0);
+      vad_install('$ARGV[6]/fct_dav.vad', 0);
       --------------------------------
       --Upload Aliada ontology and MARC Codes List
       --------------------------------
