@@ -14,9 +14,9 @@ The following software is assumed as available on the target machine. At the end
 ### Step 1: install and configure Open Link Virtuoso
 After installing Virtuoso Open-Source Edition v7.1, it must be configured executing the following ISQL commands from Virtuoso´s ISQL command interface:
 
-isql localhost:1111 dba dba aliada_config_virtuoso.sql -i VIRTUOSO_DIRS_ALLOWED
+     isql localhost:1111 dba dba aliada_config_virtuoso.sql -i VIRTUOSO_DIRS_ALLOWED
 
-where VIRTUOSO_DIRS_ALLOWED will be a folder name included in the 'DirsAllowed' parameter of 'virtuoso.ini' file, and the aliada_config_virtuoso.sql file content will be:
+where VIRTUOSO_DIRS_ALLOWED will be a folder name included in the `DirsAllowed` parameter of `virtuoso.ini` file, and the `aliada_config_virtuoso.sql` file content will be:
 
       --------------------------------
       --Install Faceted Browser VAD Package
