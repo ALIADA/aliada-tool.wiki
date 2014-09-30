@@ -14,42 +14,42 @@ The following software is assumed as available on the target machine. At the end
 ### Step 1: install and configure Open Link Virtuoso
 After installing Virtuoso Open-Source Edition v7.1, it must be configured executing the following ISQL commands from Virtuoso´s ISQL command interface:
 
---------------------------------
---Install Faceted Browser VAD Package
---------------------------------
-vad_install('fct_dav.vad', 0);
---------------------------------
---Upload Aliada ontology and MARC Codes List
---------------------------------
-delete from db.dba.load_list;
-SPARQL CLEAR GRAPH  <http://aliada-project.eu/2014/aliada-ontology#>; 
-ld_dir ('$ARGV[6]', 'aliada-ontology.owl', 'http://aliada-project.eu/2014/aliada-ontology#');
-ld_dir ('$ARGV[6]', 'languages.rdf', 'http://id.loc.gov/vocabulary/languages');
-ld_dir ('$ARGV[6]', 'countries.rdf', 'http://id.loc.gov/vocabulary/countries');
-ld_dir ('$ARGV[6]', 'gacs.rdf', 'http://id.loc.gov/vocabulary/geographicAreas');
-rdf_loader_run ();
-DB.DBA.RDF_LOAD_RDFXML (http_get ('http://www.w3.org/2002/07/owl.rdf'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
-DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/current/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
-DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/efrbroo/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
---------------------------------
---Create ALIADA user
---------------------------------
-DB.DBA.USER_CREATE ('aliada', 'ALIADA_USER_PASSWORD', vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1, 'HOME', '/DAV/home/aliada/'));
---------------------------------
---Create ALIADA home folder
---------------------------------
-DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/','110100000R', 'aliada','','dav','dav');
---------------------------------
---Create ALIADA RDF sink folder
---------------------------------
-DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/rdf_sink/','110100000R', 'aliada','','aliada', 'ALIADA_USER_PASSWORD');
-DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-graph', 'http://biblioteca.artium.org','aliada', 'ALIADA_USER_PASSWORD');
-DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-sponger', 'on','aliada', 'ALIADA_USER_PASSWORD');
---------------------------------
---Create user aliada_dev for SPARQL_UPDATE point
---------------------------------
-DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
-GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
+      --------------------------------
+      --Install Faceted Browser VAD Package
+      --------------------------------
+      vad_install('fct_dav.vad', 0);
+      --------------------------------
+      --Upload Aliada ontology and MARC Codes List
+      --------------------------------
+      delete from db.dba.load_list;
+      SPARQL CLEAR GRAPH  <http://aliada-project.eu/2014/aliada-ontology#>; 
+      ld_dir ('$ARGV[6]', 'aliada-ontology.owl', 'http://aliada-project.eu/2014/aliada-ontology#');
+      ld_dir ('$ARGV[6]', 'languages.rdf', 'http://id.loc.gov/vocabulary/languages');
+      ld_dir ('$ARGV[6]', 'countries.rdf', 'http://id.loc.gov/vocabulary/countries');
+      ld_dir ('$ARGV[6]', 'gacs.rdf', 'http://id.loc.gov/vocabulary/geographicAreas');
+      rdf_loader_run ();
+      DB.DBA.RDF_LOAD_RDFXML (http_get ('http://www.w3.org/2002/07/owl.rdf'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+      DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/current/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+      DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/efrbroo/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+      --------------------------------
+      --Create ALIADA user
+      --------------------------------
+      DB.DBA.USER_CREATE ('aliada', 'ALIADA_USER_PASSWORD', vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1, 'HOME', '/DAV/home/aliada/'));
+      --------------------------------
+      --Create ALIADA home folder
+      --------------------------------
+      DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/','110100000R', 'aliada','','dav','dav');
+      --------------------------------
+      --Create ALIADA RDF sink folder
+      --------------------------------
+      DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/rdf_sink/','110100000R', 'aliada','','aliada', 'ALIADA_USER_PASSWORD');
+      DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-graph', 'http://biblioteca.artium.org','aliada', 'ALIADA_USER_PASSWORD');
+      DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-sponger', 'on','aliada', 'ALIADA_USER_PASSWORD');
+      --------------------------------
+      --Create user aliada_dev for SPARQL_UPDATE point
+      --------------------------------
+      DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
+      GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
 
 
 
