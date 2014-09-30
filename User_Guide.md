@@ -11,7 +11,49 @@ The following software is assumed as available on the target machine. At the end
 * Virtuoso Open-Source Edition v7.1
 * Apache Tomcat 6.x or 7.x: as with the database, this is not a strict requirement because ALIADA modules are plain and standard JEE 6 modules. That means you could use your favourite Servlet Engine or Application Server (compliant with that specs level). However this guide will refer to Apache Tomcat.  
 
-### Step 1: create database tables
+### Step 1: install and configure Open Link Virtuoso
+After installing Virtuoso Open-Source Edition v7.1, it must be configured executing the following ISQL commands from Virtuoso´s ISQL command interface:
+
+--------------------------------
+--Install Faceted Browser VAD Package
+--------------------------------
+vad_install('fct_dav.vad', 0);
+--------------------------------
+--Upload Aliada ontology and MARC Codes List
+--------------------------------
+delete from db.dba.load_list;
+SPARQL CLEAR GRAPH  <http://aliada-project.eu/2014/aliada-ontology#>; 
+ld_dir ('$ARGV[6]', 'aliada-ontology.owl', 'http://aliada-project.eu/2014/aliada-ontology#');
+ld_dir ('$ARGV[6]', 'languages.rdf', 'http://id.loc.gov/vocabulary/languages');
+ld_dir ('$ARGV[6]', 'countries.rdf', 'http://id.loc.gov/vocabulary/countries');
+ld_dir ('$ARGV[6]', 'gacs.rdf', 'http://id.loc.gov/vocabulary/geographicAreas');
+rdf_loader_run ();
+DB.DBA.RDF_LOAD_RDFXML (http_get ('http://www.w3.org/2002/07/owl.rdf'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/current/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/efrbroo/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
+--------------------------------
+--Create ALIADA user
+--------------------------------
+DB.DBA.USER_CREATE ('aliada', 'ALIADA_USER_PASSWORD', vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1, 'HOME', '/DAV/home/aliada/'));
+--------------------------------
+--Create ALIADA home folder
+--------------------------------
+DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/','110100000R', 'aliada','','dav','dav');
+--------------------------------
+--Create ALIADA RDF sink folder
+--------------------------------
+DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/rdf_sink/','110100000R', 'aliada','','aliada', 'ALIADA_USER_PASSWORD');
+DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-graph', 'http://biblioteca.artium.org','aliada', 'ALIADA_USER_PASSWORD');
+DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-sponger', 'on','aliada', 'ALIADA_USER_PASSWORD');
+--------------------------------
+--Create user aliada_dev for SPARQL_UPDATE point
+--------------------------------
+DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
+GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
+
+
+
+### Step 2: create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
@@ -36,8 +78,8 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * sparql_endpoint_password:  SPARQL-AUTH PASSWORD
 * graph_uri:  “http://biblioteca.artium.org” 
 * rdf_sink_folder:  http://localhost:8890/DAV/home/aliada/rdf_sink/
-* rdf_sink_login:  RDF-SINK FOLDER USERNAME
-* rdf_sink_password:  RDF-SINK FOLDER PASSWORD
+* rdf_sink_login:  "aliada"
+* rdf_sink_password:  ALIADA_USER_PASSWORD
 * store_ip:  “localhost” 
 * store_sql_port: 1111 
 * sql_login: ISQL USERNAME
@@ -48,7 +90,7 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 
 
-### Step 2: Modules installation
+### Step 3: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
 #### User Interface
