@@ -54,8 +54,26 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       --------------------------------
       DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
       GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
-
-
+      --------------------------------
+      --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
+      --------------------------------
+      DB.DBA.VHOST_REMOVE (
+      	 lhost=>'*ini*',
+      	 vhost=>'*ini*',
+      	 lpath=>'/sparql'
+      );
+      DB.DBA.VHOST_DEFINE (
+      	 lhost=>'*ini*',
+      	 vhost=>'*ini*',
+      	 lpath=>'/sparql',
+      	 ppath=>'/!sparql/',
+      	 is_dav=>1,
+      	 def_page=>'',
+      	 vsp_user=>'dba',
+      	 ses_vars=>0,
+      	 opts=>vector ('browse_sheet', '', 'noinherit', 'yes', 'cors', 'http://aliada.scanbit.net:8080 http://localhost:8080', 'cors_restricted', 0),
+      	 is_default_host=>0
+      );
 
 ### Step 2: create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
