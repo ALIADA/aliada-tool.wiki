@@ -36,20 +36,6 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/current/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
       DB.DBA.RDF_LOAD_RDFXML (http_get ('http://erlangen-crm.org/efrbroo/'),'no', 'http://aliada-project.eu/2014/aliada-ontology#');
       --------------------------------
-      --Create ALIADA user
-      --------------------------------
-      DB.DBA.USER_CREATE ('aliada', 'ALIADA_USER_PASSWORD', vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1, 'HOME', '/DAV/home/aliada/'));
-      --------------------------------
-      --Create ALIADA home folder
-      --------------------------------
-      DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/','110100000R', 'aliada','','dav','dav');
-      --------------------------------
-      --Create ALIADA RDF sink folder
-      --------------------------------
-      DB.DBA.DAV_COL_CREATE ('/DAV/home/aliada/rdf_sink/','110100000R', 'aliada','','aliada', 'ALIADA_USER_PASSWORD');
-      DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-graph', 'http://biblioteca.artium.org','aliada', 'ALIADA_USER_PASSWORD');
-      DB.DBA.DAV_PROP_SET ('/DAV/home/aliada/rdf_sink/', 'virt:rdfSink-sponger', 'on','aliada', 'ALIADA_USER_PASSWORD');
-      --------------------------------
       --Create user aliada_dev for SPARQL_UPDATE point
       --------------------------------
       DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
@@ -71,7 +57,7 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       	 def_page=>'',
       	 vsp_user=>'dba',
       	 ses_vars=>0,
-      	 opts=>vector ('browse_sheet', '', 'noinherit', 'yes', 'cors', 'http://aliada.scanbit.net:8080 http://localhost:8080', 'cors_restricted', 0),
+      	 opts=>vector ('browse_sheet', '', 'noinherit', 'yes', 'cors', 'http://aliada.scanbit.net:8080 http://localhost:8080  http://aliada.scanbit.net http://localhost', 'cors_restricted', 0),
       	 is_default_host=>0
       );
 
