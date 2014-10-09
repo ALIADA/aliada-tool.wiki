@@ -85,9 +85,6 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * sparql_endpoint_login:  SPARQL-AUTH USERNAME
 * sparql_endpoint_password:  SPARQL-AUTH PASSWORD
 * graph_uri:  “http://biblioteca.artium.org” 
-* rdf_sink_folder:  http://localhost:8890/DAV/home/aliada/rdf_sink/
-* rdf_sink_login:  "aliada"
-* rdf_sink_password:  ALIADA_USER_PASSWORD
 * store_ip:  “localhost” 
 * store_sql_port: 1111 
 * sql_login: ISQL USERNAME
