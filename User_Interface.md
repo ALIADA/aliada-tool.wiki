@@ -45,9 +45,6 @@ This table contains the following fields:
 * sparql_endpoint_login: the login of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * sparql_endpoint _password: he password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
 * graph_uri: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field.
-* rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store.
-* rdf_sink_login: the login of the RDF Sink folder.
-* rdf_sink_password: the password of the RDF Sink folder.
 * store_ip: IP address of the machine where the RDF store resides.
 * store_sql_port: port of the RDF store for SQL access.
 * sql_login: the login of the SQL access.
