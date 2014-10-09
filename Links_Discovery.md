@@ -66,9 +66,6 @@ This table contains the following fields grouped by configuration parameters fie
     * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
     * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
     * config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
-    * rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store, where to upload the files containing the triples of the generated links.
-    * rdf_sink_login: the login of the RDF Sink folder.
-    * rdf_sink_password: the password of the RDF Sink folder.
     * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to:
         * generate the subjob configuration file containing the parameters to connect to the relational DDBB
         * generate the SILK configuration file.
@@ -88,9 +85,10 @@ This table contains the following fields grouped by configuration parameters fie
     * config_file: the whole path of the configuration file for SILK.
     * num_threads: the number of threads to be passed as input parameter to SILK.
     * reload: the flag (true-false) to be passed as input parameter to SILK.
-    * rdf_sink_folder: the URI of the RDF Sink Folder of the RDF store, where to upload the files containing the triples of the generated links.
-    * rdf_sink_login: the login of the RDF Sink folder.
-    * rdf_sink_password: the password of the RDF Sink folder.
+    * output_uri: the URI of the SPARQL endpoint where to upload the files containing the triples of the generated links.
+    * output_login: the login of the SPARQL endpoint indicated by the output_uri field.
+    * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
+    * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
     * tmp_dir: the name of the temporary folder. This field is not used by now.
 <BR>
 * State fields:
