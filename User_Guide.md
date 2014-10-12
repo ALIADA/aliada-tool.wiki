@@ -82,7 +82,7 @@ and the `aliada_new_organisation.sql` file content will be:
 
       ----------------------------------------------------------------
       --Create virtual paths for /sparql-auth, /describe , /fct 
-      --only if not first organisation
+      --only if not first organisation (virtual host)
       ----------------------------------------------------------------
       DB.DBA.VHOST_REMOVE (
 	       lhost=>'$ARGV[7]',
