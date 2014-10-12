@@ -48,10 +48,10 @@ To create a new virtual host in Virtuoso and its corresponding virtual paths, th
      isql localhost:1111 dba dba aliada_new_organisation.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
 
 where:
-  * GRAPH_NAME will be the name of the graph where to store the converted RDF triples.a folder name included in the `DirsAllowed` parameter of `virtuoso.ini` file;
-  * LHOST will be the address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
-  * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting. 
-  * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed.
+  * GRAPH_NAME will be the name of the graph where to store the converted RDF triples;
+  * LHOST will be the address of the network interface the Virtuoso HTTP server uses to listen and accept connections;
+  * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting;
+  * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed;
 
 and the `aliada_new_organisation.sql` file content will be:
 
@@ -63,20 +63,20 @@ and the `aliada_new_organisation.sql` file content will be:
       --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
       ----------------------------------------------------------------
       DB.DBA.VHOST_REMOVE (
-      	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/sparql'
+      	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql'
       );
       DB.DBA.VHOST_DEFINE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/sparql',
-	 ppath=>'/!sparql/',
-	 is_dav=>1,
-	 vsp_user=>'dba',
-	 ses_vars=>0,
- 	 opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
-	 is_default_host=>0
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql',
+	       ppath=>'/!sparql/',
+	       is_dav=>1,
+	       vsp_user=>'dba',
+	       ses_vars=>0,
+ 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	       is_default_host=>0
       );
 
 
@@ -85,58 +85,58 @@ and the `aliada_new_organisation.sql` file content will be:
       --only if not first organisation
       ----------------------------------------------------------------
       DB.DBA.VHOST_REMOVE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/sparql-auth'
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql-auth'
       );
       DB.DBA.VHOST_DEFINE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/sparql-auth',
-	 ppath=>'/!sparql/',
-	 is_dav=>1,
-	 vsp_user=>'dba',
-	 ses_vars=>0,
-         sec=>'digest',
-         auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
-         realm=>'SPARQL',
- 	 opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
-	 is_default_host=>0
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql-auth',
+	       ppath=>'/!sparql/',
+	       is_dav=>1,
+	       vsp_user=>'dba',
+	       ses_vars=>0,
+               sec=>'digest',
+               auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
+               realm=>'SPARQL',
+ 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	       is_default_host=>0
       );
 
 
       DB.DBA.VHOST_REMOVE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/describe'
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/describe'
       );
       DB.DBA.VHOST_DEFINE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/describe',
-	 ppath=>'/SOAP/Http/EXT_HTTP_PROXY_1',
-	 ses_vars=>0,
-	 soap_user=>'PROXY',
- 	 opts=>vector ('url_rewrite', 'ext_fctabout_http_proxy_rule_list1'),
-	 is_default_host=>0
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/describe',
+	       ppath=>'/SOAP/Http/EXT_HTTP_PROXY_1',
+	       ses_vars=>0,
+	       soap_user=>'PROXY',
+ 	       opts=>vector ('url_rewrite', 'ext_fctabout_http_proxy_rule_list1'),
+	       is_default_host=>0
       );
 
       DB.DBA.VHOST_REMOVE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/fct'
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/fct'
       );
       DB.DBA.VHOST_DEFINE (
-	 lhost=>'$ARGV[7]',
-	 vhost=>'$ARGV[8]',
-	 lpath=>'/fct',
-         is_dav=>1,
-	 ppath=>'/DAV/VAD/fct/',
-	 ses_vars=>0,
-	 vsp_user=>'SPARQL',
-         def_page=>'facet.vsp',
- 	 opts=>vector (),
-	 is_default_host=>0
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/fct',
+               is_dav=>1,
+	       ppath=>'/DAV/VAD/fct/',
+	       ses_vars=>0,
+	       vsp_user=>'SPARQL',
+               def_page=>'facet.vsp',
+ 	       opts=>vector (),
+	       is_default_host=>0
       );
 
 ### Step 3: create database tables
