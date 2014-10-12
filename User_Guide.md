@@ -40,28 +40,106 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       --------------------------------
       DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
       GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
-      --------------------------------
+
+
+### Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
+To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
+
+     isql localhost:1111 dba dba aliada_new_organisation.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
+
+where:
+  * GRAPH_NAME will be the name of the graph where to store the converted RDF triples.a folder name included in the `DirsAllowed` parameter of `virtuoso.ini` file;
+  * LHOST will be the address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+  * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting. 
+  * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed.
+
+and the `aliada_new_organisation.sql` file content will be:
+
+      ----------------------------------------------------------------
+      --Create graph
+      ----------------------------------------------------------------
+      sparql create graph <$ARGV[6]>;
+      ----------------------------------------------------------------
       --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
-      --------------------------------
+      ----------------------------------------------------------------
       DB.DBA.VHOST_REMOVE (
-      	 lhost=>'*ini*',
-      	 vhost=>'*ini*',
-      	 lpath=>'/sparql'
+      	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/sparql'
       );
       DB.DBA.VHOST_DEFINE (
-      	 lhost=>'*ini*',
-      	 vhost=>'*ini*',
-      	 lpath=>'/sparql',
-      	 ppath=>'/!sparql/',
-      	 is_dav=>1,
-      	 def_page=>'',
-      	 vsp_user=>'dba',
-      	 ses_vars=>0,
-      	 opts=>vector ('browse_sheet', '', 'noinherit', 'yes', 'cors', 'http://aliada.scanbit.net:8080 http://localhost:8080  http://aliada.scanbit.net http://localhost', 'cors_restricted', 0),
-      	 is_default_host=>0
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/sparql',
+	 ppath=>'/!sparql/',
+	 is_dav=>1,
+	 vsp_user=>'dba',
+	 ses_vars=>0,
+ 	 opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	 is_default_host=>0
       );
 
-### Step 2: create database tables
+
+      ----------------------------------------------------------------
+      --Create virtual paths for /sparql-auth, /describe , /fct 
+      --only if not first organisation
+      ----------------------------------------------------------------
+      DB.DBA.VHOST_REMOVE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/sparql-auth'
+      );
+      DB.DBA.VHOST_DEFINE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/sparql-auth',
+	 ppath=>'/!sparql/',
+	 is_dav=>1,
+	 vsp_user=>'dba',
+	 ses_vars=>0,
+         sec=>'digest',
+         auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
+         realm=>'SPARQL',
+ 	 opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	 is_default_host=>0
+      );
+
+
+      DB.DBA.VHOST_REMOVE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/describe'
+      );
+      DB.DBA.VHOST_DEFINE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/describe',
+	 ppath=>'/SOAP/Http/EXT_HTTP_PROXY_1',
+	 ses_vars=>0,
+	 soap_user=>'PROXY',
+ 	 opts=>vector ('url_rewrite', 'ext_fctabout_http_proxy_rule_list1'),
+	 is_default_host=>0
+      );
+
+      DB.DBA.VHOST_REMOVE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/fct'
+      );
+      DB.DBA.VHOST_DEFINE (
+	 lhost=>'$ARGV[7]',
+	 vhost=>'$ARGV[8]',
+	 lpath=>'/fct',
+         is_dav=>1,
+	 ppath=>'/DAV/VAD/fct/',
+	 ses_vars=>0,
+	 vsp_user=>'SPARQL',
+         def_page=>'facet.vsp',
+ 	 opts=>vector (),
+	 is_default_host=>0
+      );
+
+### Step 3: create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
@@ -98,7 +176,7 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 
 
-### Step 3: Modules installation
+### Step 4: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
 #### User Interface
