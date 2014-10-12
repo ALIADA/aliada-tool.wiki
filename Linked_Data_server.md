@@ -46,6 +46,8 @@ This table contains the following fields grouped by configuration parameters fie
     * sql_password: the password of the SQL access.
     * graph: the URI of the dataset graph of Aliada.
     * dataset_base: the URI prefix of all resources URIs in the dataset.
+    * listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
+    * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
     * isql_command_path: full path to the ISQL command.
     * isql_commands_file: full path of the ISQL commands file to execute.
     * isql_commands_file_default: full path of the ISQL commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used.
