@@ -63,7 +63,7 @@ and the `aliada_new_organisation.sql` file content will be:
       --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
       ----------------------------------------------------------------
       DB.DBA.VHOST_REMOVE (
-      	       lhost=>'$ARGV[7]',
+	       lhost=>'$ARGV[7]',
 	       vhost=>'$ARGV[8]',
 	       lpath=>'/sparql'
       );
@@ -97,9 +97,9 @@ and the `aliada_new_organisation.sql` file content will be:
 	       is_dav=>1,
 	       vsp_user=>'dba',
 	       ses_vars=>0,
-               sec=>'digest',
-               auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
-               realm=>'SPARQL',
+	       sec=>'digest',
+	       auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
+	       realm=>'SPARQL',
  	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
 	       is_default_host=>0
       );
@@ -130,11 +130,11 @@ and the `aliada_new_organisation.sql` file content will be:
 	       lhost=>'$ARGV[7]',
 	       vhost=>'$ARGV[8]',
 	       lpath=>'/fct',
-               is_dav=>1,
+	       is_dav=>1,
 	       ppath=>'/DAV/VAD/fct/',
 	       ses_vars=>0,
 	       vsp_user=>'SPARQL',
-               def_page=>'facet.vsp',
+	       def_page=>'facet.vsp',
  	       opts=>vector (),
 	       is_default_host=>0
       );
