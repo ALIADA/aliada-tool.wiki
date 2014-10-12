@@ -69,7 +69,7 @@ This table contains the following fields grouped by configuration parameters fie
     * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to:
         * generate the subjob configuration file containing the parameters to connect to the relational DDBB
         * generate the SILK configuration file.
-        * save the file containing the triples of the generated links.
+        * save the files containing the triples of the generated links. The folder where these files reside must be accesible by Virtuoso server, because these files are inserted in the Virtuoso graph with a SPARQL of type LOAD file://... INTO GRAPH <...>;
     * client_app_bin_dir: the name of the folder where the `links-discovery-task-runner.sh` shell script has been installed. This script executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes the SILK library functions to discover new links. This path is used to introduce the whole path of the script in the crontab of LINUX. The Links Discovery module programs several processes with the crontab to execute SILK at one hour intervals to search for the links of the Aliada dataset with DBpedia, Geonames, etc.
 <BR>
 * State fields:
