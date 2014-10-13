@@ -53,7 +53,7 @@ where:
   * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting;
   * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed;
 
-and the `aliada_new_organisation.sql` file content will be:
+and the `aliada_new_graph.sql` file content will be:
 
       ----------------------------------------------------------------
       --Create graph
@@ -138,6 +138,11 @@ and the `aliada_new_organisation.sql` file content will be:
  	       opts=>vector (),
 	       is_default_host=>0
       );
+      ----------------------------------------------------------------
+      --Set $ARGV[6] as the default graph of the SPARQL endpoint of 
+      --the VHOST $ARGV[8]
+      ----------------------------------------------------------------
+      INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
 ### Step 3: create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
