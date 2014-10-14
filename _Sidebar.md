@@ -1,7 +1,7 @@
 #### [Introduction](Home)
 #### [Architecture](Architecture)
 #### [User Guide](User_Guide)
-* [Get me up and running](Get_Running)
+* [Get me up and running](User_Guide#get-me-up-and-running)
 
 #### [Developer Guide](Dev_Guide)
 * [User interface] (User_Interface)
