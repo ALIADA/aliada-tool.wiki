@@ -1,6 +1,6 @@
 # User Guide
 
-## Get me up and running
+## [Get me up and running] (Get_Running)
 The following section will guide you through the installation steps of each module.
 
 ### Prerequisites
