@@ -2,6 +2,7 @@
 #### [Architecture](Architecture)
 #### [User Guide](User_Guide)
 * [Get me up and running](User_Guide#get-me-up-and-running)
+
     * [Prerequisites][User_Guide#prerequisites]
     * [Step 1: Install and configure Open Link Virtuoso](User_Guide#step_1_install_and_configure_open_link_virtuoso)
     * [Step 2: Configure virtual host and virtual paths in Open Link Virtuoso(User_Guide#step_2_configure_virtual_host_and_virtual_paths_in_open_link_virtuoso)
