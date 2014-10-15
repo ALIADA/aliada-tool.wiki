@@ -8,7 +8,7 @@ Every page has the option to log out and close the session at the top right of t
 ![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.PNG)
 
 ## Institution configuration
-This page shows some information about the institution and gives the option change some of them as:  the logo of the institution and the URL of the catalogue... When the user has made the changes, he has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
+This page shows some information about the institution and gives the option to change some of them as:  the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ## Users' page
@@ -16,7 +16,7 @@ This page allows to manage the users: adding, editing or deleting them.
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/users.png)
 
 ### Add User
-To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally,  click the add button. If any value is wrong it will display an error message.
+To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
 ![Add user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersAdd.png)
 
 ### Edit User
