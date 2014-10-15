@@ -142,7 +142,7 @@ and the `aliada_new_graph.sql` file content will be:
       ----------------------------------------------------------------
       INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
-## Step 3: create database tables
+## Step 3: Create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
