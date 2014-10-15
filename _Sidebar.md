@@ -8,6 +8,7 @@
     * [Step 3: create database tables](User_Guide#step-3-create-database-tables)
     * [Step 4: Modules installation](User_Guide#step-4-modules-installation)
     * [Download links](User_Guide#download-links)
+* [User Manual](User_Manual)
 
 #### [Developer Guide](Dev_Guide)
 * [User interface] (User_Interface)
