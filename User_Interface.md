@@ -61,8 +61,8 @@ This table contains the following fields:
 * graphId: the graph identifier.
 * graph_uri: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * dataset_base: the URI prefix of all resources URIs in the dataset.
-* listening_host: the machine and the port where virtual host is listening.
-* virtual_host: name of the virtual host of the organisation.
+* listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
+* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 * organisationId: the identifier of the organisation to which the graph belongs
 
 
