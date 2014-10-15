@@ -1,3 +1,5 @@
+# User Guide
+
 This section includes:
 
 * [Installation Guide] (Installation_Guide)
