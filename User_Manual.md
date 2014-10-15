@@ -3,12 +3,12 @@
 This is the starting page of ALIADA. To access to the ALIADA tool it's necessary a correct username and password. Also there will be the option to chose the language, using the flags at the bottom of the page. 
 ![Logon](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logon.png)
 
-## Welcome page 
-This is the welcome page that is displayed after access correctly to ALIADA. It shows the different tasks that ALIADA can do. First, some option will be disable because some tasks must be done before them.
-![Welcome](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/welcome.png)
+## Log out
+Every page has the option to log out and close the session at the top left of the page.
+![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
 ## Institution configuration
-This page gives the option to change the configuration of the institution as: the place where the uploaded files will be located, the logo of the institution... When the user has made the changes, he has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
+This page shows some information about the institution and gives the option change some of them as:  the logo of the institution and the URL of the catalogue... When the user has made the changes, he has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ## Users' page
@@ -27,7 +27,7 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button.
 
 ## File importation
-This page imports and validates the file that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. After importation, ALIADA will provide a message with the information of the process. Also, there is another button to guide you to the profile management page.
+This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process, if the process went wrong the error log button will be enabled to see the given errors. Also, there is another button to guide you to the profile management page. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
 ![Import file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
 ## Profiles management
@@ -45,11 +45,15 @@ To edit a profile the user must select a profile from the list and then click th
 To delete a profile the user must select a profile from the list and click the delete button.
 
 ## Conversion to RDF
-This page does the conversion to RDF of the records of the imported file. This step comes after the file has been imported in file importation, if there isn’t any file imported there is nothing to convert. This conversion can be different depending on the template selected. To go to the management of the templates the user can click the templates button. Once the necessary template is selected the user can click the RDF-ize button to start the conversion.
+This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. To manage the templates the user can click the templates button. Also, the user has to select the graph where the data is going to store, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he want to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
+Once the necessary template and graph are selected, the user can click the RDF-ize button to start the conversion.
 ![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
 
-After, that it will show a check button, to check the status of the conversion. 
+After, that it will show a check button, to check the status of the conversion.
 ![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png)
+
+In case this button is clicked the conversion information is displayed. When the conversion finished the query and the next buttons will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
+![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
 
 ## Template management
 This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
@@ -66,25 +70,20 @@ To edit a template the user must select a template from the list and then click 
 ### Delete template
 To delete a template the user must select a template from the list and click the delete button.
 
-## Check conversion
-In this section it’s possible to see the information of the conversion process. The user must be checking the state until the conversion process finish. Then, it will be displayed a new button to advance. To the link discovery process or the URI creation.
-![Check conversion](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/checkRDF.png)
+## Query page
+This pages gives the option to make queries to virtuoso and see the data that has been generated.
+![Query page](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/query.png)
 
-## Link discovery
-This step looks for links in datasets as: DBpedia, Geonames, Freebase, BNB, BNE, Europeana, NSZL and MARC Codes List. To start the discovery job the user should click the link button. Then, it will show the check button to get the discovery information.
+## Linking page
+In this page the user can click in the link button to start the discovery of the links and creation of the URIs.
 ![Linking page](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
 
-## Link discovery information
-This page shows the information of the discovery process. It includes the number of links generated and how much generates each dataset. Also, it shows the status of the process which can be:
-* Idle: the process hasn´t started yet.
-* Running: the process is still running.
-* Finished: the process has finished.
+After the link button is clicked check button is enabled.
+![Linking page](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingCheck.png)
+
+## Linking information
+This page shows the information of the discovery process (on the right side) and URI creation process (on the left side).
 ![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatus.png)
 
-## URI creation
-This page makes the URIs of ALIADA’s dataset dereferenceable. For that the user must click the create URIs button. Then, it will appear a new button called check to see the state of the process.
-![URI creation](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/uriCreation.png)
-
-## URI creation information
-In this page you can check the information of the state of the URI creation process.
-![URI creation information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/uriCreationInfo.png)
+When this two processes finish the button add another file is enable to return to the import page and select another file to process.
+![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
