@@ -7,7 +7,7 @@ The ALIADA web application components are the following:
 
  * User Interface. The user interface component will interact with the rest of the components of ALIADA to provide the user commands into ALIADA and to show ALIADA`s feedback to the user. It also validates the input data.
  * RDFizer. It processes the different format types of the input data and converts it into RDF triples, according to ALIADA ontology. In this first prototype, the RDFizer can convert LIDO XML and MARC XML. The triples generated are stored in the corresponding graph of Virtuoso RDF store. 
- * Links Discovery. It discovers the relationships between the RDF triples generated and data items within different linked data sources in the Linked Open Data Cloud. These discovered relationships are inserted as owl:sameAs triples in the corresponding graph of Virtuoso RDF store. The discovering task is carried out by using Silk Discovery Framewrok.
+ * Links Discovery. It discovers the relationships between the RDF triples generated and data items within different linked data sources in the Linked Open Data Cloud that provide a SPARQL endpoint. These discovered relationships are inserted as owl:sameAs triples in the corresponding graph of Virtuoso RDF store. The discovering task is carried out by using Silk Discovery FramewoRk.
  * Linked Data Server. Its objective is to make the URIs of ALIADA´s dataset dereferenceable. This means that when a URI of a resource is accessed from a Linked data Server, it returns its RDF description and not a 404 Not Found error instead. This way, it will also make it possible that the datasets in the LOD cloud are connected. This is carried out by configuring several URL rewrite rules in Virtuoso.
 
 
