@@ -1,9 +1,7 @@
-# User Guide
-
-## Get me up and running
+# Installation Guide
 The following section will guide you through the installation steps of each module.
 
-### Prerequisites
+## Prerequisites
 The following software is assumed as available on the target machine. At the end of this page you can find a set of download links.
 
 * JDK 7 
@@ -11,7 +9,7 @@ The following software is assumed as available on the target machine. At the end
 * Virtuoso Open-Source Edition v7.1
 * Apache Tomcat 6.x or 7.x: as with the database, this is not a strict requirement because ALIADA modules are plain and standard JEE 6 modules. That means you could use your favourite Servlet Engine or Application Server (compliant with that specs level). However this guide will refer to Apache Tomcat.  
 
-### Step 1: install and configure Open Link Virtuoso
+## Step 1: install and configure Open Link Virtuoso
 After installing Virtuoso Open-Source Edition v7.1, it must be configured executing the following ISQL commands from Virtuoso´s ISQL command interface:
 
      isql localhost:1111 dba dba aliada_config_virtuoso.sql -i VIRTUOSO_DIRS_ALLOWED
@@ -42,7 +40,7 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
 
 
-### Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
+## Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
      isql localhost:1111 dba dba aliada_new_organisation.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
@@ -144,7 +142,7 @@ and the `aliada_new_graph.sql` file content will be:
       ----------------------------------------------------------------
       INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
-### Step 3: create database tables
+## Step 3: create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
@@ -181,12 +179,12 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 
 
-### Step 4: Modules installation
+## Step 4: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
-#### User Interface
+### User Interface
 
-##### Datasource
+#### Datasource
 User Interface needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
 
         <Resource 
@@ -199,12 +197,12 @@ User Interface needs a datasource with a JNDI name "jdbc/aliada" defined in the 
 		maxActive="2"
 		maxIdle="2"/> 
 
-##### Data directories
+#### Data directories
 User Interface needs a directory where the file will be imported. This path is defined by de user of application. 
 
 The user who is running User Interface is supposed to have all permissions on this folder.
 
-##### Deployment
+#### Deployment
 The User Interface is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
 On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
@@ -213,9 +211,9 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      12:47:45,229 INFO  [LogonInterceptor] <UserInterface-00001> : User Interface is starting...
      12:47:45,229 INFO  [LogonInterceptor] <UserInterface-00003> : Intializing LogonInterceptor.
 
-#### RDFizer
+### RDFizer
 
-##### Datasource
+#### Datasource
 RDFizer needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
 
         <Resource 
@@ -228,7 +226,7 @@ RDFizer needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet
 		maxActive="2"
 		maxIdle="2"/> 
 
-##### Data directories
+#### Data directories
 RDFizer needs a couple of work directories where datafiles will be placed and moved. 
 
 * /var/data/pipeline/input/marcxml: MARCXML datafiles working directory;
@@ -236,7 +234,7 @@ RDFizer needs a couple of work directories where datafiles will be placed and mo
 
 The user who is running RDFIzer is supposed to have all permissions on those folders.
 
-##### Deployment
+#### Deployment
 The RDFizer is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
 On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
@@ -245,9 +243,9 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      08:37:32,167 INFO  [ApplicationLifecycleListener] <RDF-IZER-00001> : RDF-izer is starting...    
      08:37:32,168 INFO  [ApplicationLifecycleListener] <RDF-IZER-00010> : RDF-izer open for e-business.    
 
-#### Links Discovery
+### Links Discovery
 
-##### Datasource
+#### Datasource
 The Links Discovery module needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
 
         <Resource 
@@ -266,7 +264,7 @@ It also needs to define this datasource parameters as context parameters which w
 	<Parameter name="ddbb.driverClassName" value="com.mysql.jdbc.Driver" override="false"/>
 	<Parameter name="ddbb.url" value="jdbc:mysql://HOST:PORT/aliada" override="false"/>
 
-##### Data directory
+#### Data directory
 Links Discovery needs several files to configure the linking processes. These files are the following:
 
 * linksdiscovery.properties file, which contains the location of the template files to be used to program the SILK processes. The location of this file is specified in the `config_file` column of the `aliada`.`linksdiscovery_job_instances` DDBB table of the corresponding job.
@@ -282,7 +280,7 @@ Links Discovery needs a working directory where several files will be created an
 
 The user who is running the Links Discovery module is supposed to have all permissions on that folder. The path to that folder will be specified in the `tmp_dir` column of the `aliada`.`linksdiscovery_job_instances` DDBB table of the corresponding job.
 
-##### Deployment
+#### Deployment
 The Links Discovery module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
 On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following message:
@@ -292,9 +290,9 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
 It also consists of a standalone Java application that is invoked from the crontab programmed by the Links Discovery web application. To deploy it, just download the zip from [here](#) (link is not working because at time of writing the first milestone hasn't been reached). Unzip the file and specify the path where the `links-discovery-task-runner.sh` shell script resides in the `client_app_bin_dir` column of the `aliada`.`linksdiscovery_job_instances` DDBB table of the corresponding job.
 
-#### Linked Data Server
+### Linked Data Server
 
-##### Datasource
+#### Datasource
 The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
 
         <Resource 
@@ -307,7 +305,7 @@ The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" 
 		maxActive="2"
 		maxIdle="2"/> 
 
-##### Data directory
+#### Data directory
 Linked Data Server needs several files to configure Virtuoso for URI dereferencing. These files are the following:
 
 * isql_id_rewrite_rules_html_default.sql file, which contains the default URL rewrite rules for Virtuoso.
@@ -316,7 +314,7 @@ Linked Data Server needs several files to configure Virtuoso for URI dereferenci
 
 The locaton of these files is specified in the `isql_commands_file` and `isql_commands_file_defult` column of the `aliada`.`linkeddataserver_job_instances` DDBB table of the corresponding job.
 
-##### Deployment
+#### Deployment
 The Linked Data Server module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
 First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
 On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
@@ -324,7 +322,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      ...
      14:24:53,140 INFO  [ApplicationLifecycleListener] <LinkedDataServer-00001> : LinkedDataServer is starting...  
 
-### Download links
+## Download links
 
 * JDK 7: http://java.com/en/download
 * MySQL 5.5.x: http://dev.mysql.com/downloads/mysql
