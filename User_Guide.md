@@ -1,4 +1,4 @@
 This section includes:
 
-* [Installation_Guide] (Installation_Guide)
-* [user Manual] (User_Manual)
+* [InstallationGuide] (Installation_Guide)
+* [User Manual] (User_Manual)
