@@ -1,4 +1,4 @@
-# Introduction
+# RDFizer
 As part of the main goal of the ALIADA tool, RDFizer, as the name suggests, is a conversion / translation engine. 
 It supports several (input) formats and allows to translate those kind of data in RDF statements.
 The main component of the RDFizer is an asynchronous pipeline that divides the translation process in several steps (e.g. input validation, format detection, stream split, conversion, indexing) by means of Apache Camel [5].
