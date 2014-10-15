@@ -1,6 +1,6 @@
 # User manual
 ## Login page
-This is the starting page of ALIADA. To access to the ALIADA tool it's necessary a correct username and password. Also there will be the option to chose the language, using the flags at the bottom of the page. 
+This is the starting page of ALIADA. To access to the ALIADA tool it's necessary a correct username and password. Also there will be the option to choose the language, using the flags at the bottom of the page. 
 ![Logon](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logon.png)
 
 ## Log out
