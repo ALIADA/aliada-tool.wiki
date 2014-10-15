@@ -52,7 +52,7 @@ Once the necessary template and graph are selected, the user can click the RDF-i
 After, that it will show a check button, to check the status of the conversion.
 ![Conversion to RDF](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png)
 
-In case this button is clicked the conversion information is displayed. When the conversion finished the query and the next buttons will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
+In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next buttons will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
 
 ## Template management
