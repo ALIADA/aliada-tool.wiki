@@ -9,6 +9,7 @@ To summarize, the user interface component will interact with the rest of the co
 In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
 * Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the IU module.
 * Table `aliada`.`organisation`. This table is used for saving data of the organisation for creation the URIs and the HTML pages. Also, it is used by the administrator to configure the sparqlEndPoint and the data server where RDF is stored.
+* Table `aliada`.`graph`. This table contains the information of the virtuoso graph.
 * Table `aliada`.`profile`. This table is used for saving the profiles to use in the import file and to validate it.
 * Table `aliada`.`template`. This table is used for saving the templates to use in the conversion data. 
 * Table `aliada`.`xml_tag`. This table is used for saving the different tags, that the end-user could select to use in the conversion or not.
@@ -30,9 +31,11 @@ This table contains the following fields:
 * user_email: the email of the end-user.
 * user_type_code: end-user user type.
 * user_role_code: end-user user role.
+* organisationId: the identifier of the organisation to which belongs the user.
 
 ## Table aliada.organisation
 This table contains the following fields:
+* organisationId: the organisation identifier.
 * organisation_name: organisation name for publish the data in the Cloud.
 * organisation_path: the directory where the file will be imported.
 * organisation_logo: the logo of the organisation, by default it is ALIADA's logo.
@@ -44,16 +47,24 @@ This table contains the following fields:
 * sparql_endpoint_uri: the URI of the SPARQL endpoint of ALIADA.
 * sparql_endpoint_login: the login of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * sparql_endpoint _password: he password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
-* graph_uri: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * store_ip: IP address of the machine where the RDF store resides.
 * store_sql_port: port of the RDF store for SQL access.
 * sql_login: the login of the SQL access.
 * sql_password: the password of the SQL access.
-* dataset_base: the URI prefix of all resources URIs in the dataset.
 * isql_command_path: full path to the ISQL command.
 * isql_commands_file: full path of the ISQL commands file to execute.
 * isql_commands_file_default: full path of the ISQL commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used. 
 * public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA.
+
+## Table aliada.graph
+This table contains the following fields:
+* graphId: the graph identifier.
+* graph_uri: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field.
+* dataset_base: the URI prefix of all resources URIs in the dataset.
+* listening_host: the machine and the port where virtual host is listening.
+* virtual_host: name of the virtual host of the organisation.
+* organisationId: the identifier of the organisation to which the graph belongs
+
 
 ## Table aliada.profile
 This table contains the following fields:
