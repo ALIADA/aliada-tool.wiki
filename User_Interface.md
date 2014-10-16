@@ -1,15 +1,15 @@
 # User Interface
 The User Interface module provides the ALIADA’s capabilities to the end-user, these capabilities comprises ALIADA tool administration, content conversion to RDF and publication.
 
-ALIADA´S target users are librarians, curators and IT staff using a library or collection management system (LMS/CMS). These professionals are usually non‐experts in Linked Data underneath technology, but as technical staff they have the know‐how in the specific data and standards used in their environment. Likewise, the Heads of the cultural institutions holding the data should decide what data will be published and what return they want after publishing the dataset.
+ALIADA´s target users are librarians, curators and IT staff using a library or collection management system (LMS/CMS). These professionals are usually non‐experts in Linked Data underneath technology, but as technical staff they have the know‐how in the specific data and standards used in their environment. Likewise, the Heads of the cultural institutions holding the data should decide what data will be published and what return they want after publishing the dataset.
 
 To summarize, the user interface component will interact with the rest of the components of ALIADA to provide the user commands into ALIADA and to show ALIADA`s feedback to the user.
 
 # Relational DDBB tables used
 In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
-* Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the IU module.
-* Table `aliada`.`organisation`. This table is used for saving data of the organisation for creation the URIs and the HTML pages. Also, it is used by the administrator to configure the sparqlEndPoint and the data server where RDF is stored.
-* Table `aliada`.`graph`. This table contains the information of the virtuoso graph.
+* Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the UI module.
+* Table `aliada`.`organisation`. This table is used for saving data of the organisation to create the URIs and the HTML pages.
+* Table `aliada`.`graph`. This table contains the information of the virtuoso graph, where the RDF will be stored.
 * Table `aliada`.`profile`. This table is used for saving the profiles to use in the import file and to validate it.
 * Table `aliada`.`template`. This table is used for saving the templates to use in the conversion data. 
 * Table `aliada`.`xml_tag`. This table is used for saving the different tags, that the end-user could select to use in the conversion or not.
