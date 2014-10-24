@@ -4,8 +4,8 @@ This is the starting page of ALIADA. To access to the ALIADA tool it's necessary
 ![Logon](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logon.png)
 
 ## Log out
-Every page has the option to log out and close the session at the top right of the page.
-![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.PNG)
+Every page has the options to log out and close the session at the top right of the page.
+![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
 ## Institution configuration
 This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
