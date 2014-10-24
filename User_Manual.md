@@ -31,12 +31,16 @@ This page imports and validates files that will be used in the process. These fi
 ![Import file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
 ## Profiles management
-This page functionality is very similar to the users' page, it allows to add, edit and delete profiles. These profiles will be used in the file importation.
+This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
 ![Profile list](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profileList.png)
 
 ### Add profile
 To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
-![Profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profile.png)
+![Add profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profile.png)
+
+### See profile
+This option lets you view the information of the selected profile without enabling the edition. 
+![See profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeProfile.png)
 
 ### Edit profile
 To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
@@ -63,6 +67,9 @@ This pages functionality is very similar to the profile management it allows to 
 To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
 ![Add template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/addTemplate.png)
 
+### See template
+This option lets you view the information of the selected template without enabling the edition. 
+![See template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeTemplate.png)
 ### Edit template
 To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
 ![Edit template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/editTemplate.png)
