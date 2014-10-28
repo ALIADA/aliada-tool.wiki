@@ -44,6 +44,7 @@ This table contains the following fields:
 * linking_config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
 * tmp_dir: the name of the temporary folder to be used by the Links Discovery module
 * linking_client_app_bin_dir: the name of the folder where the links-discovery-task-runner.sh shell script has been installed.
+* linking_client_app_user: the machine´s user to execute the links-discovery-task-runner.sh shell script.
 * sparql_endpoint_uri: the URI of the SPARQL endpoint of ALIADA.
 * sparql_endpoint_login: the login of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * sparql_endpoint _password: he password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
@@ -52,8 +53,7 @@ This table contains the following fields:
 * sql_login: the login of the SQL access.
 * sql_password: the password of the SQL access.
 * isql_command_path: full path to the ISQL command.
-* isql_commands_file: full path of the ISQL commands file to execute.
-* isql_commands_file_default: full path of the ISQL commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used. 
+* isql_commands_file_default: full path of the ISQL commands default file to execute. If the graph.isql_commands_file is null or it does not exist, this one will be used. 
 * public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA.
 
 ## Table aliada.graph
@@ -64,6 +64,7 @@ This table contains the following fields:
 * listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 * organisationId: the identifier of the organisation to which the graph belongs
+* isql_commands_file: full path of the ISQL commands file to execute.
 
 
 ## Table aliada.profile
