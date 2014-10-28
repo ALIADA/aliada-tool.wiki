@@ -53,7 +53,7 @@ This table contains the following fields:
 * sql_login: the login of the SQL access.
 * sql_password: the password of the SQL access.
 * isql_command_path: full path to the ISQL command.
-* isql_commands_file_default: full path of the ISQL commands default file to execute. If the graph.isql_commands_file is null or it does not exist, this one will be used. 
+* isql_commands_file_default: full path of the ISQL commands default file to execute. If the aliada.graph.isql_commands_file is null or it does not exist, this one will be used. 
 * public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA.
 
 ## Table aliada.graph
