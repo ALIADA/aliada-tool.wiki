@@ -43,7 +43,7 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
 ## Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
-     isql localhost:1111 dba dba aliada_new_organisation.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
+     isql localhost:1111 dba dba aliada_new_graph.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
 
 where:
   * GRAPH_NAME will be the name of the graph where to store the converted RDF triples;
