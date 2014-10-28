@@ -161,7 +161,8 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * aliada_ontology: the URI of ALIADA ontology http://aliada-project.eu/2014/aliada-ontology/ 
 * linking_config_file:  “/home/aliada/links-discovery/config/linksdiscovery.properties”
 * tmp_dir:  “/home/aliada/tmp”
-* linking_client_app_bin_dir: “ /home/aliada/links-discovery/bin/”
+* linking_client_app_bin_dir: “/home/aliada/links-discovery/bin/”
+* linking_client_app_user: “linking”
 * sparql_endpoint_uri:  “http://localhost:8890/sparql-auth” 
 * sparql_endpoint_login:  SPARQL-AUTH USERNAME
 * sparql_endpoint_password:  SPARQL-AUTH PASSWORD
@@ -172,7 +173,6 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * sql_password:  ISQL PASSWORD
 * dataset_base:  “http://catalogo.artium.org” 
 * isql_command_path:  “/home/virtuoso/bin/isql”
-* isql_commands_file:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_artium.sql” 
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 * public_sparql_endpoint_uri: “http://localhost:8890/sparql”
 * listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
