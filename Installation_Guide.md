@@ -193,8 +193,6 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * isql_command_path:  “/home/virtuoso/bin/isql”
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 * public_sparql_endpoint_uri: “http://localhost:8890/sparql”
-* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 
 
 ## Step 5: Modules installation
