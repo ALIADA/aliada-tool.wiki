@@ -17,13 +17,13 @@ The Linked Data Server module provides a RESTful interface. It offers the follow
     + method: GET
     + URL: http://\<host\>:\<port\>/lds/job/\<job identifier\>
 
-Once the Linked Data Server module receives any of these service invocations, it reads the input parameters of the job from table `aliada`.`linkeddataserver_job_instances` of a relational DDBB. The parameters to connect to this DDBB are obtained from the "context.xml" file of the Linked Data Server module.
+Once the Linked Data Server module receives any of these service invocations, it reads the input parameters of the job from table `aliada`.`linkeddataserver_job_instances` of a relational DB. The parameters to connect to this DB are obtained from the "context.xml" file of the Linked Data Server module.
 The services will return an XML or JSON structure with the following information:
 * id: the job identifier.
 * startDate: the starting date of the job.
 * endDate: the end date of the job.
 * status: the status of the job. Possible values: 
-    * idle: the job hasn´t started yet. That is, the DDBB table row exists, but the job creation REST service hasn´t been invoked yet.
+    * idle: the job hasn´t started yet. That is, the DB table row exists, but the job creation REST service hasn´t been invoked yet.
     * running : the job is still running.
     * finished : the job has finished.
 
@@ -33,9 +33,9 @@ Here is an example in JSON format:
             "endDate":"2014-07-09T10:33:43","id":1,"startDate":"2014-07-10T10:33:08","status":"finished"
         }
 
-# Relational DDBB tables used
+# Relational DB tables used
 The Links Discovery module uses one table:
-* Table `aliada`.`linkeddataserver_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DDBB, that is the IU module. The state related fields are set by the job itself.
+* Table `aliada`.`linkeddataserver_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DB, that is the IU module. The state related fields are set by the job itself.
 
 ## Table aliada.linkeddataserver_job_instances
 This table contains the following fields grouped by configuration parameters fields and state related fields:
