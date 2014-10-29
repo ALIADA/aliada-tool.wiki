@@ -27,10 +27,11 @@ The services will return an XML or JSON structure with the following information
     * running : the job is still running.
     * finished : the job has finished.
 
-Here is an example in JSON format:<br>
-{<br>
-    "endDate":"2014-07-09T10:33:43","id":1,"startDate":"2014-07-10T10:33:08","status":"finished"<br>
-}<br>
+Here is an example in JSON format:
+
+        {
+            "endDate":"2014-07-09T10:33:43","id":1,"startDate":"2014-07-10T10:33:08","status":"finished"
+        }
 
 # Relational DDBB tables used
 The Links Discovery module uses one table:
