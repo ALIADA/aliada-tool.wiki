@@ -47,7 +47,8 @@ Here is an example in JSON format:
             {"endDate":"2014-07-09T10:22:49","id":1,"name":"LIDO_DBpedia","numLinks":1,"startDate":"2014-07-09T10:22:15","status":"finished"},
             {"endDate":"2014-07-09T10:33:27","id":2,"name":"LIDO_Geonames","numLinks":1,"startDate":"2014-07-09T10:33:21","status":"finished"}
             ]
-            ,"endDate":"2014-07-09T10:33:43","id":1,"numLinks":2,"startDate":"2014-07-10T10:33:08","status":"finished"}
+            ,"endDate":"2014-07-09T10:33:43","id":1,"numLinks":2,"startDate":"2014-07-10T10:33:08","status":"finished"
+        }
 
 # Relational DDBB tables used
 The Links Discovery module uses two tables:
