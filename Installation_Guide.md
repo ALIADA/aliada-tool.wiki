@@ -147,7 +147,7 @@ A new user to execute the programmed linking processes via crontab must be creat
 
 This user must have the following privileges:
 
-  * read/write privileges in the temporary folder indicated in the field `tmp_dir` of `aliada`.`organisation` DB table, because it will read an write files of this folder;
+  * read/write privileges in the temporary folder indicated in the field `tmp_dir` of `aliada`.`organisation` DB table, because it will read an write files located in this folder;
   * execution privileges over the shell script `links-discovery-task-runner.sh` of Links Discovery Application Client module, located in the folder indicated in the field `linking_client_app_bin_dir` of `aliada`.`organisation` DB table;
   * read privileges over the *.jar libraries used by this shell script;
 
