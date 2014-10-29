@@ -308,11 +308,11 @@ It also consists of a standalone Java application that is invoked from the cront
 
 
 ### Links Discovery Application Client
-The Links Discovery Application Client module is not a web application, but a normal Java application. It consists of the following files included in the target file :
+The Links Discovery Application Client module is not a web application, but a normal Java application. It consists of the following files included in the target file `aliada-links-discovery-application-client-1.0-standalone.zip`:
 
-* bin/links-discovery-task-runner.sh : a shell script that executes the Java application. The path to the folder where this file resides must be indicated in the field `linking_client_app_bin_dir` of the `aliada.organisation` DB table.
-* lib/aliada-links-discovery-application-client-1.0.jar : contains the class with the main method;
-* lib/*.jar : the libraries used by the Java application;
+* `bin/links-discovery-task-runner.sh` : a shell script that executes the Java application. The path to the folder where this file resides must be indicated in the field `linking_client_app_bin_dir` of the `aliada.organisation` DB table.
+* `lib/aliada-links-discovery-application-client-1.0.jar` : contains the class with the main method;
+* `lib/*.jar` : the libraries used by the Java application;
 
 The `/lib` and `/bin` folders must be placed under the same folder, so that the shell script `bin/links-discovery-task-runner.sh` is able to find the *.jar libraries.
 
