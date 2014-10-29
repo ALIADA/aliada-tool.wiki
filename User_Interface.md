@@ -5,7 +5,7 @@ ALIADA´s target users are librarians, curators and IT staff using a library or 
 
 To summarize, the user interface component will interact with the rest of the components of ALIADA to provide the user commands into ALIADA and to show ALIADA`s feedback to the user.
 
-# Relational DDBB tables used
+# Relational DB tables used
 In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
 * Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the UI module.
 * Table `aliada`.`organisation`. This table is used for saving data of the organisation to create the URIs and the HTML pages.
