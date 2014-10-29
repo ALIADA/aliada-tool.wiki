@@ -103,21 +103,14 @@ This table contains the following fields grouped by configuration parameters fie
 The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dataset must be discovered. Here is an example of the content of such file:
 
 
-linking.name.1=LIDO_DBpedia
-<BR>
-linking.file.1=/home/aliada/SILK/config_files/aliada_lido_dbpedia_config.xml
-<BR>
-linking.ds.1=LIDO_ds
-<BR>
-linking.numthreads.1=8
-<BR>
-linking.name.2=LIDO_Geonames
-<BR>
-linking.reload.1=true
-<BR>
-linking.file.2=/home/aliada/SILK/config_files/aliada_lido_geonames_names_config.xml
-<BR>
-linking.ds.2=LIDO_ds
+        linking.name.1=LIDO_DBpedia
+        linking.file.1=/home/aliada/SILK/config_files/aliada_lido_dbpedia_config.xml
+        linking.ds.1=LIDO_ds
+        linking.numthreads.1=8
+        linking.name.2=LIDO_Geonames
+        linking.reload.1=true
+        linking.file.2=/home/aliada/SILK/config_files/aliada_lido_geonames_names_config.xml
+        linking.ds.2=LIDO_ds
 
 This file contains the following fields:
 * linking.name.# : the name of the subjob to discover the links.
