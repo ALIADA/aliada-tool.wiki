@@ -151,7 +151,7 @@ The following changes must be applied to the `/etc/sudoers` file of the system, 
 
   * Comment the following line so that the web application can execute a "su" command without a tty: 
 
-        `#Defaults    requiretty`
+        #Defaults    requiretty
 
   * Insert the following lines in the file so that the web application can execute via "su" the "crontab" command of the new user:
 
