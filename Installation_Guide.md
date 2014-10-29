@@ -186,12 +186,10 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * sparql_endpoint_uri:  “http://localhost:8890/sparql-auth” 
 * sparql_endpoint_login:  SPARQL-AUTH USERNAME
 * sparql_endpoint_password:  SPARQL-AUTH PASSWORD
-* graph_uri:  “http://catalogo.artium.org” 
 * store_ip:  “localhost” 
 * store_sql_port: 1111 
 * sql_login: ISQL USERNAME
 * sql_password:  ISQL PASSWORD
-* dataset_base:  “http://catalogo.artium.org” 
 * isql_command_path:  “/home/virtuoso/bin/isql”
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 * public_sparql_endpoint_uri: “http://localhost:8890/sparql”
