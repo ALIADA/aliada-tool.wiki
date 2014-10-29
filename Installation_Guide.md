@@ -143,6 +143,7 @@ and the `aliada_new_graph.sql` file content will be:
       INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
 ## Step 3: Create "linking" user in the machine
+A new user to execute the programmed linking processes via crontab must be created. The name of this user will be indicated in the field `linking_client_app_user` of table `aliada`.`organisation` of the DB, as described below.
 
 
 ## Step 4: Create database tables
