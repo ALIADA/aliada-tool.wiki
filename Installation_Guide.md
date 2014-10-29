@@ -143,8 +143,15 @@ and the `aliada_new_graph.sql` file content will be:
       INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
 ## Step 3: Create "linking" user in the machine
-A new user to execute the programmed linking processes via crontab must be created. The name of this user will be indicated in the field `linking_client_app_user` of table `aliada`.`organisation` of the DB, as described below.
+A new user to execute the programmed linking processes via crontab must be created in the machine where Aliada tool resides. The name of this user will be indicated in the field `linking_client_app_user` of the DB table `aliada`.`organisation`, as described below. We have called it "linking", but it can be another one.
+This user must have read/write privileges in the temporary folder indicated in the field `tmp_dir` of the DB table `aliada`.`organisation`, because it will read an write files of this folder.
+The following changes must be applied to the `/etc/sudoers` file of the system, so that the tomcat user, that executes the Links Discovery component, can program via crontab the linking processes for this new user:
 
+  * Comment the following line so that the web application can execute a "su" command without a tty: 
+    + `#Defaults    requiretty`;
+  * Insert the following lines in the file so that the web application can execute via "su" the "crontab" command of the new user:
+    + tomcat ALL=(linking) NOPASSWD: /usr/bin/crontab
+    + linking ALL=(linking) NOPASSWD: /usr/bin/crontab
 
 ## Step 4: Create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
