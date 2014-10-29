@@ -145,7 +145,11 @@ and the `aliada_new_graph.sql` file content will be:
 ## Step 3: Create "linking" user in the machine
 A new user to execute the programmed linking processes via crontab must be created in the machine where Aliada tool resides. The name of this user will be indicated in the field `linking_client_app_user` of the DB table `aliada`.`organisation`, as described below. We have called it "linking", but it can be another one.
 
-This user must have read/write privileges in the temporary folder indicated in the field `tmp_dir` of the DB table `aliada`.`organisation`, because it will read an write files of this folder.
+This user must have the following privileges:
+
+  * read/write privileges in the temporary folder indicated in the field `tmp_dir` of `aliada`.`organisation` DB table, because it will read an write files of this folder;
+  * execution privileges over the shell script `links-discovery-task-runner.sh` of Links Discovery Application Client module, located in the folder indicated in the field `linking_client_app_bin_dir` of `aliada`.`organisation` DB table;
+  * read privileges over the *.jar libraries used by this shell script;
 
 The following changes must be applied to the `/etc/sudoers` file of the system, so that the tomcat user, that executes the Links Discovery component, can program via crontab the linking processes for this new user:
 
