@@ -5,8 +5,9 @@
     * [Prerequisites](Installation_Guide#prerequisites)
     * [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso)
     * [Step 2: Configure virtual host and virtual paths in Open Link Virtuoso](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso)
-    * [Step 3: create database tables](Installation_Guide#step-3-create-database-tables)
-    * [Step 4: Modules installation](Installation_Guide#step-4-modules-installation)
+    * [Step 3: create "linking" user in the machine](Installation_Guide#step-3-create-database-tables)
+    * [Step 4: create database tables](Installation_Guide#step-4-create-database-tables)
+    * [Step 5: Modules installation](Installation_Guide#step-5-modules-installation)
     * [Download links](Installation_Guide#download-links)
 * [User Manual](User_Manual)
 
