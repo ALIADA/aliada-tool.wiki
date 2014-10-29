@@ -142,7 +142,10 @@ and the `aliada_new_graph.sql` file content will be:
       ----------------------------------------------------------------
       INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
 
-## Step 3: Create database tables
+## Step 3: Create "linking" user in the machine
+
+
+## Step 4: Create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
@@ -179,7 +182,7 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 
 
-## Step 4: Modules installation
+## Step 5: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
 ### User Interface
