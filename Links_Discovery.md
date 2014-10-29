@@ -100,7 +100,7 @@ This table contains the following fields grouped by configuration parameters fie
     * end_date
 
 # Configuration file
-The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dataset must be discovered. Here is an example of the content of such file:
+The Links Discovery module uses a configuration file that will normally be the same for all the job instances created. The name of this file is indicated in the field `config_file` of the DB table `aliada`.`linksdiscovery_job_instances`. This file has information regarding the datasets of Open Linked Data with which the links with Aliada dataset must be discovered. Here is an example of the content of such file:
 
 
         linking.name.1=LIDO_DBpedia
