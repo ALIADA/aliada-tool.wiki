@@ -40,13 +40,14 @@ The services will return an XML or JSON structure with the following information
         * running : the subjob is still running.
         * finished : the subjob has finished and the number of links generated is in the “numLinks” field.
 
-Here is an example in JSON format:<br>
-{<br>
-"subjobs":[<br>
-    {"endDate":"2014-07-09T10:22:49","id":1,"name":"LIDO_DBpedia","numLinks":1,"startDate":"2014-07-09T10:22:15","status":"finished"},<br>
-    {"endDate":"2014-07-09T10:33:27","id":2,"name":"LIDO_Geonames","numLinks":1,"startDate":"2014-07-09T10:33:21","status":"finished"}<br>
-    ]<br>
-    ,"endDate":"2014-07-09T10:33:43","id":1,"numLinks":2,"startDate":"2014-07-10T10:33:08","status":"finished"}<br>
+Here is an example in JSON format:
+
+        {
+        "subjobs":[
+            {"endDate":"2014-07-09T10:22:49","id":1,"name":"LIDO_DBpedia","numLinks":1,"startDate":"2014-07-09T10:22:15","status":"finished"},
+            {"endDate":"2014-07-09T10:33:27","id":2,"name":"LIDO_Geonames","numLinks":1,"startDate":"2014-07-09T10:33:21","status":"finished"}
+            ]
+            ,"endDate":"2014-07-09T10:33:43","id":1,"numLinks":2,"startDate":"2014-07-10T10:33:08","status":"finished"}
 
 # Relational DDBB tables used
 The Links Discovery module uses two tables:
