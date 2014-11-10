@@ -194,6 +194,14 @@ Initialise `aliada`.`organisation` table columns with the following values:
 * isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
 * public_sparql_endpoint_uri: “http://localhost:8890/sparql”
 
+Initialise `aliada`.`graph` table columns with the following values:
+
+* graph_uri: the GRAPH_NAME value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph.
+* dataset_base:  the URI prefix of all resources URIs in the dataset. 
+* listening_host: the LHOST value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph 
+* virtual_host: the VHOST value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph
+* organisationId: the id, in table `aliada`.`organisation`, of the organization the graph belongs to.
+
 
 ## Step 5: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
