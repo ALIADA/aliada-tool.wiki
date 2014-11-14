@@ -195,7 +195,7 @@ As a general note, each script has a number as prefix: that indicates the execut
 
 ## Links and references 
 [1] https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.xml  
-[2] https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.rdf   
+[2] https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB-CIDOC-CRM.rdf    
 [3] http://erlangen-crm.org/efrbroo/  
 [4] http://www.loc.gov/cds/downloads/FRBR.PDF   
 [5] http://camel.apache.org     
