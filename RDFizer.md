@@ -194,8 +194,8 @@ https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database
 As a general note, each script has a number as prefix: that indicates the execution order.   
 
 ## Links and references 
-[1] https://github.com/ALIADA/aliada-tool/blob/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.xml  
-[2] https://github.com/ALIADA/aliada-tool/blob/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.rdf   
+[1] https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.xml  
+[2] https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-rdfizer/src/test/resources/lidoMFAB.rdf   
 [3] http://erlangen-crm.org/efrbroo/  
 [4] http://www.loc.gov/cds/downloads/FRBR.PDF   
 [5] http://camel.apache.org     
