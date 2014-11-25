@@ -4,7 +4,10 @@ This is the starting page of ALIADA. To access to the ALIADA tool it's necessary
 ![Logon](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logon.png)
 
 ## Log out
-Every page has the options to log out and close the session at the top right of the page.
+Every page has the options to:
+* Access to the user manual
+* Change the institution configuration
+* Log out and close the session
 ![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
 ## Institution configuration
