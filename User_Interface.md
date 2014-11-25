@@ -83,6 +83,8 @@ This table contains the following fields:
 * template_id: the template identifier.
 * template_name: the template name.
 * template_description: the template description.
+* file_type_code: the code of the file type related to the template.
+
 
 ## Table aliada.xml_tag
 This table contains the following fields:
