@@ -126,7 +126,7 @@ Status Code | HTTP Label | Description
 500 |Internal Server Error | This is a general not-well-unknown and catch-all error. System administator can check the log file in order to see exactly what happened. Most probably the client is not supposed to retry the request since this is a permanent failure. 
 
 In case of 200 OK the job data can be returned, depending on the client accept header, in JSON or XML format. System defaults to XML. This is an example of a response 
-
+```
     <job>
         <id>1</id>
         <completed>false</completed>
@@ -137,8 +137,28 @@ In case of 200 OK the job data can be returned, depending on the client accept h
         <output-statements-count>919228<output-statements-count>
         <records-throughput>122.2</records-throughput>
         <triples-throughput>2547.91</triples-throughput>
+        <status-code>-1</status-code>
+        <validation-message>
+            <description>
+              Conflicts
+              - Warning ("range check"): "Literal value for object property (prop, value)"
+              Culprit = http://www.szepmuveszeti.hu/id/resource/E19_Physical_Object/szepmuveszeti.hu_object_29
+              Implicated node: http://erlangen-crm.org/current/P1_is_identified_by
+              Implicated node: 'PippoPlutoEPaperino'
+            </description>
+            <messageType>range check</messageType>
+        </validation-message>
+        <validation-message>
+            <description>
+              Conflicts
+              - Warning ("range check"): "Literal value for object property (prop, value)"
+              ...
+            </description>
+            <messageType>...</messageType>
+        </validation-message>
+        ...
     </job>
-
+```
 The following table describes the attributes shown in the example:
 
 Attribute | Description
@@ -152,8 +172,28 @@ processed-records-count | The total number of records of this job that have been
 output-statements-count | The total number of statements emitted by this job.
 records-throughput | Record processing throughput in terms of records / sec.
 triples-throughput | Triples production throughput in terms of triples / sec.
+status-code | The status code of the job. 0 if the job status is Ok, -1 if a validation error occurs.
+validation-message | If a validation error occurs, each validation message is reported. 
 
 ## Module Configuration
+The module configuration is very simple. The RDFizer configuration has just few properties
+
+```
+marcxml.input.dir=/work/data/aliada/marcxml
+lido.input.dir=/work/data/aliada/lido
+ner.classifier=/work/data/aliada/classifiers/english.all.7class.distsim.crf.ser.gz
+```
+Property | Description
+----|----
+marcxml.input.dir | This is the listen directory for MARCXML input data. NOTE: the input datafile mustn't be placed in this directory manually; It's up to the RDFizer itself to move the data associated with the incoming request here, within this folder.
+lido.input.dir | Same meaning of the previous attribute for LIDO datafiles.
+dc.input.dir | Same meaning of the previous attribute for DublinCore datafiles.
+ner.classifier | the full qualified (i.e. absolute) path of the classifier that will be used for the Named Entity Recognition
+
+The system tries to find these properties with the following logic:
+
+* First, if a file called _pipeline-settings.properties_ exists on classpath it will be loaded;
+* Then, for those properties not specified in the preceding file, the system will load default values from the bundled _default-pipeline-settings.properties_. Note that since most of settings are paths, the default values make sense only for development purposes (unless the production paths perfectly correspond to development paths) 
 
 ## JMX
 RDFizer internally relies on JMX for managing and monitoring domain objects and their lifecycle. At the time of writing two main MBeans types are available on the module. The first is the MBean associated with the RDFizer itself, the second is a transient entity created for each job. This latter registers, while the job is in progress, record and triples stats / throughput.  
