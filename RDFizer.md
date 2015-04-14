@@ -11,8 +11,8 @@ The module artifact itself is a web application, which manages the pipeline and 
 The overall project started with three kind of target data: LIDO, MARCXML and DC. For information about their support and the current status of the project see the Roadmap page.
 The RDFizer has been built with extensibility in mind, meaning that, for a developer, it is relatively easy to add a new format and to define a new kind of translation based on a different ontology. For this kind of information, see the Developer pages.   
 
-### LIDO
-The Dublin Core format has been used in ALIADA tool as a reference for converting data coming from one of the  project partener, which is a Museum. DC data has been exported from Drupal, which is used as Content Management System in that institution. 
+### Dublin Core
+The DC format has been used in ALIADA tool as a reference for converting data coming from one of the  project partener, which is a Museum. DC data has been exported from Drupal, which is used as Content Management System in that institution. 
 In general the mapping is easier than the other formats, as the DC does have a simple (moreless flat) structure. 
 
 ### LIDO
