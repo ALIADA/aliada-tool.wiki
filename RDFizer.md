@@ -12,6 +12,10 @@ The overall project started with three kind of target data: LIDO, MARCXML and DC
 The RDFizer has been built with extensibility in mind, meaning that, for a developer, it is relatively easy to add a new format and to define a new kind of translation based on a different ontology. For this kind of information, see the Developer pages.   
 
 ### LIDO
+The Dublin Core format has been used in ALIADA tool as a reference for converting data coming from one of the  project partener, which is a Museum. DC data has been exported from Drupal, which is used as Content Management System in that institution. 
+In general the mapping is easier than the other formats, as the DC does have a simple (moreless flat) structure. 
+
+### LIDO
 The LIDO format has been used in ALIADA tool as a reference for converting data coming from Museums. 
 Within the project source code we included a sample LIDO record [1] coming from MFAB. The current translation engine makes use of templates that translate LIDO data in RDF using the CRM-CIDOC [6] part of the EFRBROO [3] ontology. 
 Other than that sample LIDO record, just beside to that, you can see the corresponding output in RDF [2].  
