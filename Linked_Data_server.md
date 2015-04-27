@@ -121,9 +121,13 @@ This table contains the following fields:
 
 # Configuration file
 The Linked Data Server module uses ISQL commands files that contain the ISQL commands to create the URL rewrite rules for the datasets and the subsets. There are two default ISQL command files:
-* One is the default one for the datasets, that creates the following  rewrite rules:
+* The default ISQL command file for the datasets, that creates the following  rewrite rules:
     + Create the folder for the default web page of the dataset.
     + Identifier URI-s are 303 redirected to their corresponding Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", application/ld.json, text/plain.
+    + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+    + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+    + Ontology URI-s. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+* The default ISQL command file for the subsets, that creates the following  rewrite rules:
     + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
     + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
 
