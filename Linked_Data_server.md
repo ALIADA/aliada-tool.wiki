@@ -119,6 +119,9 @@ The Linked Data Server module uses ISQL commands files that contain the ISQL com
     + Another one for rendering the content of the resource in the same HTML format as the library and/or collection management system does. For example, the corresponding OPAC page of Artium. For composing a new rule of this kind, "regexp" must be known, as the rule is written following the same phylosophy than regexp.
 
 In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" of Aliada´s code, the following ISQL command files can be found:
-* isql_id_rewrite_rules_html_default.sql : This file contains the RDF rewrite rule and the default rewrite rule for HTML.
-* isql_id_rewrite_rules_html_mfab.sql : This file contains the RDF rewrite rule and the HTML rewrite rule for rendering the content presented by http://www.szepmuveszeti.hu/adatlap/.
-* isql_id_rewrite_rules_html_artium.sql : This file contains the RDF rewrite rule and the HTML rewrite rule for rendering the content presented by the OPAC of ARTIUM http://biblioteca.artium.org/Record/.
+* isql_rewrite_rules_dataset_default.sql : This file contains the default URL rewrite rules for the datasets.
+* isql_rewrite_rules_subset_default.sql : This file contains the default URL rewrite rules for the subsets.
+* isql_rewrite_rules_dataset_mfab.sql : This file contains the URL rewrite rules for the MFAB dataset, considering that the OPAC representation is provided by http://www.szepmuveszeti.hu/adatlap/.
+* isql_rewrite_rules_subset_mfab.sql : This file contains the URL rewrite rules for the MFAB subsets, considering that the OPAC representation is provided by http://www.szepmuveszeti.hu/adatlap/.
+* isql_rewrite_rules_dataset_artium.sql : This file contains the URL rewrite rules for the ARTIUM dataset, considering that the OPAC representation is provided by http://biblioteca.artium.org/Record/.
+* isql_rewrite_rules_subset_artium.sql : This file contains the URL rewrite rules for the ARTIUM subsets, considering that the OPAC representation is provided by http://biblioteca.artium.org/Record/.
