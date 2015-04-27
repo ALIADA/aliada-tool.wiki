@@ -72,18 +72,18 @@ This table contains the following fields grouped by configuration parameters fie
 
 ## Table aliada.dataset
 This table contains the following fields:
-* datasetId: 
-* organisationId:
-* dataset_desc:
-* domain_name:
-* uri_id_part:
-* uri_doc_part:
-* uri_def_part:
-* uri_concept_part:
-* uri_set_part:
-* listening_host:
-* virtual_host:
-* sparql_endpoint_uri:
+* datasetId: dataset identifier.
+* organisationId: organization identifier
+* dataset_desc: dataset description.
+* domain_name: dataset domain name, e.g.: data.artium.org
+* uri_id_part: used to generate Identifier URI-s, e.g.: ”id” URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
+* uri_doc_part: used to generate Document URI-s, e.g.: ”doc” URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_def_part: used to generate the Ontology URI-s, e.g.: ”def” URI: http://data.szepmuveszeti.hu/def/museumcollection
+* uri_concept_part: used in all URI types as a prefix to give a description of the dataset and the subset in the URI, e.g.: concept part of dataset: ”data”, concept part of subset: ”museumcollection” URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
+* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* sparql_endpoint_uri: SPARQL endpoint URI.
 * sparql_endpoint_login:
 * sparql_endpoint_password:
 * public_sparql_endpoint_uri:
