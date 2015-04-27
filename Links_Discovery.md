@@ -67,7 +67,6 @@ This table contains the following fields grouped by configuration parameters fie
     * output_login: the login of the SPARQL endpoint indicated by the output_uri field.
     * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
     * output_graph: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the output_uri field.
-    * config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
     * tmp_dir: the name of the temporary folder to be used by the Links Discovery module to:
         * generate the subjob configuration file containing the parameters to connect to the relational DB
         * generate the SILK configuration file.
