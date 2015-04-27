@@ -107,7 +107,10 @@ This table contains the following fields:
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
 
 # Configuration file
-The Linked Data Server module uses an ISQL commands file that contains the ISQL commands to create the URL rewrite rules. There are two ISQL command files:
+The Linked Data Server module uses ISQL commands files that contain the ISQL commands to create the URL rewrite rules for the datasets and the subsets. There are two default ISQL command files:
+* One is the default one for the datasets, that creates the following  rewrite rules:
+    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
+    + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
 * One is the default one of Aliada, that creates two rewrite rules:
     + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
     + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
