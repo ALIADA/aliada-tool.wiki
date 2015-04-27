@@ -1,16 +1,17 @@
 # Linked Data Server
 The Linked Data Server module makes the URIs of Aliada´s dataset dereferenceable. This means that when a URI of a resource is accessed from an HTML or RDF browser, the server returns the HTML or RDF description and not a 404 Not Found error instead. 
 The following request formats are handled:
-* RDF XML: application/rdf+xml
-* JSON: application/rdf+json
+* RDF XML: application/rdf+xml, ".rdf"
+* JSON: application/rdf+json, ".json"
 * JSON-LD: application/ld+json
-* N3/Turtle: text/rdf+n3
-* HTML: text/html
+* N3/Turtle: text/rdf+n3, ".ttl"
+* HTML: text/html, ".html"
 * TEXT: text/plain (N-Triples)
+* OPAC: ".opac"
 
 This module executes several ISQL commands in the RDF store that create several URL rewrite rules so that when an URI of the dataset is requested, the server translates it to the corresponding SPARQL or redirection.
 
-It also creates the default page for the generated dataset, where the following information is presented:
+It also creates the default web page for the generated dataset, where the following information is presented:
 * A description of the dataset.
 * The URL of the data source from where the dataset has been generated.
 * The dataset generation date.
@@ -121,6 +122,12 @@ This table contains the following fields:
 # Configuration file
 The Linked Data Server module uses ISQL commands files that contain the ISQL commands to create the URL rewrite rules for the datasets and the subsets. There are two default ISQL command files:
 * One is the default one for the datasets, that creates the following  rewrite rules:
+    + Create the folder for the default web page of the dataset.
+    + Identifier URI-s are 303 redirected to their corresponding Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", application/ld.json, text/plain.
+    + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+    + LIst URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+
+
     + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
     + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
 * One is the default one of Aliada, that creates two rewrite rules:
