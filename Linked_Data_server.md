@@ -72,13 +72,39 @@ This table contains the following fields grouped by configuration parameters fie
 
 ## Table aliada.dataset
 This table contains the following fields:
-* job_id
-* Configuration fields:
+* datasetId: 
+* organisationId:
+* dataset_desc:
+* domain_name:
+* uri_id_part:
+* uri_doc_part:
+* uri_def_part:
+* uri_concept_part:
+* uri_set_part:
+* listening_host:
+* virtual_host:
+* sparql_endpoint_uri:
+* sparql_endpoint_login:
+* sparql_endpoint_password:
+* public_sparql_endpoint_uri:
+* dataset_author:
+* ckan_dataset_name:
+* dataset_long_desc:
+* dataset_source_url:
+* license_ckan_id:
+* license_url:
+* isql_commands_file_dataset:
+* dataset_web_page_root:
 
 ## Table aliada.subset
 This table contains the following fields:
-* job_id
-* Configuration fields:
+* datasetId:
+* subsetId:
+* subset_desc:
+* uri_concept_part:
+* graph_uri:
+* links_graph_uri:
+* isql_commands_file_subset:
 
 # Configuration file
 The Linked Data Server module uses an ISQL commands file that contains the ISQL commands to create the URL rewrite rules. There are two ISQL command files:
