@@ -10,6 +10,18 @@ The following request formats are handled:
 
 This module executes several ISQL commands in the RDF store that create several URL rewrite rules so that when an URI of the dataset is requested, the server translates it to the corresponding SPARQL or redirection.
 
+It also creates the default page for the generated dataset, where the following information is presented:
+* A description of the dataset.
+* The URL of the data source from where the dataset has been generated.
+* The dataset generation date.
+* The dataset license.
+* The SPARQL endpoint of the dataset
+* The vocabulary used (e.g.:ALIADA ontology).
+* The number of triples in the dataset.
+* The list of resources of the dataset.
+* The list of subsets included in the datsets and the list of resources of each of them
+ 
+
 # REST Interface
 The Linked Data Server module provides a RESTful interface. It offers the following services:
 
