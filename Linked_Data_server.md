@@ -8,7 +8,6 @@ The following request formats are handled:
 * N3/Turtle: text/rdf+n3
 * HTML: text/html
 * TEXT: text/plain (N-Triples)
-
 <BR>
 This module executes several ISQL commands in the RDF store that create several URL rewrite rules so that when an URI of the dataset is requested, the server translates it to the corresponding SPARQL or redirection.
 
