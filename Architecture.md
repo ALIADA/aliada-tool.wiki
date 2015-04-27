@@ -14,6 +14,3 @@ The rest of datasets – Library of Congress Subject Headings, lobid, VIAF and O
  * Linked Data Server. . Its objective is to make the URIs of an ALIADA´s dataset dereferenceable. This means that when a URI of a resource is accessed from a Linked data Server, it returns its RDF description and not a 404 Not Found error instead. This way, it will also make it possible that the datasets in the LOD cloud are connected. This is carried out by configuring several URL rewrite rules in Virtuoso.
 In case an end-user accesses an URI of an ALIADA dataset via web browser, a dedicated web page of the specific resource is shown. If the publishing institution runs an OPAC - as it happens in the case of ALIADA’s partners ARTIUM and MFAB -, the user will be provided with the OPAC’s (Online Public Access Catalogue) page for the specific resource.
 * CKAN Datahub Page Creation. This component creates a page for the generated dataset in CKAN Datahub, by using the API provided by CKAN.
-
-
-
