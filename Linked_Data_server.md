@@ -41,8 +41,10 @@ Here is an example in JSON format:
         }
 
 # Relational DB tables used
-The Links Discovery module uses one table:
+The Links Discovery module uses the following tables:
 * Table `aliada`.`linkeddataserver_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DB, that is the IU module. The state related fields are set by the job itself.
+* Table `aliada`.`dataset`. This table is used for saving information about the dataset to be created by the ALIADA tool when converting the input records into RDF.
+* Table `aliada`.`subset`. This table is used for saving information about the subsets of a dataset.
 
 ## Table aliada.linkeddataserver_job_instances
 This table contains the following fields grouped by configuration parameters fields and state related fields:
@@ -67,6 +69,16 @@ This table contains the following fields grouped by configuration parameters fie
 * State fields:
     * start_date
     * end_date
+
+## Table aliada.dataset
+This table contains the following fields:
+* job_id
+* Configuration fields:
+
+## Table aliada.subset
+This table contains the following fields:
+* job_id
+* Configuration fields:
 
 # Configuration file
 The Linked Data Server module uses an ISQL commands file that contains the ISQL commands to create the URL rewrite rules. There are two ISQL command files:
