@@ -87,7 +87,8 @@ This table contains the following fields grouped by configuration parameters fie
     * name: the name of the subjob. This field is for descriptive purposes.
     * config_file: the whole path of the configuration file for SILK.
     * num_threads: the number of threads to be passed as input parameter to SILK.
-    * reload: the flag (true-false) to be passed as input parameter to SILK.
+    * reload_source: the flag (true-false) to be passed as input parameter to SILK, indicating to reload or not the source dataset, that is, the ALIADA generated dataset.
+    * reload_target: the flag (true-false) to be passed as input parameter to SILK, indicating to reload or not the target dataset, that is, the external dataset.
     * output_uri: the URI of the SPARQL endpoint where to upload the files containing the triples of the generated links.
     * output_login: the login of the SPARQL endpoint indicated by the output_uri field.
     * output_password: the password of the SPARQL endpoint indicated by the output_uri field.
