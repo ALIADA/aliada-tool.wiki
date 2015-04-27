@@ -125,11 +125,10 @@ The Linked Data Server module uses ISQL commands files that contain the ISQL com
     + Create the folder for the default web page of the dataset.
     + Identifier URI-s are 303 redirected to their corresponding Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", application/ld.json, text/plain.
     + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-    + LIst URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+    + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
 
 
-    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
-    + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
+    
 * One is the default one of Aliada, that creates two rewrite rules:
     + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
     + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
