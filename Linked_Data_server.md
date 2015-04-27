@@ -102,7 +102,7 @@ This table contains the following fields:
 * subsetId: subset identifier.
 * subset_desc: subset description.
 * uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
-* graph_uri: URI of the graph in Virtuoso where the generated RDF is saved.
+* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
 * links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
 
