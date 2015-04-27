@@ -57,9 +57,13 @@ This table contains the following fields grouped by configuration parameters fie
     * listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
     * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
     * isql_command_path: full path to the ISQL command.
-    * isql_commands_file: full path of the ISQL commands file to execute.
-    * isql_commands_file_default: full path of the ISQL commands default file to execute. If the isql_commands_file is null or it does not exist, this one will be used.
-<BR>
+    * isql_commands_file_dataset_default: full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used.
+    * isql_commands_file_subset_default: full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used.
+    * virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset will be generated.
+    * aliada_ontology: ALIADA ontology URI, for dereferencing the vocabulary used for the generated dataset.
+    * datasetId: dataset identifier to get the dataset information from `dataset` table.
+    * organisationId: organization identifier to get the organization information from `organisation` table.
+    * tmp_dir: the name of the temporary folder to be used to store temporarily the organisation logo image. Afterwards, it will copied to the web page folder of the dataset.
 * State fields:
     * start_date
     * end_date
@@ -77,4 +81,3 @@ In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" o
 * isql_id_rewrite_rules_html_default.sql : This file contains the RDF rewrite rule and the default rewrite rule for HTML.
 * isql_id_rewrite_rules_html_mfab.sql : This file contains the RDF rewrite rule and the HTML rewrite rule for rendering the content presented by http://www.szepmuveszeti.hu/adatlap/.
 * isql_id_rewrite_rules_html_artium.sql : This file contains the RDF rewrite rule and the HTML rewrite rule for rendering the content presented by the OPAC of ARTIUM http://biblioteca.artium.org/Record/.
-
