@@ -1,6 +1,15 @@
 # Linked Data Server
 The Linked Data Server module makes the URIs of Aliada´s dataset dereferenceable. This means that when a URI of a resource is accessed from an HTML or RDF browser, the server returns the HTML or RDF description and not a 404 Not Found error instead. 
 <BR>
+The following request formats are handled:
+* RDF XML: application/rdf+xml
+* JSON: application/rdf+json
+* JSON-LD: application/ld+json
+* N3/Turtle: text/rdf+n3
+* HTML: text/html
+* TEXT: text/plain (N-Triples)
+
+<BR>
 This module executes several ISQL commands in the RDF store that create several URL rewrite rules so that when an URI of the dataset is requested, the server translates it to the corresponding SPARQL or redirection.
 
 # REST Interface
