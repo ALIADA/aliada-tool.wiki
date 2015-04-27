@@ -1,7 +1,7 @@
 # Links Discovery
-The Links Discovery module programs several processes (subjobs) with the LINUX crontab utility. Each of these processes (subjobs) is the `links-discovery-task-runner.sh` shell script that executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes the SILK library functions to discover new links.
+The Links Discovery module programs several processes (subjobs) with the LINUX crontab utility. Each of these processes (subjobs) is the `links-discovery-task-runner.sh` shell script that executes the Java class `eu.aliada.linksDiscovery.impl.LinkingProcess`, which in turn executes either the SILK library functions (only when the external dataset provides a public SPARQL endpoint) or calls the ad-hoc API provided by the external dataset to discover new links.
 <BR>
-The Links Discovery module programs these processes (subjobs) to be executed at one hour intervals. These processes (subjobs) will search for the links of the Aliada dataset with other datasets in the Open Linked Data Cloud, such as DBpedia, Geonames, etc. There will be one process (subjob) programmed for each dataset in the Open linked Data Cloud to link with.
+The Links Discovery module programs these processes (subjobs) to be executed. These processes (subjobs) will search for the links of the Aliada dataset with other datasets in the Open Linked Data Cloud, such as DBpedia, Geonames, etc. There will be one process (subjob) programmed for each dataset in the Open linked Data Cloud to link with.
 <BR>
 The `links-discovery-task-runner.sh` shell script and the `eu.aliada.linksDiscovery.impl.LinkingProcess` Java class are in the `aliada-links-discovery-application-client` software module.
 
