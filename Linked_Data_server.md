@@ -41,7 +41,7 @@ Here is an example in JSON format:
         }
 
 # Relational DB tables used
-The Links Discovery module uses the following tables:
+The Linked Data Server module uses the following tables:
 * Table `aliada`.`linkeddataserver_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DB, that is the IU module. The state related fields are set by the job itself.
 * Table `aliada`.`dataset`. This table is used for saving information about the dataset to be created by the ALIADA tool when converting the input records into RDF.
 * Table `aliada`.`subset`. This table is used for saving information about the subsets of a dataset.
