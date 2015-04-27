@@ -86,7 +86,7 @@ This table contains the following fields grouped by configuration parameters fie
 * job_id
 * subjob_id
 * Configuration fields:
-    * name: the name of the subjob, which includes the name of the external dataset to link with (e.g.: ALIADA_DBPedia). This field is for descriptive purposes.
+    * name: the name of the subjob, which includes the name of the external dataset to link with (e.g.: ALIADA_DBPedia). 
     * config_file: the whole path of the configuration file for SILK.
     * num_threads: the number of threads to be passed as input parameter to SILK. 1 by default.
     * reload_source: the flag (true-false) to be passed as input parameter to SILK, indicating to reload or not the source dataset, that is, the ALIADA generated dataset. False by default.
