@@ -76,35 +76,35 @@ This table contains the following fields:
 * organisationId: organization identifier
 * dataset_desc: dataset description.
 * domain_name: dataset domain name, e.g.: data.artium.org
-* uri_id_part: used to generate Identifier URI-s, e.g.: ”id” URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
-* uri_doc_part: used to generate Document URI-s, e.g.: ”doc” URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
-* uri_def_part: used to generate the Ontology URI-s, e.g.: ”def” URI: http://data.szepmuveszeti.hu/def/museumcollection
-* uri_concept_part: used in all URI types as a prefix to give a description of the dataset and the subset in the URI, e.g.: concept part of dataset: ”data”, concept part of subset: ”museumcollection” URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_id_part: used to generate Identifier URI-s, e.g.: ”id”, URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
+* uri_doc_part: used to generate Document URI-s, e.g.: ”doc”, URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_def_part: used to generate the Ontology URI-s, e.g.: ”def”, URI: http://data.szepmuveszeti.hu/def/museumcollection
+* uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
 * uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
 * listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
 * sparql_endpoint_uri: SPARQL endpoint URI.
-* sparql_endpoint_login:
-* sparql_endpoint_password:
-* public_sparql_endpoint_uri:
-* dataset_author:
-* ckan_dataset_name:
-* dataset_long_desc:
-* dataset_source_url:
-* license_ckan_id:
-* license_url:
-* isql_commands_file_dataset:
-* dataset_web_page_root:
+* sparql_endpoint_login: SPARQL endpoint user name.
+* sparql_endpoint_password: SPARQL endpoint password.
+* public_sparql_endpoint_uri: public SPARQL endpoint URI.
+* dataset_author: dataset author name. E.g.: Aliada Consortium.
+* ckan_dataset_name: dataset name in CKAN datahub.
+* dataset_long_desc: dataset long description for CKAN datahub.
+* dataset_source_url: URL of the data source from where the dataset has been generated.
+* license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero.
+* license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
+* isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field will be used.
+* dataset_web_page_root: full path of the dataset web page folder.
 
 ## Table aliada.subset
 This table contains the following fields:
-* datasetId:
-* subsetId:
-* subset_desc:
-* uri_concept_part:
-* graph_uri:
-* links_graph_uri:
-* isql_commands_file_subset:
+* datasetId: dataset identifier.
+* subsetId: subset identifier.
+* subset_desc: subset description.
+* uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* graph_uri: URI of the graph in Virtuoso where the generated RDF is saved.
+* links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
+* isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
 
 # Configuration file
 The Linked Data Server module uses an ISQL commands file that contains the ISQL commands to create the URL rewrite rules. There are two ISQL command files:
