@@ -131,15 +131,6 @@ The Linked Data Server module uses ISQL commands files that contain the ISQL com
     + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
     + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
 
-
-    
-* One is the default one of Aliada, that creates two rewrite rules:
-    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
-    + Another one for rendering the content of the resource in HTML format, where its content is the RDF presented inside an HTML page.
-* The other is the specific one for that dataset, that creates two rewrite rules:
-    + One for rendering the content of the resource in RDF format. It executes an SPARQL over Aliada´s dataset.
-    + Another one for rendering the content of the resource in the same HTML format as the library and/or collection management system does. For example, the corresponding OPAC page of Artium. For composing a new rule of this kind, "regexp" must be known, as the rule is written following the same phylosophy than regexp.
-
 In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" of Aliada´s code, the following ISQL command files can be found:
 * isql_rewrite_rules_dataset_default.sql : This file contains the default URL rewrite rules for the datasets.
 * isql_rewrite_rules_subset_default.sql : This file contains the default URL rewrite rules for the subsets.
