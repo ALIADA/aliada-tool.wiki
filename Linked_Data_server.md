@@ -129,7 +129,7 @@ The Linked Data Server module uses ISQL commands files that contain the ISQL com
     + Ontology URI-s. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
 * The default ISQL command file for the subsets, that creates the following  rewrite rules:
     + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-    + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
+    + List URI-s of a subset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
 
 In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" of Aliada´s code, the following ISQL command files can be found:
 * isql_rewrite_rules_dataset_default.sql : This file contains the default URL rewrite rules for the datasets.
