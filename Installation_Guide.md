@@ -40,6 +40,10 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
 
 
+The "aliada-ontology.owl" file contains ALIADA ontology.
+The "languages.rdf", "countries.rdf" and "gacs.rdf" files are dumps of the MARC Codes of the languages, countries and geographical areas respectivelly.
+the "SPARQL-AUTH USERNAME" and "SPARQL-AUTH PASSWORD" will be replaced by the user and password to be used for the SPARQL authorised user.
+
 ## Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
