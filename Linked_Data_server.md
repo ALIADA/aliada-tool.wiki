@@ -79,10 +79,6 @@ This table contains the following fields grouped by configuration parameters fie
     * store_sql_port: port of the RDF store for SQL access.
     * sql_login: the login of the SQL access.
     * sql_password: the password of the SQL access.
-    * graph: the URI of the dataset graph of Aliada.
-    * dataset_base: the URI prefix of all resources URIs in the dataset.
-    * listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
-    * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
     * isql_command_path: full path to the ISQL command.
     * isql_commands_file_dataset_default: full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used.
     * isql_commands_file_subset_default: full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used.
