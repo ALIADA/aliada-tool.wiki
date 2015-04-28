@@ -171,7 +171,7 @@ The following changes must be applied to the `/etc/sudoers` file of the system, 
 ## Step 4: Create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
-https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
+https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database
  
 Assuming you have a database user with the right grants, execute, in order the following scripts:
 
