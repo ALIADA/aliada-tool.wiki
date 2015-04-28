@@ -21,7 +21,19 @@ It also creates the default web page for the generated dataset, where the follow
 * The number of triples in the dataset.
 * The list of resources of the dataset.
 * The list of subsets included in the datsets and the list of resources of each of them
- 
+
+To understand the URI de-referentiation table shown below, the terms used in it are explained next.
+The URI-s are composed of the following parameters:
+* {domain} : domain name of the dataset, e.g.: data.szepmuveszeti.hu, data.artium.org, etc.
+* {id} : used in Identifier URI-s, e.g.: ”id” URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
+* {doc} : used in Document URI-s, e.g.: ”doc” URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* {def} : : used in Ontology URI-s, e.g.: ”def” URI: http://data.szepmuveszeti.hu/def/museumcollection
+* {concept} : used in all URI types as a prefix to give a description of the dataset and the subset in the URI, e.g.: concept part of dataset: ”data”, concept part of subset: ”museumcollection” URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+
+These parameters are set in the dataset and subset DB tables.
+
+The following table shows the URI dereferenciation carried out by the LInked Data Server module:
+
 
 # REST Interface
 The Linked Data Server module provides a RESTful interface. It offers the following services:
