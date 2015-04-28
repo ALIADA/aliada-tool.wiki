@@ -1,5 +1,6 @@
 # CKAN Datahub Page Creation
 The CKAN Datahub Page Creation module creates a page in CKAN Datahub for a dataset. This is carried out by using the CKAN API, which follows a RESTful style and uses JSON by default.
+
 This module publishes the dataset automatically inserting the following data about it:
 * A description of the dataset
 * The author of the dataset
