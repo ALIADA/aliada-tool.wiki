@@ -175,11 +175,11 @@ https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database
  
 Assuming you have a database user with the right grants, execute, in order the following scripts:
 
-[00-aliada-admin.sql](https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)   
-[01-aliada-rdfizer.sql](https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database/01-aliada-rdfizer.sql)   
-[02-aliada-linksdiscovery.sql](https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database/02-aliada-linksdiscovery.sql)   
-[03-aliada-linkeddataserver.sql](https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database/03-aliada-linkeddataserver.sql) 
-[04-aliada-ckancreation.sql](https://github.com/agazzarini/aliada-tool/tree/master/aliada/src/site/database/04-aliada-ckancreation.sql) 
+[00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)   
+[01-aliada-rdfizer.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/01-aliada-rdfizer.sql)   
+[02-aliada-linksdiscovery.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/02-aliada-linksdiscovery.sql)   
+[03-aliada-linkeddataserver.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/03-aliada-linkeddataserver.sql)   
+[04-aliada-ckancreation.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/04-aliada-ckancreation.sql) 
 
 At the end you will have required tables for each module.
 
