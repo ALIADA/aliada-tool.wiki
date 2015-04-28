@@ -34,7 +34,7 @@ These parameters are set in the dataset and subset DB tables.
 
 The following table shows the URI dereferenciation carried out by the LInked Data Server module:
 
-
+![URI dereferencing table](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/URIDereferencingTable.png)
 # REST Interface
 The Linked Data Server module provides a RESTful interface. It offers the following services:
 
