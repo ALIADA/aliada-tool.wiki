@@ -29,8 +29,7 @@ The services will return an XML or JSON structure with the following information
 Here is an example in JSON format:
 
         {
-            "ckanDatasetURL":"http://datahub.io/dataset/datos-artium-org","ckanOrgURL":"htt
-p://datahub.io/organization/artium","endDate":"2015-04-22T13:05:41","id":188,"st
+            "ckanDatasetURL":"http://datahub.io/dataset/datos-artium-org","ckanOrgURL":"http://datahub.io/organization/artium","endDate":"2015-04-22T13:05:41","id":188,"st
 artDate":"2015-04-22T13:04:58","status":"finished"
         }
 
