@@ -1,4 +1,34 @@
 # CKAN Datahub Page Creation
+The CKAN Datahub Page Creation module creates a page in CKAN Dtahub of the dataset to be published. This is carried out by using the CKAN API, which follows a RESTful style and uses JSON by default.
+This module publishes the dataset automatically inserting the following data about it:
+* A description of the dataset
+* The author of the dataset
+* The source of the dataset
+* The license of the dataset
+* Resources associated to it:
+    + The dataset SPARQL endpoint
+    + The compressed dataset dump files (one dump file for every subset).
+    + Void file in Turtle format describing the dataset. 
+
+The Void file describing the dataset contains the following information:
+* The web home page of the dataset
+* The dataset page in CKAN Datahub
+* The title of the dataset
+* The description of the dataset
+* The publisher of the dataset
+* The source of the dataset
+* The day the dataset was created
+* The contributor to the the dataset creation process (ALIADA consortium)
+* The license of the dataset
+* The SPARQL endpoint of the dataset
+* The vocabulary used by the dataset (ALIADA ontology)
+* The number of triples of the dataset
+* The data dumps of the dataset
+* The subsets of the dataset
+* For each subset:
+    + The title of the subset
+    + The number of triples of the subset
+
 
 # REST Interface
 The CKAN Datahub Page Creation module provides a RESTful interface. It offers the following services:
