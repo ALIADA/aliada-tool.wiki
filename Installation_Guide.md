@@ -4,7 +4,7 @@ The following section will guide you through the installation steps of each modu
 ## Prerequisites
 The following software is assumed as available on the target machine. At the end of this page you can find a set of download links.
 
-* JDK 7 
+* JDK 8 
 * MySQL 5.5.x: this is not a strict requirement since we are using JDBC and plain standard SQL. However, provided DDL scripts have been tested on MySQL so in case there's a bit of work to do for other databases;
 * Virtuoso Open-Source Edition v7.1
 * Apache Tomcat 6.x or 7.x: as with the database, this is not a strict requirement because ALIADA modules are plain and standard JEE 6 modules. That means you could use your favourite Servlet Engine or Application Server (compliant with that specs level). However this guide will refer to Apache Tomcat.  
