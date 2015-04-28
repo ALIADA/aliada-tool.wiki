@@ -73,23 +73,26 @@ The CKAN Datahub Page Creation module uses the following tables:
 This table contains the following fields grouped by configuration parameters fields and state related fields:
 * job_id
 * Configuration fields:
+    * ckan_api_url: URL of the RESTful API of CKAN Datahub.
+    * ckan_api_key: Key to use the RESTful API of CKAN Datahub.
+    * tmp_dir: the name of the temporary folder to be used to store temporarily the organisation logo image. Afterwards, it will copied to a folder under the web page folder of the dataset. 
     * store_ip: IP address of the machine where the RDF store resides.
     * store_sql_port: port of the RDF store for SQL access.
     * sql_login: the login of the SQL access.
     * sql_password: the password of the SQL access.
-    * graph: the URI of the dataset graph of Aliada.
-    * dataset_base: the URI prefix of all resources URIs in the dataset.
-    * listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
-    * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
     * isql_command_path: full path to the ISQL command.
     * isql_commands_file_dataset_default: full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used.
-    * isql_commands_file_subset_default: full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used.
+    * isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file. 
     * virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset will be generated.
-    * aliada_ontology: ALIADA ontology URI, for dereferencing the vocabulary used for the generated dataset.
+    * aliada_ontology: ALIADA ontology URI.
+    * org_name: organization name.
+    * org_description: organization description.
+    * org_home_page: organization home page.
     * datasetId: dataset identifier to get the dataset information from `dataset` table.
     * organisationId: organization identifier to get the organization information from `organisation` table.
-    * tmp_dir: the name of the temporary folder to be used to store temporarily the organisation logo image. Afterwards, it will copied to the web page folder of the dataset.
 * State fields:
+    * ckan_org_url: the URL of the organization page in CKAN datahub
+    * ckan_dataset_url: the URL of the dataset page in CKAN datahub
     * start_date
     * end_date
 
