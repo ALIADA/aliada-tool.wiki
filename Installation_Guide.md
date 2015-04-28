@@ -361,7 +361,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
 ## Download links
 
-* JDK 7: http://java.com/en/download
+* JDK 8: http://java.com/en/download
 * MySQL 5.5.x: http://dev.mysql.com/downloads/mysql
 * Virtuoso Open-Source Edition: http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main
 * Apache Tomcat: http://tomcat.apache.org
