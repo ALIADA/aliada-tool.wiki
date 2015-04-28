@@ -82,7 +82,7 @@ This table contains the following fields grouped by configuration parameters fie
     * sql_password: the password of the SQL access.
     * isql_command_path: full path to the ISQL command.
     * isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file. 
-    * virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset will be generated.
+    * virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset resides.
     * aliada_ontology: ALIADA ontology URI.
     * org_name: organization name.
     * org_description: organization description.
