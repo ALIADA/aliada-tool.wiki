@@ -66,8 +66,8 @@ Here is an example in JSON format:
 # Relational DB tables used
 The CKAN Datahub Page Creation module uses the following tables:
 * Table `aliada`.`ckancreation_job_instances`. This table is used for saving the configuration parameters and the state of each job instance. The configuration parameters are set by the module that creates the job instance in the DB, that is the IU module. The state related fields are set by the job itself.
-* Table `aliada`.`dataset`. This table is used for saving information about the dataset to be created by the ALIADA tool when converting the input records into RDF.
-* Table `aliada`.`subset`. This table is used for saving information about the subsets of a dataset.
+* Table `aliada`.`dataset`. This table contains information about the dataset to be published in CKAN Datahub.
+* Table `aliada`.`subset`. This table contains information about the subsets of a dataset.
 
 ## Table aliada.ckancreation_job_instances
 This table contains the following fields grouped by configuration parameters fields and state related fields:
