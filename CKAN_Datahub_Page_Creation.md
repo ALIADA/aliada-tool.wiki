@@ -131,22 +131,3 @@ This table contains the following fields:
 * links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
 
-# Configuration file
-The Linked Data Server module uses ISQL commands files that contain the ISQL commands to create the URL rewrite rules for the datasets and the subsets. There are two default ISQL command files:
-* The default ISQL command file for the datasets, that creates the following  rewrite rules:
-    + Create the folder for the default web page of the dataset.
-    + Identifier URI-s are 303 redirected to their corresponding Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", application/ld.json, text/plain.
-    + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-    + List URI-s of a dataset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-    + Ontology URI-s. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-* The default ISQL command file for the subsets, that creates the following  rewrite rules:
-    + Document URI-s. Supported formats: ".ttl", ".rdf", ".json", ".html", ".opac", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-    + List URI-s of a subset. Supported formats: ".ttl", ".rdf", ".json", text/rdf+n3, application/rdf+xml, application/rdf+json, application/ld+json, text/plain.
-
-In folder "aliada-tool /aliada/aliada-linked-data-server/src /main/resources/" of Aliada´s code, the following ISQL command files can be found:
-* isql_rewrite_rules_dataset_default.sql : This file contains the default URL rewrite rules for the datasets.
-* isql_rewrite_rules_subset_default.sql : This file contains the default URL rewrite rules for the subsets.
-* isql_rewrite_rules_dataset_mfab.sql : This file contains the URL rewrite rules for the MFAB dataset, considering that the OPAC representation is provided by http://www.szepmuveszeti.hu/adatlap/.
-* isql_rewrite_rules_subset_mfab.sql : This file contains the URL rewrite rules for the MFAB subsets, considering that the OPAC representation is provided by http://www.szepmuveszeti.hu/adatlap/.
-* isql_rewrite_rules_dataset_artium.sql : This file contains the URL rewrite rules for the ARTIUM dataset, considering that the OPAC representation is provided by http://biblioteca.artium.org/Record/.
-* isql_rewrite_rules_subset_artium.sql : This file contains the URL rewrite rules for the ARTIUM subsets, considering that the OPAC representation is provided by http://biblioteca.artium.org/Record/.
