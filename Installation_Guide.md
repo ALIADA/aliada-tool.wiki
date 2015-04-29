@@ -266,7 +266,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      ...
      14:24:53,140 INFO  [ApplicationLifecycleListener] <LinkedDataServer-00001> : LinkedDataServer is starting...  
 
-## Step 5: Configure organization and datasets from admin area of UI fo ALIADA tool
+## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
      isql localhost:1111 dba dba aliada_new_graph.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
