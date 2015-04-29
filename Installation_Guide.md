@@ -183,7 +183,7 @@ Assuming you have a database user with the right grants, execute, in order the f
 
 At the end you will have required tables for each module.
 
-The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table, containing the following values, which can be changed from the "admin" area of ALIADA tool UI:
+The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table, containing the following values, some of which can be changed from the "admin" area of ALIADA tool UI:
 
  * org_name: 'artium' (organization name)
  * org_path: '/usr/share/tomcat/upload/' (folder where to upload the records files to import in ALIADA)
@@ -199,26 +199,15 @@ The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/alia
  * sql_login: 'dba' (the login of the SQL access)
  * sql_password: 'dba' (the password of the SQL access)
  * isql_command_path: '/home/virtuoso/bin/isql' (full path to the ISQL command)
- * isql_commands_file_dataset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_global.sql' (full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used)
- * isql_commands_file_subset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_subset_default.sql' (full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used)
- * isql_commands_file_graph_dump: '/home/aliada/ckan-datahub-page-creation/config/dump_one_graph_nt.sql' (full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file)
- * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp' (full path of Virtuoso HTTP server root folder, where the web page for the dataset will be created)
- * ckan_api_url: 'http://datahub.io/api/action' (URL of the RESTful API of CKAN Datahub)
- * ckan_api_key: 'xxxxxx' (Key to use the RESTful API of CKAN Datahub)
+ * isql_commands_file_dataset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_global.sql' (full path of the ISQL commands default file to execute for the dataset from the Linked Data Server module. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used)
+ * isql_commands_file_subset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_subset_default.sql' (full path of the ISQL commands default file to execute for the subset from the Linked Data Server module. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used)
+ * isql_commands_file_graph_dump: '/home/aliada/ckan-datahub-page-creation/config/dump_one_graph_nt.sql' (full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file, used in CKAN Datahub Page Creation module)
+ * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp' (full path of Virtuoso HTTP server root folder, where the web page for the dataset will be created from the Linked Data Server module)
+ * ckan_api_url: 'http://datahub.io/api/action' (URL of the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module)
+ * ckan_api_key: 'xxxxxx' (Key to use the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module)
  * dataset_author: 'Aliada Consortium' (author of the generated RDF dataset with ALIADA tool)
- * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql'
- * aliada_tool_hostname: 'aliada.scanbit.net' ()
-
-Initialise `aliada`.`organisation` table columns with the following values:
-
-Initialise `aliada`.`graph` table columns with the following values:
-
-* graph_uri: the GRAPH_NAME value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph.
-* dataset_base:  the URI prefix of all resources URIs in the dataset. 
-* listening_host: the LHOST value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph 
-* virtual_host: the VHOST value used in [Step 2](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso) to create the graph
-* organisationId: the id, in table `aliada`.`organisation`, of the organization the graph belongs to.
-
+ * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql' (full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool) 
+ * aliada_tool_hostname: 'aliada.scanbit.net' (name of the host of ALIADA tool, to be used to allow to redirect URL requests from ALIADA tool to the SPARQL endpoint of Virtuoso. This is related to "Cross-Origin Resource Sharing	" issue)
 
 ## Step 5: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
