@@ -185,29 +185,29 @@ At the end you will have required tables for each module.
 
 The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table, containing the following values, which can be changed from the "admin" area of ALIADA tool UI:
 
- * org_name: 'artium'
- * org_path: '/usr/share/tomcat/upload/'
- * org_catalog_url: 'http://aliada.artium.org'
- * org_description: 'Basque Museum-Center of Contemporary Art'
- * org_home_page: 'http://www.artium.org/'
- * aliada_ontology: 'http://aliada-project.eu/2014/aliada-ontology#' (the URI of ALIADA ontology)
- * tmp_dir: '/home/aliada/tmp'
- * linking_client_app_bin_dir: '/home/aliada/links-discovery/bin/'
- * linking_client_app_user: 'linking'
- * store_ip: 'localhost'
- * store_sql_port: 1111
- * sql_login: 'dba' (SPARQL-AUTH USERNAME)
- * sql_password: 'dba' (SPARQL-AUTH PASSWORD)
- * isql_command_path: '/home/virtuoso/bin/isql'
- * isql_commands_file_dataset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_global.sql'
- * isql_commands_file_subset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_subset_default.sql'
- * isql_commands_file_graph_dump: '/home/aliada/ckan-datahub-page-creation/config/dump_one_graph_nt.sql'
- * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp'
- * ckan_api_url: 'http://datahub.io/api/action'
- * ckan_api_key: 'xxxxxx'
- * dataset_author: 'Aliada Consortium'
+ * org_name: 'artium' (organization name)
+ * org_path: '/usr/share/tomcat/upload/' (folder where to upload the records files to import in ALIADA)
+ * org_catalog_url: 'http://aliada.artium.org' (URL of the catalog where the original records reside)
+ * org_description: 'Basque Museum-Center of Contemporary Art' (organization description)
+ * org_home_page: 'http://www.artium.org/' (organization home page)
+ * aliada_ontology: 'http://aliada-project.eu/2014/aliada-ontology#' (The URI of ALIADA ontology)
+ * tmp_dir: '/home/aliada/tmp' (temporary folder used by ALIADA modules to create temporal files)
+ * linking_client_app_bin_dir: '/home/aliada/links-discovery/bin/' (the name of the folder where the `links-discovery-task-runner.sh` shell script has been installed for the Links Discovery module.)
+ * linking_client_app_user: 'linking' (the machine´s user for whom the crontab will be programmed to execute the `links-discovery-task-runner.sh` shell script of the Links Discovery module)
+ * store_ip: 'localhost' (IP address of the machine where the RDF store resides)
+ * store_sql_port: 1111 (port of the RDF store for SQL access)
+ * sql_login: 'dba' (the login of the SQL access)
+ * sql_password: 'dba' (the password of the SQL access)
+ * isql_command_path: '/home/virtuoso/bin/isql' (full path to the ISQL command)
+ * isql_commands_file_dataset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_global.sql' (full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used)
+ * isql_commands_file_subset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_subset_default.sql' (full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used)
+ * isql_commands_file_graph_dump: '/home/aliada/ckan-datahub-page-creation/config/dump_one_graph_nt.sql' (full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file)
+ * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp' (full path of Virtuoso HTTP server root folder, where the web page for the dataset will be created)
+ * ckan_api_url: 'http://datahub.io/api/action' (URL of the RESTful API of CKAN Datahub)
+ * ckan_api_key: 'xxxxxx' (Key to use the RESTful API of CKAN Datahub)
+ * dataset_author: 'Aliada Consortium' (author of the generated RDF dataset with ALIADA tool)
  * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql'
- * aliada_tool_hostname: 'aliada.scanbit.net'
+ * aliada_tool_hostname: 'aliada.scanbit.net' ()
 
 Initialise `aliada`.`organisation` table columns with the following values:
 
