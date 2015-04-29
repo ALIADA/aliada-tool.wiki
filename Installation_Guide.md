@@ -293,6 +293,42 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
 
 ## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
+When ALIADA tool is already installed and running in the web application server, some data must be configured from the admin area of the the UI of ALIADA tool, before starting to import records.
+The URL of the tool will be http://localhost:8080/aliada-user-interface-2.0/. After logging in as admin/admin, access to the "admin" area. From there, the organization can be configured (name, logo, catalog URL, etc.) and the dataset-subsets can be created.
+To create a dataset, the following values must be provided:
+* datasetId: dataset identifier.
+* organisationId: organization identifier
+* dataset_desc: dataset description.
+* domain_name: dataset domain name, e.g.: data.artium.org
+* uri_id_part: used to generate Identifier URI-s, e.g.: ”id”, URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
+* uri_doc_part: used to generate Document URI-s, e.g.: ”doc”, URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_def_part: used to generate the Ontology URI-s, e.g.: ”def”, URI: http://data.szepmuveszeti.hu/def/museumcollection
+* uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
+* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* sparql_endpoint_uri: SPARQL endpoint URI.
+* sparql_endpoint_login: SPARQL endpoint user name.
+* sparql_endpoint_password: SPARQL endpoint password.
+* public_sparql_endpoint_uri: public SPARQL endpoint URI.
+* dataset_author: dataset author name. E.g.: Aliada Consortium.
+* ckan_dataset_name: dataset name in CKAN datahub.
+* dataset_long_desc: dataset long description for CKAN datahub.
+* dataset_source_url: URL of the data source from where the dataset has been generated.
+* license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero.
+* license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
+* isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field will be used.
+* dataset_web_page_root: full path of the dataset web page folder.
+
+And to create a subset, the following values must be provided:
+* datasetId: dataset identifier.
+* subsetId: subset identifier.
+* subset_desc: subset description.
+* uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
+* links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
+* isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
+
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
      isql localhost:1111 dba dba aliada_new_graph.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
