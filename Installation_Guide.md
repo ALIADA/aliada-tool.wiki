@@ -183,23 +183,33 @@ Assuming you have a database user with the right grants, execute, in order the f
 
 At the end you will have required tables for each module.
 
-Initialise `aliada`.`organisation` table columns with the following values:
+The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table, containing the following values, which can be changed from the "admin" area of ALIADA tool UI:
 
-* aliada_ontology: the URI of ALIADA ontology http://aliada-project.eu/2014/aliada-ontology/ 
-* linking_config_file:  “/home/aliada/links-discovery/config/linksdiscovery.properties”
-* tmp_dir:  “/home/aliada/tmp”
-* linking_client_app_bin_dir: “/home/aliada/links-discovery/bin/”
-* linking_client_app_user: “linking”
-* sparql_endpoint_uri:  “http://localhost:8890/sparql-auth” 
-* sparql_endpoint_login:  SPARQL-AUTH USERNAME
-* sparql_endpoint_password:  SPARQL-AUTH PASSWORD
-* store_ip:  “localhost” 
-* store_sql_port: 1111 
-* sql_login: ISQL USERNAME
-* sql_password:  ISQL PASSWORD
-* isql_command_path:  “/home/virtuoso/bin/isql”
-* isql_commands_file_default:  “/home/aliada/linked-data-server/config/isql_id_rewrite_rules_html_default.sql” 
-* public_sparql_endpoint_uri: “http://localhost:8890/sparql”
+ * org_name: 'artium'
+ * org_path: '/usr/share/tomcat/upload/'
+ * org_catalog_url: 'http://aliada.artium.org'
+ * org_description: 'Basque Museum-Center of Contemporary Art'
+ * org_home_page: 'http://www.artium.org/'
+ * aliada_ontology: 'http://aliada-project.eu/2014/aliada-ontology#' (the URI of ALIADA ontology)
+ * tmp_dir: '/home/aliada/tmp'
+ * linking_client_app_bin_dir: '/home/aliada/links-discovery/bin/'
+ * linking_client_app_user: 'linking'
+ * store_ip: 'localhost'
+ * store_sql_port: 1111
+ * sql_login: 'dba' (SPARQL-AUTH USERNAME)
+ * sql_password: 'dba' (SPARQL-AUTH PASSWORD)
+ * isql_command_path: '/home/virtuoso/bin/isql'
+ * isql_commands_file_dataset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_global.sql'
+ * isql_commands_file_subset_default: '/home/aliada/linked-data-server/config/isql_rewrite_rules_subset_default.sql'
+ * isql_commands_file_graph_dump: '/home/aliada/ckan-datahub-page-creation/config/dump_one_graph_nt.sql'
+ * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp'
+ * ckan_api_url: 'http://datahub.io/api/action'
+ * ckan_api_key: 'xxxxxx'
+ * dataset_author: 'Aliada Consortium'
+ * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql'
+ * aliada_tool_hostname: 'aliada.scanbit.net'
+
+Initialise `aliada`.`organisation` table columns with the following values:
 
 Initialise `aliada`.`graph` table columns with the following values:
 
