@@ -107,7 +107,7 @@ This table contains the following fields:
 * uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
 * uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
 * listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* virtual_host:  It will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting. It will have the same value than `dataset`.`domain_name`.
 * sparql_endpoint_uri: SPARQL endpoint URI.
 * sparql_endpoint_login: SPARQL endpoint user name.
 * sparql_endpoint_password: SPARQL endpoint password.
@@ -130,4 +130,3 @@ This table contains the following fields:
 * graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
 * links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
-
