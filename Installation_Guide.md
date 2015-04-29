@@ -86,6 +86,7 @@ The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/alia
 The fields in `aliada`.`organisation` table are the following: 
  * org_name: 'artium' (organization name)
  * org_path: '/usr/share/tomcat/upload/' (folder where to upload the records files to import in ALIADA)
+ * org_logo: content of the organization logo.
  * org_catalog_url: 'http://aliada.artium.org' (URL of the catalog where the original records reside)
  * org_description: 'Basque Museum-Center of Contemporary Art' (organization description)
  * org_home_page: 'http://www.artium.org/' (organization home page)
@@ -104,6 +105,7 @@ The fields in `aliada`.`organisation` table are the following:
  * virtuoso_http_server_root: '/home/virtuoso/var/lib/virtuoso/vsp' (full path of Virtuoso HTTP server root folder, where the web page for the dataset will be created from the Linked Data Server module)
  * ckan_api_url: 'http://datahub.io/api/action' (URL of the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module)
  * ckan_api_key: 'xxxxxx' (Key to use the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module)
+ * ckan_org_url: URL of the organization in CKAN Datahub. The value of this field will be written by the CKAN Datahub Page Creation module.
  * dataset_author: 'Aliada Consortium' (author of the generated RDF dataset with ALIADA tool)
  * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql' (full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool) 
  * aliada_tool_hostname: 'aliada.scanbit.net' (name of the host of ALIADA tool, to be used to allow to redirect URL requests from ALIADA tool to the SPARQL endpoint of Virtuoso. This is related to "Cross-Origin Resource Sharing	" issue)
@@ -317,14 +319,14 @@ To create a dataset, the following values must be provided, which correspond to 
 * dataset_source_url: URL of the data source from where the dataset has been generated.
 * license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero.
 * license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
-* isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field will be used.
+* isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `organisation`.`isql_commands_file_dataset_default` field will be used.
 
 
 And to create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
 * subset_desc: subset name/short description.
 * uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL.
 * graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
-* isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
+* isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `organisation`.`isql_commands_file_subset_default` field will be used.
 
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
