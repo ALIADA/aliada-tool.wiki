@@ -252,11 +252,8 @@ The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" 
 #### Data directory
 Linked Data Server needs several files to configure Virtuoso for URI dereferencing. These files are the following:
 
-* isql_id_rewrite_rules_html_default.sql file, which contains the default URL rewrite rules for Virtuoso.
-* isql_id_rewrite_rules_html_artium.sql file, which contains the ARTIUM specific URL rewrite rules for Virtuoso.
-* isql_id_rewrite_rules_html_mfab.sql file, which contains the MFAB specific URL rewrite rules for Virtuoso.
-
-The locaton of these files is specified in the `isql_commands_file` and `isql_commands_file_defult` column of the `aliada`.`linkeddataserver_job_instances` DB table of the corresponding job.
+* isql_rewrite_rules_dataset_default: ISQL commands default file to execute to configure the URL rewrite rules for the dataset . This file name is specified in `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, linkeddataserver_job_instances.isql_commands_file_dataset_default field will be used.
+* isql_rewrite_rules_subset_default:  ISQL commands default file to execute to configure the URL rewrite rules for the subset. This file name is specified in `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, linkeddataserver_job_instances.isql_commands_file_subset_default field will be used.
 
 #### Deployment
 The Linked Data Server module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
