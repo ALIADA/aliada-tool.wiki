@@ -309,7 +309,7 @@ To create a dataset, the following values must be provided, which correspond to 
 * uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL, only if `dataset`.`uri_doc_part` is not NULL.
 * uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
 * listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the form of ":port_number". When creating a new dataset, it will never be located in the default port of Virtuoso indicated in “virtuoso.ini” file (8890 by default), because the default page of Virtuoso would be overridden. Possible values: 8891, 8892, 8893, 8894 ...
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the same value than `dataset`.`domain_name`.
+* virtual_host: It will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting. It will have the same value than `dataset`.`domain_name`.
 * sparql_endpoint_uri: SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql-auth”.
 * sparql_endpoint_login: SPARQL endpoint user name. The value of this field will be the "SPARQL-AUTH USERNAME" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
 * sparql_endpoint_password: SPARQL endpoint password. The value of this field will be the "SPARQL-AUTH PASSWORD" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
@@ -335,7 +335,7 @@ E.g.:
 To create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
 * subset_desc: subset name/short description.
 * uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL.
-* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved. The `subset`.`links_graph_uri` filed will be updated automatically with the following value: `subset`.`graph_uri` + “/links”.
+* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved. The `subset`.`links_graph_uri` field will be updated automatically with the following value: `subset`.`graph_uri` + “/links”.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `organisation`.`isql_commands_file_subset_default` field will be used.
 
 When a subset is created, the UI creates a new graph in Virtuoso with the name specified by field `subset`.`graph_uri`, where the generated RDF triples are saved, and another one for saving the discovered links with the name `subset`.`graph_uri` + “/links”.
