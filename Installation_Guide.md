@@ -321,8 +321,23 @@ To create a dataset, the following values must be provided, which correspond to 
 * license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
 * isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `organisation`.`isql_commands_file_dataset_default` field will be used.
 
+When a dataset is created, the UI executes the ISQL commands file specified in `organisation`.`isql_commands_file_dataset_creation`, which value is the file `aliada_new_dataset.sql` located in the [resources](https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-user-interface/src/main/resources) folder of the UI module. This file is executed in the following way:
 
-And to create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
+```
+${organisation.isql_command_path} ${organisation.store_ip}:${organisation.store_sql_port} ${organisation.sql_login} ${organisation.sql_password} ${organisation.isql_commands_file_dataset_creation} -i -u lhost=${dataset.listening_host} vhost=${dataset.virtual_host} aliada_tool_host=${organisation.aliada_tool_hostname}
+```
+
+E.g.:
+```
+/home/virtuoso/bin/isql localhost:1111 dba dba /home/aliada/bin/aliada_new_dataset.sql -i -u lhost=:8892 vhost=data.artium.org aliada_tool_host=aliada.artium.org
+
+```
+
+e following parameters are passed to this file:
+*
+*
+
+To create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
 * subset_desc: subset name/short description.
 * uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL.
 * graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved. The `subset`.`links_graph_uri` filed will be updated automatically with the following value: `subset`.`graph_uri` + “/links”.
