@@ -81,8 +81,9 @@ Assuming you have a database user with the right grants, execute, in order the f
 
 At the end you will have required tables for each module.
 
-The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table, containing the following values, some of which can be changed from the "admin" area of ALIADA tool UI:
+The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database/00-aliada-admin.sql)  script will create an administrator user with user/password admin/admin in `aliada`.`user` table, and an organisation associated to it, in `aliada`.`organisation` table. The values of the `aliada`.`organisation` table fields can be changed by hand in this script before executing it. Only the `org_name`, `org_catalog_url` and `org_logo` fields can be changed from the "admin" area of ALIADA tool UI. 
 
+The fields in `aliada`.`organisation` table are the following: 
  * org_name: 'artium' (organization name)
  * org_path: '/usr/share/tomcat/upload/' (folder where to upload the records files to import in ALIADA)
  * org_catalog_url: 'http://aliada.artium.org' (URL of the catalog where the original records reside)
