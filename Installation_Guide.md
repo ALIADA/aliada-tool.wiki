@@ -263,6 +263,35 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      ...
      14:24:53,140 INFO  [ApplicationLifecycleListener] <LinkedDataServer-00001> : LinkedDataServer is starting...  
 
+### CKAN Datahub Page Creation
+
+#### Datasource
+The CKAN Datahub Page Creation module needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
+
+        <Resource 
+		name="**jdbc/aliada**"
+		auth="Container"
+		type="javax.sql.DataSource"
+		username="USERNAME HERE" password="PASSWORD HERE"
+		driverClassName="com.mysql.jdbc.Driver"
+		url="jdbc:mysql://HOST:PORT/aliada"
+		maxActive="2"
+		maxIdle="2"/> 
+
+#### Data directory
+CKAN Datahub Page Creation needs the following file, located in [resources](https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-ckan-datahub-page-creation/src/main/resources) folder:
+
+* dump_one_graph_nt.sql: ISQL commands file which contains the procedure to dump the triples of a graph in Virtuoso into a compressed file. This file name is specified in `ckancreation_job_instances`.`isql_commands_file_graph_dump` field.
+
+#### Deployment
+The CKAN Datahub Page Creation module is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
+First, download the war from [here](#) (link is not working because at time of writing the first milestone hasn't been reached)
+On Apache Tomcat you can just drop the war file onto the webapps folder. Once the server has been started you should see the following messages:
+
+     ...
+     10:06:11,140 INFO  [ApplicationLifecycleListener] <CKANCreation-00001> : CKANCreation is starting...  
+
+
 ## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
 
