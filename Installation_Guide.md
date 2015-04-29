@@ -46,108 +46,6 @@ The "languages.rdf", "countries.rdf" and "gacs.rdf" files are dumps of the Libra
 
 The "SPARQL-AUTH USERNAME" and "SPARQL-AUTH PASSWORD" should be replaced by the user and password to be used for the SPARQL authorised user.
 
-## Step 2: Configure virtual host and virtual paths in Open Link Virtuoso
-To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
-
-     isql localhost:1111 dba dba aliada_new_graph.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
-
-where:
-  * GRAPH_NAME will be the name of the graph where to store the converted RDF triples;
-  * LHOST will be the address of the network interface the Virtuoso HTTP server uses to listen and accept connections;
-  * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting;
-  * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed;
-
-and the `aliada_new_graph.sql` file content will be:
-
-      ----------------------------------------------------------------
-      --Create graph
-      ----------------------------------------------------------------
-      sparql create graph <$ARGV[6]>;
-      ----------------------------------------------------------------
-      --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
-      ----------------------------------------------------------------
-      DB.DBA.VHOST_REMOVE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/sparql'
-      );
-      DB.DBA.VHOST_DEFINE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/sparql',
-	       ppath=>'/!sparql/',
-	       is_dav=>1,
-	       vsp_user=>'dba',
-	       ses_vars=>0,
- 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
-	       is_default_host=>0
-      );
-
-
-      ----------------------------------------------------------------
-      --Create virtual paths for /sparql-auth, /describe , /fct 
-      --only if not first organisation (virtual host)
-      ----------------------------------------------------------------
-      DB.DBA.VHOST_REMOVE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/sparql-auth'
-      );
-      DB.DBA.VHOST_DEFINE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/sparql-auth',
-	       ppath=>'/!sparql/',
-	       is_dav=>1,
-	       vsp_user=>'dba',
-	       ses_vars=>0,
-	       sec=>'digest',
-	       auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
-	       realm=>'SPARQL',
- 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
-	       is_default_host=>0
-      );
-
-
-      DB.DBA.VHOST_REMOVE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/describe'
-      );
-      DB.DBA.VHOST_DEFINE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/describe',
-	       ppath=>'/SOAP/Http/EXT_HTTP_PROXY_1',
-	       ses_vars=>0,
-	       soap_user=>'PROXY',
- 	       opts=>vector ('url_rewrite', 'ext_fctabout_http_proxy_rule_list1'),
-	       is_default_host=>0
-      );
-
-      DB.DBA.VHOST_REMOVE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/fct'
-      );
-      DB.DBA.VHOST_DEFINE (
-	       lhost=>'$ARGV[7]',
-	       vhost=>'$ARGV[8]',
-	       lpath=>'/fct',
-	       is_dav=>1,
-	       ppath=>'/DAV/VAD/fct/',
-	       ses_vars=>0,
-	       vsp_user=>'SPARQL',
-	       def_page=>'facet.vsp',
- 	       opts=>vector (),
-	       is_default_host=>0
-      );
-      ----------------------------------------------------------------
-      --Set $ARGV[6] as the default graph of the SPARQL endpoint of 
-      --the VHOST $ARGV[8]
-      ----------------------------------------------------------------
-      INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
-
 ## Step 2: Create "linking" user in the machine
 A new user to execute the programmed linking processes via crontab must be created in the machine where Aliada tool resides. The name of this user will be indicated in the field `linking_client_app_user` of the DB table `aliada`.`organisation`, as described below. We have called it "linking", but it can be another one.
 
@@ -367,6 +265,109 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
      ...
      14:24:53,140 INFO  [ApplicationLifecycleListener] <LinkedDataServer-00001> : LinkedDataServer is starting...  
+
+## Step 4: Configure organization and datasets fomr UI fo ALIADA tool
+To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
+
+     isql localhost:1111 dba dba aliada_new_graph.sql -i GRAPH_NAME LHOST VHOST ALIADA_TOOL_HOST
+
+where:
+  * GRAPH_NAME will be the name of the graph where to store the converted RDF triples;
+  * LHOST will be the address of the network interface the Virtuoso HTTP server uses to listen and accept connections;
+  * VHOST will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting;
+  * ALIADA_TOOL_HOST will be the web server name where the aliada tool UI is installed;
+
+and the `aliada_new_graph.sql` file content will be:
+
+      ----------------------------------------------------------------
+      --Create graph
+      ----------------------------------------------------------------
+      sparql create graph <$ARGV[6]>;
+      ----------------------------------------------------------------
+      --Cross-Origin Resource Sharing (CORS) enabling the Virtuoso SPARQL Endpoint
+      ----------------------------------------------------------------
+      DB.DBA.VHOST_REMOVE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql'
+      );
+      DB.DBA.VHOST_DEFINE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql',
+	       ppath=>'/!sparql/',
+	       is_dav=>1,
+	       vsp_user=>'dba',
+	       ses_vars=>0,
+ 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	       is_default_host=>0
+      );
+
+
+      ----------------------------------------------------------------
+      --Create virtual paths for /sparql-auth, /describe , /fct 
+      --only if not first organisation (virtual host)
+      ----------------------------------------------------------------
+      DB.DBA.VHOST_REMOVE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql-auth'
+      );
+      DB.DBA.VHOST_DEFINE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/sparql-auth',
+	       ppath=>'/!sparql/',
+	       is_dav=>1,
+	       vsp_user=>'dba',
+	       ses_vars=>0,
+	       sec=>'digest',
+	       auth_fn=>'DB.DBA.HP_AUTH_SPARQL_USER',
+	       realm=>'SPARQL',
+ 	       opts=>vector ('browse_sheet', '', 'noinherit', 1, 'cors', 'http://$ARGV[9]:8080 http://localhost:8080  http://$ARGV[9] http://localhost', 'cors_restricted', 0),
+	       is_default_host=>0
+      );
+
+
+      DB.DBA.VHOST_REMOVE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/describe'
+      );
+      DB.DBA.VHOST_DEFINE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/describe',
+	       ppath=>'/SOAP/Http/EXT_HTTP_PROXY_1',
+	       ses_vars=>0,
+	       soap_user=>'PROXY',
+ 	       opts=>vector ('url_rewrite', 'ext_fctabout_http_proxy_rule_list1'),
+	       is_default_host=>0
+      );
+
+      DB.DBA.VHOST_REMOVE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/fct'
+      );
+      DB.DBA.VHOST_DEFINE (
+	       lhost=>'$ARGV[7]',
+	       vhost=>'$ARGV[8]',
+	       lpath=>'/fct',
+	       is_dav=>1,
+	       ppath=>'/DAV/VAD/fct/',
+	       ses_vars=>0,
+	       vsp_user=>'SPARQL',
+	       def_page=>'facet.vsp',
+ 	       opts=>vector (),
+	       is_default_host=>0
+      );
+      ----------------------------------------------------------------
+      --Set $ARGV[6] as the default graph of the SPARQL endpoint of 
+      --the VHOST $ARGV[8]
+      ----------------------------------------------------------------
+      INSERT INTO DB.DBA.SYS_SPARQL_HOST (SH_HOST, SH_GRAPH_URI) VALUES ('$ARGV[8]', '$ARGV[6]');
+
 
 ## Download links
 
