@@ -294,7 +294,9 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
 ## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
 When ALIADA tool is already installed and running in the web application server, some data must be configured from the admin area of the the UI of ALIADA tool, before starting to import records.
+
 The URL of the tool will be http://localhost:8080/aliada-user-interface-2.0/. After logging in as admin/admin, access to the "admin" area. From there, the organization can be configured (name, logo, catalog URL, etc.) and the dataset-subsets can be created.
+
 To create a dataset, the following values must be provided, which correspond to the following `aliada`.`dataset` table fields:
 * dataset_desc: dataset name/short description.
 * domain_name: dataset domain name, e.g.: data.artium.org. This value will be configured by the systems administrator of the organization for the domain name to exist and to correspond  with the port number specified in `dataset`.`listening_host`field.
