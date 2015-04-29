@@ -310,11 +310,11 @@ To create a dataset, the following values must be provided, which correspond to 
 * uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
 * listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the form of ":port_number". When creating a new dataset, it will never be located in the default port of Virtuoso indicated in “virtuoso.ini” file (8890 by default), because the default page of Virtuoso would be overridden. Possible values: 8891, 8892, 8893, 8894 ...
 * virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the same value than `dataset`.`domain_name`.
-* sparql_endpoint_uri: SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql-auth”
+* sparql_endpoint_uri: SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql-auth”.
 * sparql_endpoint_login: SPARQL endpoint user name. The value of this field will be the "SPARQL-AUTH USERNAME" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
 * sparql_endpoint_password: SPARQL endpoint password. The value of this field will be the "SPARQL-AUTH PASSWORD" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
-* public_sparql_endpoint_uri: public SPARQL endpoint URI.
-* ckan_dataset_name: dataset name in CKAN datahub.
+* public_sparql_endpoint_uri: public SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql”.
+* ckan_dataset_name: dataset name in CKAN datahub. It cannot contain neither upper-case characters nor spaces. E.g.: datos-artium-org
 * dataset_long_desc: dataset long description for CKAN datahub.
 * dataset_source_url: URL of the data source from where the dataset has been generated.
 * license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero.
