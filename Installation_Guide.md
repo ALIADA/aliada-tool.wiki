@@ -338,7 +338,9 @@ To create a subset, the following values must be provided, which correspond to t
 * graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved. The `subset`.`links_graph_uri` field will be updated automatically with the following value: `subset`.`graph_uri` + “/links”.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `organisation`.`isql_commands_file_subset_default` field will be used.
 
-When a subset is created, the UI creates a new graph in Virtuoso with the name specified by field `subset`.`graph_uri`, where the generated RDF triples are saved, and another one for saving the discovered links with the name `subset`.`graph_uri` + “/links”.
+When a subset is created, the UI creates the following two graphs in Virtuoso:
+* a graph where the generated RDF triples are saved, which name with is the value of the field `subset`.`graph_uri`.
+* a graph for saving the discovered links, which name is `subset`.`graph_uri` + “/links”.
 
 
 ## Download links
