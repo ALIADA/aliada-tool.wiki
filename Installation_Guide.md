@@ -325,7 +325,7 @@ To create a dataset, the following values must be provided, which correspond to 
 And to create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
 * subset_desc: subset name/short description.
 * uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL.
-* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
+* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved. The `subset`.`links_graph_uri` filed will be updated automatically with the following value: `subset`.`graph_uri` + “/links”.
 * isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `organisation`.`isql_commands_file_subset_default` field will be used.
 
 To create a new virtual host in Virtuoso and its corresponding virtual paths, the following ISQL commands must be executed from Virtuoso´s ISQL command interface:
