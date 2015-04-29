@@ -218,11 +218,6 @@ This script will also create several rows in `aliada`.`t_external_dataset` table
 * external_dataset_linkingreloadtarget: flag indicating whether the external dataset should be reloaded or not. It will be 0 by default, as the external dataset won´t change that much and it takes long to load it. It is enough to set this flag on once a year or so.
 * external_dataset_linkingreloadsource: flag indicating whether the ALIADA dataset should be reloaded or not. It will be 1 by default, as the imported dataset with ALIADA tool may change.
 
-A dataset and its corresponding subset will also be created in `aliada`.`dataset` and `aliada`.`subset` tables. The dataset will contain the following values:
-
-
-The subset will contain the following values:
-
 
 ## Step 4: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
