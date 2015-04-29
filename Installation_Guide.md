@@ -203,8 +203,8 @@ It also needs to define this datasource parameters as context parameters which w
 	<Parameter name="ddbb.url" value="jdbc:mysql://HOST:PORT/aliada" override="false"/>
 
 #### Data directory
-Links Discovery needs several files to configure the linking processes. These files are the following:
-* aliada_XXXX_config.xml template files to create the SILK configuration files. XXXX stands for the name of the external datasource to link with. Examples of these files are: aliada_dbpedia_config.xml, aliada_europeana_config.xml, etc. The location of these files is specified in `aliada`.`t_external_dataset` table.
+Links Discovery needs several files to configure the linking processes. These files, which are located in  [resources](https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-links-discovery/src/main/resources) ,are the following:
+* aliada_XXXX_config.xml template files to create the SILK configuration files. XXXX stands for the name of the external datasource to link with. Examples of these files are: aliada_dbpedia_config.xml, aliada_europeana_config.xml, etc. The locations of these files are specified in field `aliada`.`t_external_dataset` of its corresponding external dataset.
 
 Links Discovery needs a working directory where several files will be created and removed. These files are: 
 * crontab file "aliada_links_discovery.cron" for programming the SILK processes;
