@@ -7,7 +7,8 @@
     * [Step 2: Configure virtual host and virtual paths in Open Link Virtuoso](Installation_Guide#step-2-configure-virtual-host-and-virtual-paths-in-open-link-virtuoso)
     * [Step 3: create "linking" user in the machine](Installation_Guide#step-3-create-linking-user-in-the-machine)
     * [Step 4: create database tables](Installation_Guide#step-4-create-database-tables)
-    * [Step 5: Modules installation](Installation_Guide#step-5-modules-installation)
+    * [Step 4: Modules installation](Installation_Guide#step-4-modules-installation)
+    * [Step 5: Configure organization and datasets from admin area of UI fo ALIADA tool] (Installation_Guide#step-5-configure-organization-and-datasets-from-admin-area-of-ui-of-aliada-tool)
     * [Download links](Installation_Guide#download-links)
 * [User Manual](User_Manual)
 
