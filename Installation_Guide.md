@@ -250,7 +250,7 @@ The Linked Data Server module needs a datasource with a JNDI name "jdbc/aliada" 
 		maxIdle="2"/> 
 
 #### Data directory
-Linked Data Server needs several files to configure Virtuoso for URI dereferencing. These files are the following:
+Linked Data Server needs several files to configure Virtuoso for URI dereferencing. These files, which are located in [resources](https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-linked-data-server/src/main/resources) folder, are the following:
 
 * isql_rewrite_rules_dataset_default: ISQL commands default file to execute to configure the URL rewrite rules for the dataset . This file name is specified in `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, linkeddataserver_job_instances.isql_commands_file_dataset_default field will be used.
 * isql_rewrite_rules_subset_default:  ISQL commands default file to execute to configure the URL rewrite rules for the subset. This file name is specified in `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, linkeddataserver_job_instances.isql_commands_file_subset_default field will be used.
