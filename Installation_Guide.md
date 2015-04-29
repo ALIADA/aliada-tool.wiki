@@ -209,7 +209,7 @@ The [00-aliada-admin.sql](https://github.com/ALIADA/aliada-tool/tree/master/alia
  * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql' (full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool) 
  * aliada_tool_hostname: 'aliada.scanbit.net' (name of the host of ALIADA tool, to be used to allow to redirect URL requests from ALIADA tool to the SPARQL endpoint of Virtuoso. This is related to "Cross-Origin Resource Sharing	" issue)
 
-This script will also create several rows in `aliada`.``t_external_dataset` table, one for each external dataset where the Links Discovery process searchs for links: Europeana, BNB, BNE, Freebase, Dbpedia, NSZL, Geonames and MARC Code Lists, Openlibray, Lobid, Viaf and LCSH. This table has the following fields:
+This script will also create several rows in `aliada`.`t_external_dataset` table, one for each external dataset where the Links Discovery process searchs for links: Europeana, BNB, BNE, Freebase, Dbpedia, NSZL, Geonames and MARC Code Lists, Openlibray, Lobid, Viaf and LCSH. This table has the following fields:
 * external_dataset_name: name of the external dataset (e.g.: DBPedia).
 * external_dataset_description: description of the external dataset (e.g.: Linked Data version of Wikipedia).
 * external_dataset_homepage: home page of the external dataset (e.g.: http://dbpedia.org).
@@ -218,7 +218,10 @@ This script will also create several rows in `aliada`.``t_external_dataset` tabl
 * external_dataset_linkingreloadtarget: flag indicating whether the external dataset should be reloaded or not. It will be 0 by default, as the external dataset won´t change that much and it takes long to load it. It is enough to set this flag on once a year or so.
 * external_dataset_linkingreloadsource: flag indicating whether the ALIADA dataset should be reloaded or not. It will be 1 by default, as the imported dataset with ALIADA tool may change.
 
+A dataset and its corresponding subset will also be created in `aliada`.`dataset` and `aliada`.`subset` tables. The dataset will contain the following values:
 
+
+The subset will contain the following values:
 
 
 ## Step 4: Modules installation
