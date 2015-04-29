@@ -84,7 +84,7 @@ This table contains the following fields grouped by configuration parameters fie
     * isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file. 
     * virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset resides.
     * aliada_ontology: ALIADA ontology URI.
-    * org_name: organization name.
+    * org_name: organization name in CKAN Datahub.
     * org_description: organization description.
     * org_home_page: organization home page.
     * datasetId: dataset identifier to get the dataset information from `dataset` table.
