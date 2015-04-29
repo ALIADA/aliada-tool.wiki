@@ -315,9 +315,9 @@ To create a dataset, the following values must be provided, which correspond to 
 * sparql_endpoint_password: SPARQL endpoint password. The value of this field will be the "SPARQL-AUTH PASSWORD" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
 * public_sparql_endpoint_uri: public SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql”.
 * ckan_dataset_name: dataset name in CKAN datahub. It cannot contain neither upper-case characters nor spaces. E.g.: datos-artium-org
-* dataset_long_desc: dataset long description for CKAN datahub.
+* dataset_long_desc: dataset long description to be used in CKAN datahub.
 * dataset_source_url: URL of the data source from where the dataset has been generated.
-* license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero.
+* license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero. See [http://opendefinition.org/licenses/](http://opendefinition.org/licenses/) and [http://datahub.io/api/action/license_list](http://datahub.io/api/action/license_list) for possible values of the licences in CKAN Datahub.
 * license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
 * isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `organisation`.`isql_commands_file_dataset_default` field will be used.
 
