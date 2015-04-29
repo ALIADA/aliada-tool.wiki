@@ -295,18 +295,16 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 ## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
 When ALIADA tool is already installed and running in the web application server, some data must be configured from the admin area of the the UI of ALIADA tool, before starting to import records.
 The URL of the tool will be http://localhost:8080/aliada-user-interface-2.0/. After logging in as admin/admin, access to the "admin" area. From there, the organization can be configured (name, logo, catalog URL, etc.) and the dataset-subsets can be created.
-To create a dataset, the following values must be provided:
-* datasetId: dataset identifier.
-* organisationId: organization identifier
+To create a dataset, the following values must be provided, which correspond to the following `aliada`.`dataset` table fields:
 * dataset_desc: dataset description.
-* domain_name: dataset domain name, e.g.: data.artium.org
+* domain_name: dataset domain name, e.g.: data.artium.org. This value will be configured by the systems administrator of the organization for the domain name to exist and to correspond  with the port number specified in `dataset`.`listening_host`field.
 * uri_id_part: used to generate Identifier URI-s, e.g.: ”id”, URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
-* uri_doc_part: used to generate Document URI-s, e.g.: ”doc”, URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_doc_part: used to generate Document URI-s, e.g.: ”doc”, URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL, only if `dataset`.`uri_concept_part` is not NULL.
 * uri_def_part: used to generate the Ontology URI-s, e.g.: ”def”, URI: http://data.szepmuveszeti.hu/def/museumcollection
-* uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29
+* uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL, only if `dataset`.`uri_doc_part` is not NULL.
 * uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
-* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
+* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the form of ":port_number". When creating a new dataset, it will never be located in the default port of Virtuoso indicated in “virtuoso.ini” file (8890 by default), because the default page of Virtuoso would be overridden. Possible values: 8891, 8892, 8893, 8894 ...
+* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the same value than `dataset`.`domain_name`.
 * sparql_endpoint_uri: SPARQL endpoint URI.
 * sparql_endpoint_login: SPARQL endpoint user name.
 * sparql_endpoint_password: SPARQL endpoint password.
@@ -320,7 +318,7 @@ To create a dataset, the following values must be provided:
 * isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_dataset_default` field will be used.
 * dataset_web_page_root: full path of the dataset web page folder.
 
-And to create a subset, the following values must be provided:
+And to create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
 * datasetId: dataset identifier.
 * subsetId: subset identifier.
 * subset_desc: subset description.
