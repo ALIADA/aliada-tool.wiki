@@ -9,7 +9,7 @@ The following software is assumed as available on the target machine. At the end
 * Virtuoso Open-Source Edition v7.1
 * Apache Tomcat 6.x or 7.x: as with the database, this is not a strict requirement because ALIADA modules are plain and standard JEE 6 modules. That means you could use your favourite Servlet Engine or Application Server (compliant with that specs level). However this guide will refer to Apache Tomcat.  
 
-## Step 1: install and configure Open Link Virtuoso
+## Step 1: Install and configure Open Link Virtuoso
 After installing Virtuoso Open-Source Edition v7.1, it must be configured executing the following ISQL commands from Virtuoso´s ISQL command interface:
 
      isql localhost:1111 dba dba aliada_config_virtuoso.sql -i VIRTUOSO_DIRS_ALLOWED
@@ -66,7 +66,7 @@ The following changes must be applied to the `/etc/sudoers` file of the system, 
         tomcat ALL=(linking) NOPASSWD: /usr/bin/crontab
         linking ALL=(linking) NOPASSWD: /usr/bin/crontab
 
-## Step 3: create CKAN Datahub User and Organization
+## Step 3: Create CKAN Datahub User and Organization
 To be able top use CKAN Dtahuf RESTful API to create dataset pages, it is required to be registered in CKAN Datahub and to create an organization linked to that user. These steps are explained next:
  * User creation. It is required to create a user ID in CKAN. This is done by using the “Register” link at the top of any page of CKAN datahub [http://datahub.io/user/register](http://datahub.io/user/register). The following data will be asked: username, full name, e-mail address and password. When a new user is created, CKAN provides an API key, that must be used when an API function requires authorization. This key will be the value for the `organisation`.`ckan_api_key` DB field.
 * Organization creation. To create a dataset, it is required that it belongs to an organization. That is, an organization must be created first. Organizations act like publishing departments for datasets (for example, if CKAN is being used as a data portal by a national government, the organizations might be different government departments, each of which publishes data: the department of Health, etc.). This means that datasets can be published by and belong to a department instead of to an individual user. Organizations to be created in ALIADA project will be: ARTIUM and MFAB. The URL of the REST service that allows creating an organization is “http://datahub.io/api/action/organization_create”. At the moment, this REST service is only available for the system administrators of CKAN Datahub and the only way for creating an organization is by doing the following as explained in [http://help.datahub.io/kb/general/creating-a-dataset-on-the-datahub-december-2013](http://help.datahub.io/kb/general/creating-a-dataset-on-the-datahub-december-2013):
