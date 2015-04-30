@@ -67,10 +67,14 @@ The following changes must be applied to the `/etc/sudoers` file of the system, 
         linking ALL=(linking) NOPASSWD: /usr/bin/crontab
 
 ## Step 3: Create CKAN Datahub User and Organization
-To be able top use CKAN Dtahuf RESTful API to create dataset pages, it is required to be registered in CKAN Datahub and to create an organization linked to that user. These steps are explained next:
+To be able to use CKAN Datahub RESTful API to create dataset pages, it is required to be registered in CKAN Datahub and to create an organization linked to that user. These steps are explained next:
+
  * User creation. It is required to create a user ID in CKAN. This is done by using the “Register” link at the top of any page of CKAN datahub [http://datahub.io/user/register](http://datahub.io/user/register). The following data will be asked: username, full name, e-mail address and password. When a new user is created, CKAN provides an API key, that must be used when an API function requires authorization. This key will be the value for the `organisation`.`ckan_api_key` DB field.
+
 * Organization creation. To create a dataset, it is required that it belongs to an organization. That is, an organization must be created first. Organizations act like publishing departments for datasets (for example, if CKAN is being used as a data portal by a national government, the organizations might be different government departments, each of which publishes data: the department of Health, etc.). This means that datasets can be published by and belong to a department instead of to an individual user. Organizations to be created in ALIADA project will be: ARTIUM and MFAB. The URL of the REST service that allows creating an organization is “http://datahub.io/api/action/organization_create”. At the moment, this REST service is only available for the system administrators of CKAN Datahub and the only way for creating an organization is by doing the following as explained in [http://help.datahub.io/kb/general/creating-a-dataset-on-the-datahub-december-2013](http://help.datahub.io/kb/general/creating-a-dataset-on-the-datahub-december-2013):
+
     + Choose the title and "slug" (for the url) for your organization (e.g. “My New Organization” and “my-new-organization”). The chose "slug" will be the value for the `organisation`.`org_name` DB field.
+
     + Open a new ticket at http://help.datahub.io/discussion/new and provide that information along with the DataHub username (so that the user becomes the administrator of that organization). They suggest titling the ticket “New Organization Request” so they can act on it quickly.
 
 
