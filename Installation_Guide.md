@@ -66,7 +66,10 @@ The following changes must be applied to the `/etc/sudoers` file of the system, 
         tomcat ALL=(linking) NOPASSWD: /usr/bin/crontab
         linking ALL=(linking) NOPASSWD: /usr/bin/crontab
 
-## Step 3: Create database tables
+## Step 3: create CKAN Datahub User and Organization
+
+
+## Step 4: Create database tables
 DDL and in general scripts needed for having a database schema ready can be found under 
 
 https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/database
@@ -120,7 +123,7 @@ This script will also create several rows in `aliada`.`t_external_dataset` table
 * external_dataset_linkingreloadsource: flag indicating whether the ALIADA dataset should be reloaded or not. It will be 1 by default, as the imported dataset with ALIADA tool may change.
 
 
-## Step 4: Modules installation
+## Step 5: Modules installation
 With few exceptions, ALIADA module are web applications so the installation itself is quite easy and it's just a matter of deployment. 
 
 ### User Interface
@@ -299,7 +302,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      10:06:11,130 INFO  [ApplicationLifecycleListener] <CKANCreation-00001> : CKANCreation is starting...  
 
 
-## Step 5: Configure organization and datasets from admin area of UI of ALIADA tool
+## Step 6: Configure organization and datasets from admin area of UI of ALIADA tool
 When ALIADA tool is already installed and running in the web application server, some data must be configured from the admin area of the the UI of ALIADA tool, before starting to import records.
 
 The URL of the tool will be [http://localhost:8080/aliada-user-interface-2.0/](http://localhost:8080/aliada-user-interface-2.0/). After logging in as admin/admin, access to the "admin" area. Here, the organization can be configured (name, logo, catalog URL, etc.) and the dataset-subsets can be created.
