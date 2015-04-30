@@ -5,7 +5,7 @@
     * [Prerequisites](Installation_Guide#prerequisites)
     * [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso)
     * [Step 2: Create "linking" user in the machine](Installation_Guide#step-2-create-linking-user-in-the-machine)
-    * [Step 3: Create CKAN Datahub User and Organization](Installation_Guide#step-3-create-CKAN-Datahub-User-and-Organization)
+    * [Step 3: Create CKAN Datahub User and Organization](Installation_Guide#step-3-create-ckan-datahub-user-and-organization)
     * [Step 4: Create database tables](Installation_Guide#step-4-create-database-tables)
     * [Step 5: Modules installation](Installation_Guide#step-5-modules-installation)
     * [Step 6: Configure organization and datasets from admin area of UI fo ALIADA tool] (Installation_Guide#step-6-configure-organization-and-datasets-from-admin-area-of-ui-of-aliada-tool)
