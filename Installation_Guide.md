@@ -27,6 +27,7 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       SPARQL CLEAR GRAPH  <http://aliada-project.eu/2014/aliada-ontology#>; 
       ld_dir ('$ARGV[6]', 'aliada-ontology.owl', 'http://aliada-project.eu/2014/aliada-ontology#');
       ld_dir ('$ARGV[6]', 'languages.rdf', 'http://id.loc.gov/vocabulary/languages');
+      ld_dir ('$ARGV[6]', 'aliada_languages_spanish.nt', 'http://id.loc.gov/vocabulary/languages');
       ld_dir ('$ARGV[6]', 'countries.rdf', 'http://id.loc.gov/vocabulary/countries');
       ld_dir ('$ARGV[6]', 'gacs.rdf', 'http://id.loc.gov/vocabulary/geographicAreas');
       rdf_loader_run ();
@@ -43,6 +44,8 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
 The "aliada-ontology.owl" file contains ALIADA ontology.
 
 The "languages.rdf", "countries.rdf" and "gacs.rdf" files are dumps of the Library of Congress MARC Codes of the languages, countries and geographical areas respectivelly.
+
+The "aliada_languages_spanish.nt" file contains some triples to be added to graph "http://id.loc.gov/vocabulary/languages" which contains the MARC codes of the languages. These new triples contain the name of well-known languages translated into Spanish.
 
 The "SPARQL-AUTH USERNAME" and "SPARQL-AUTH PASSWORD" should be replaced by the user and password to be used for the SPARQL authorised user.
 
