@@ -65,17 +65,6 @@ This table contains the following fields:
 * isql_commands_file_default: full path of the ISQL commands default file to execute. If the aliada.graph.isql_commands_file is null or it does not exist, this one will be used. 
 * public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA.
 
-## Table aliada.graph
-This table contains the following fields:
-* graphId: the graph identifier.
-* graph_uri: the URI of the dataset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field.
-* dataset_base: the URI prefix of all resources URIs in the dataset.
-* listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.
-* organisationId: the identifier of the organisation to which the graph belongs
-* isql_commands_file: full path of the ISQL commands file to execute.
-
-
 ## Table aliada.profile
 This table contains the following fields:
 * profile_id: the profile identifier.
