@@ -185,14 +185,17 @@ The module configuration is very simple. The RDFizer configuration has just few 
 ```
 marcxml.input.dir=/work/data/aliada/marcxml
 lido.input.dir=/work/data/aliada/lido
+dc.input.dir=/work/data/aliada/lido
+auth.input.dir=/work/data/aliada/lido
 ner.classifier=/work/data/aliada/classifiers/english.all.7class.distsim.crf.ser.gz
 ```
 Property | Description
 ----|----
 marcxml.input.dir | This is the listen directory for MARCXML input data. NOTE: the input datafile mustn't be placed in this directory manually; It's up to the RDFizer itself to move the data associated with the incoming request here, within this folder.
-lido.input.dir | Same meaning of the previous attribute for LIDO datafiles.
-dc.input.dir | Same meaning of the previous attribute for DublinCore datafiles.
-ner.classifier | the full qualified (i.e. absolute) path of the classifier that will be used for the Named Entity Recognition
+lido.input.dir | Same meaning of the _marcxml.input.dir_ but this is for LIDO datafiles.
+dc.input.dir | Same meaning of the _marcxml.input.dir_ but this is for Dublin Core datafiles.   
+auth.input.dir |Same meaning of the _marcxml.input.dir_ but this is for authority records.
+ner.classifier | The full qualified (i.e. absolute) path of the classifier that will be used for the Named Entity Recognition. You can find a sample file under the respository (https://github.com/ALIADA/aliada-tool/tree/master/aliada/src/site/nlp) or you can download one of the available classifiers here: http://nlp.stanford.edu/software/CRF-NER.shtml 
 
 The system tries to find these properties with the following logic:
 
