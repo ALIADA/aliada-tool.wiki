@@ -9,7 +9,8 @@ To summarize, the user interface component will interact with the rest of the co
 In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
 * Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the UI module.
 * Table `aliada`.`organisation`. This table is used for saving data of the organisation to create the URIs and the HTML pages.
-* Table `aliada`.`graph`. This table contains the information of the virtuoso graph, where the RDF will be stored.
+* Table `aliada`.`dataset`.
+* Table `aliada`.`subset`.
 * Table `aliada`.`profile`. This table is used for saving the profiles to use in the import file and to validate it.
 * Table `aliada`.`template`. This table is used for saving the templates to use in the conversion data. 
 * Table `aliada`.`xml_tag`. This table is used for saving the different tags, that the end-user could select to use in the conversion or not.
@@ -23,6 +24,14 @@ In this module, the end-user configure the different settings to work with the A
 * Table `aliada`.`t_user_role`. This table is a type table for saving the user roles.
 * Table `aliada`.`t_user_type`. This table is a type table for saving the user types.
 * Table `aliada`.`t_xml_tag_type`. This table is a type table for saving the xml tag types.
+* Table `aliada`.`user_session`.
+* Table `aliada`.`rdfizer_job_instances`.
+* Table `aliada`.`rdfizer_job_stats`.
+* Table `aliada`.`rdfizer_validation_messages`.
+* Table `aliada`.`linkeddataserver_job_instances`.
+* Table `aliada`.`linksdiscovery_job_instances`.
+* Table `aliada`.`linksdiscovery_subjob_instances`.
+* Table `aliada`.`ckancreation_job_instances`.
 
 ## Table aliada.user
 This table contains the following fields:
@@ -153,4 +162,3 @@ This table contains the following fields:
 * xml_tag_type_code: the xml tag type identifier.
 * xml_tag_type_name: the xml tag type name.
 * xml_tag_type_description: the xml tag type description.
-
