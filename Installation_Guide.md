@@ -168,6 +168,10 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
      12:47:45,229 INFO  [LogonInterceptor] <UserInterface-00003> : Intializing LogonInterceptor.
 
 ### RDFizer
+The RDFizer is configured in two different places. 
+First, it needs, as described below, something on the hosting environment: a datasource reference within the hosting Application Server or Servlet Engine and a couple of directories for working with data files.   
+
+Then, it can be configured using a simple configuration file described [here](https://github.com/ALIADA/aliada-tool/wiki/RDFizer#module-configuration).
 
 #### Datasource
 RDFizer needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet Engine / Application Server. This is how you can do that in Tomcat (either in server.xml or in context.xml)
