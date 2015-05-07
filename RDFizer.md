@@ -40,6 +40,9 @@ In addition, once invoked (with an identifier), the _newJob_ service will look f
 ### Records count
 The incoming stream needs to be "sized". This is not strictly important for the conversion itself but for monitoring, in order to communicate and understand the progress percentage of the overall job.
 
+### RDF Validation
+Although the Semantic Web follows the AAA principle (Anyone can say Anything on Any topic), the module offers a complementary validation service, that checks a formal adherence to the ALIADA ontology of the produced triples. In case one ore more violations are raised, the job is stopped and the validation messages are stored within the job definition. In this way, a requestor can see and analyze those messages using the getJob REST service (described below).     
+
 ### Split
 Assuming that an input file, regardless the format, will include more than one record, this step will split the incoming stream by producing several chunks of it; each chunk corresponds to a record that will be processed in parallel.
 
@@ -48,6 +51,17 @@ As briefly explained, this step, valid only for MARCML records, detects the FRBR
 
 ### Conversion 
 By means of a conversion template, associated to a given record by the engine, the conversion happens. The output of this step is a set of RDF triples in N3 format.
+
+### NER
+As part of the conversion process, we integrated (in release 2.0) a Named Entities Extractor, which detects a set of entities from the unstructured fields of the input records (e.g. a note field on a MARC record). The extracted information (i.e. entities) are then converted in RDF following the ALIADA ontology. This is just an example:
+
+```
+Darwin rdf:type skos:Concept 
+PersonsCollection skos:member Darwin 
+E19_Physical_Object1 ecrm:P137_exemplifies Darwin
+Darwin skos:prefLabel "Darwing" . 
+```
+The integrated NER engine comes from the Stanford NLP Project [8]. It can detect, depending on the configured classifiers, to detect several entities like Persons, Organization, Places, Time, Date, Money and Misc.   
 
 ### Storing 
 The RDF data produced in the previous step is sent towards a configured RDF Store.  
@@ -247,4 +261,5 @@ As a general note, each script has a number as prefix: that indicates the execut
 [4] http://www.loc.gov/cds/downloads/FRBR.PDF   
 [5] http://camel.apache.org     
 [6] http://www.cidoc-crm.org/     
-[7] http://en.wikipedia.org/wiki/Representational_state_transfer
+[7] http://en.wikipedia.org/wiki/Representational_state_transfer    
+[8] http://nlp.stanford.edu/software/CRF-NER.shtml
