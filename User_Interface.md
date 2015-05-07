@@ -117,6 +117,11 @@ This table contains the following fields:
 * external_dataset_code: the external dataset identifier.
 * external_dataset_name: the external dataset name.
 * external_dataset_description: the external dataset description.
+* external_dataset_homepage: 
+* external_dataset_linkingfile: 
+* external_dataset_linkingnumthreads: 
+* external_dataset_linkingreloadtarget: 
+* external_dataset_linkingreloadsource: 
 
 ## Table aliada.t_file_format
 This table contains the following fields:
