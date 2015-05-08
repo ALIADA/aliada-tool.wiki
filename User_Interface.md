@@ -42,8 +42,8 @@ This table contains the following fields:
 * org_path: the directory where the file will be imported.
 * org_logo: the logo of the organisation, by default it is ALIADA's logo.
 * org_catalog_url: the url of the organisation catalog.
-* org_description: 
-* org_home_page: 
+* org_description: the description of the organisation.
+* org_home_page: the institution page.
 * aliada_ontology: the url of ALIADA's ontology. It is used by RDF-izer module.
 * linking_config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
 * tmp_dir: the name of the temporary folder to be used by the Links Discovery module
@@ -57,16 +57,16 @@ This table contains the following fields:
 * sql_login: the login of the SQL access.
 * sql_password: the password of the SQL access.
 * isql_command_path: full path to the ISQL command.
-* isql_commands_file_dataset_default: 
-* isql_commands_file_subset_default: 
-* isql_commands_file_graph_dump: 
+* isql_commands_file_dataset_default: full path of the ISQL commands dataset file to execute.
+* isql_commands_file_subset_default: full path of the ISQL commands subset file to execute.
+* isql_commands_file_graph_dump: full path of the ISQL commands graph dump file to execute.
 * virtuoso_http_server_root: 
-* ckan_api_url: 
-* ckan_api_key: 
-* ckan_org_url: 
-* dataset_author: 
-* isql_commands_file_dataset_creation: 
-* aliada_tool_hostname: 
+* ckan_api_url: the url of the ckan.
+* ckan_api_key: the key of the ckan.
+* ckan_org_url: the ckan of the organisation.
+* dataset_author: the author of the dataset.
+* isql_commands_file_dataset_creation: full path of the ISQL commands dataset creation file to execute.
+* aliada_tool_hostname: the hostname of the ALIADA tool.
 
 ## Table aliada.dataset
 This table contains the following fields:
