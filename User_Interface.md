@@ -198,11 +198,11 @@ This table contains the following fields:
 
 ## Table aliada.user_session
 This table contains the following fields:
-* user_name: 
-* file_name: 
-* datafile: 
-* profile: 
-* template: 
-* graph: 
-* status: 
-* job_id: 
+* user_name: end-user name for log in the application.
+* file_name: the file name to saving in the application.
+* datafile: the location of the file.
+* profile: the profile identifier.
+* template: the template identifier.
+* graph: the graph identifier of the selected subset.
+* status: the status of the process.
+* job_id: the job identifier.
