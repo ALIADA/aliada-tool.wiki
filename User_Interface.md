@@ -46,12 +46,12 @@ This table contains the following fields:
 * org_home_page: the institution page.
 * aliada_ontology: the url of ALIADA's ontology. It is used by RDF-izer module.
 * linking_config_file: the whole path of the file which contains the configuration files and parameters to be used by the Links Discovery module to configure the SILK processes to be executed by the subjob instances created by this job.
-* tmp_dir: the name of the temporary folder to be used by the Links Discovery module
+* tmp_dir: the name of the temporary folder to be used by the Links Discovery module.
 * linking_client_app_bin_dir: the name of the folder where the links-discovery-task-runner.sh shell script has been installed.
 * linking_client_app_user: the machine´s user to execute the links-discovery-task-runner.sh shell script.
 * sparql_endpoint_uri: the URI of the SPARQL endpoint of ALIADA.
 * sparql_endpoint_login: the login of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
-* sparql_endpoint _password: the password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
+* sparql_endpoint _password: the password of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
 * store_ip: IP address of the machine where the RDF store resides.
 * store_sql_port: port of the RDF store for SQL access.
 * sql_login: the login of the SQL access.
@@ -60,7 +60,7 @@ This table contains the following fields:
 * isql_commands_file_dataset_default: full path of the ISQL commands dataset file to execute.
 * isql_commands_file_subset_default: full path of the ISQL commands subset file to execute.
 * isql_commands_file_graph_dump: full path of the ISQL commands graph dump file to execute.
-* virtuoso_http_server_root: //the virtuoso server.//
+* virtuoso_http_server_root: the location of the virtuoso server.
 * ckan_api_url: the url of the ckan.
 * ckan_api_key: the key of the ckan.
 * ckan_org_url: the ckan of the organisation.
