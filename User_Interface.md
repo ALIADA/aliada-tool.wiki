@@ -170,3 +170,19 @@ This table contains the following fields:
 * xml_tag_type_code: the xml tag type identifier.
 * xml_tag_type_name: the xml tag type name.
 * xml_tag_type_description: the xml tag type description.
+
+## Table aliada.user_session
+
+## Table aliada.rdfizer_job_instances
+
+## Table aliada.rdfizer_job_stats
+
+## Table aliada.rdfizer_validation_messages
+
+## Table aliada.linkeddataserver_job_instances
+
+## Table aliada.linksdiscovery_job_instances
+
+## Table aliada.linksdiscovery_subjob_instances
+
+## Table aliada.ckancreation_job_instances
