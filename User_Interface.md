@@ -70,17 +70,17 @@ This table contains the following fields:
 
 ## Table aliada.dataset
 This table contains the following fields:
-* datasetId:  
-* organisationId: 
-* dataset_desc:  
-* domain_name:  
+* datasetId: the dataset identifier.
+* organisationId: the identifier of the organisation to which the dataset belongs.
+* dataset_desc: the description of dataset.  
+* domain_name: the name of the domain. 
 * uri_id_part:  
 * uri_doc_part:  
 * uri_def_part:  
 * uri_concept_part:  
 * uri_set_part:  
-* listening_host:  
-* virtual_host:  
+* listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.  
+* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.  
 * sparql_endpoint_uri: 
 * sparql_endpoint_login: 
 * sparql_endpoint_password: 
@@ -96,13 +96,13 @@ This table contains the following fields:
   
 ## Table aliada.subset
 This table contains the following fields:
-* datasetId: 
-* subsetId: 
-* subset_desc:
+* datasetId: the identifier of the dataset to which the subset belongs.
+* subsetId: the subset identifier.
+* subset_desc: the description of the subset.
 * uri_concept_part:
-* graph_uri:
-* links_graph_uri:
-* isql_commands_file_subset:
+* graph_uri: the URI of the subset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
+* links_graph_uri: the URI of the links graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
+* isql_commands_file_subset: full path of the ISQL commands subset file to execute.
 
 ## Table aliada.profile
 This table contains the following fields:
