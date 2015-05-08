@@ -24,14 +24,7 @@ In this module, the end-user configure the different settings to work with the A
 * Table `aliada`.`t_user_role`. This table is a type table for saving the user roles.
 * Table `aliada`.`t_user_type`. This table is a type table for saving the user types.
 * Table `aliada`.`t_xml_tag_type`. This table is a type table for saving the xml tag types.
-* Table `aliada`.`user_session`. This table is used for saving the users' jobs. The administration are set by the UI module. 
-* Table `aliada`.`rdfizer_job_instances`.
-* Table `aliada`.`rdfizer_job_stats`.
-* Table `aliada`.`rdfizer_validation_messages`.
-* Table `aliada`.`linkeddataserver_job_instances`.
-* Table `aliada`.`linksdiscovery_job_instances`.
-* Table `aliada`.`linksdiscovery_subjob_instances`.
-* Table `aliada`.`ckancreation_job_instances`.
+* Table `aliada`.`user_session`. This table is used for saving the users' jobs. The administration are set by the UI module.
 
 ## Table aliada.user
 This table contains the following fields:
