@@ -102,6 +102,14 @@ This table contains the following fields:
 * dataset_web_page_root: 
   
 ## Table aliada.subset
+This table contains the following fields:
+* datasetId: 
+* subsetId: 
+* subset_desc:
+* uri_concept_part:
+* graph_uri:
+* links_graph_uri:
+* isql_commands_file_subset:
 
 ## Table aliada.profile
 This table contains the following fields:
@@ -208,22 +216,107 @@ This table contains the following fields:
 
 ## Table aliada.rdfizer_job_instances
 This table contains the following fields:
-
+* job_id: 
+* datafile: 
+* format: 
+* namespace: 
+* graph_name: 
+* aliada_ontology: 
+* start_date: 
+* end_date: 
+* sparql_endpoint_uri: 
+* sparql_endpoint_login: 
+* sparql_endpoint_password:    
 
 ## Table aliada.rdfizer_job_stats
 This table contains the following fields:
+* job_id: 
+* total_records_count: 
+* total_triples_produced: 
+* records_througput: 
+* triples_throughput: 
+* status_code: 
 
 ## Table aliada.rdfizer_validation_messages
 This table contains the following fields:
+* id: 
+* job_id: 
+* message_type:  
+* description: 
 
 ## Table aliada.linkeddataserver_job_instances
 This table contains the following fields:
+* job_id: 
+* store_ip: 
+* store_sql_port: 
+* sql_login: 
+* sql_password: 
+* isql_command_path: 
+* isql_commands_file_dataset_default: 
+* isql_commands_file_subset_default: 
+* virtuoso_http_server_root: 
+* aliada_ontology: 
+* datasetId: 
+* start_date: 
+* end_date: 
+* organisationId: 
+* tmp_dir: 
 
 ## Table aliada.linksdiscovery_job_instances
 This table contains the following fields:
+* job_id: 
+* input_uri: 
+* input_login:
+* input_password: 
+* input_graph: 
+* output_uri: 
+* output_login: 
+* output_password: 
+* output_graph:
+* tmp_dir: 
+* client_app_bin_dir: 
+* client_app_user: 
+* start_date: 
+* end_date:
 
 ## Table aliada.linksdiscovery_subjob_instances
 This table contains the following fields:
+* job_id: 
+* subjob_id: 
+* name: 
+* config_file: 
+* num_threads: 
+* reload_source: 
+* reload_target: 
+* output_uri: 
+* output_login:
+* output_password: 
+* output_graph:
+* tmp_dir: 
+* num_links: 
+* start_date: 
+* end_date: 
 
 ## Table aliada.ckancreation_job_instances
 This table contains the following fields:
+* job_id: 
+* ckan_api_url: 
+* ckan_api_key: 
+* tmp_dir: 
+* store_ip: 
+* store_sql_port: 
+* sql_login: 
+* sql_password:
+* isql_command_path: 
+* isql_commands_file_graph_dump: 
+* virtuoso_http_server_root: 
+* aliada_ontology: 
+* org_name: 
+* org_description: 
+* org_home_page:
+* datasetId: 
+* organisationId: 
+* ckan_org_url: 
+* ckan_dataset_url: 
+* start_date: 
+* end_date: 
