@@ -51,7 +51,7 @@ This table contains the following fields:
 * linking_client_app_user: the machine´s user to execute the links-discovery-task-runner.sh shell script.
 * sparql_endpoint_uri: the URI of the SPARQL endpoint of ALIADA.
 * sparql_endpoint_login: the login of the SPARQL endpoint indicated by the sparql_endpoint_uri field.
-* sparql_endpoint _password: he password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
+* sparql_endpoint _password: the password of the SPARQL endpoint indicated by the sparql_endpoint_uri field
 * store_ip: IP address of the machine where the RDF store resides.
 * store_sql_port: port of the RDF store for SQL access.
 * sql_login: the login of the SQL access.
@@ -60,7 +60,7 @@ This table contains the following fields:
 * isql_commands_file_dataset_default: full path of the ISQL commands dataset file to execute.
 * isql_commands_file_subset_default: full path of the ISQL commands subset file to execute.
 * isql_commands_file_graph_dump: full path of the ISQL commands graph dump file to execute.
-* virtuoso_http_server_root: 
+* virtuoso_http_server_root: //the virtuoso server.//
 * ckan_api_url: the url of the ckan.
 * ckan_api_key: the key of the ckan.
 * ckan_org_url: the ckan of the organisation.
@@ -74,32 +74,32 @@ This table contains the following fields:
 * organisationId: the identifier of the organisation to which the dataset belongs.
 * dataset_desc: the description of dataset.  
 * domain_name: the name of the domain. 
-* uri_id_part:  
-* uri_doc_part:  
-* uri_def_part:  
-* uri_concept_part:  
-* uri_set_part:  
-* listening_host: The address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.  
-* virtual_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections.  
-* sparql_endpoint_uri: 
-* sparql_endpoint_login: 
-* sparql_endpoint_password: 
-* public_sparql_endpoint_uri: 
-* dataset_author:  
-* ckan_dataset_name: 
-* dataset_long_desc: 
-* dataset_source_url: 
-* license_ckan_id: 
-* license_url:
-* isql_commands_file_dataset: 
-* dataset_web_page_root: 
+* uri_id_part: the identifier uri parameter.
+* uri_doc_part: the document uri parameter.  
+* uri_def_part: the ontology uri parameter.
+* uri_concept_part: the uri concept part.
+* uri_set_part: the set uri parameter.
+* listening_host: the address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.  
+* virtual_host: the address of the network interface the Virtuoso HTTP server uses to listen and accept connections.  
+* sparql_endpoint_uri: the URI of the administration SPARQL endpoint of ALIADA.
+* sparql_endpoint_login: the login of the SPARQL access.
+* sparql_endpoint_password: the password of the SPARQL access.
+* public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA. 
+* dataset_author: the author of the dataset.
+* ckan_dataset_name: the name of the ckan.
+* dataset_long_desc: the description of the dataset.
+* dataset_source_url: the url of the OPAC catalogue.
+* license_ckan_id: the type of the license in the ckan.
+* license_url: the url of the license description.
+* isql_commands_file_dataset: full path of the ISQL commands dataset file to execute. 
+* dataset_web_page_root: the location of the url dataset web.
   
 ## Table aliada.subset
 This table contains the following fields:
 * datasetId: the identifier of the dataset to which the subset belongs.
 * subsetId: the subset identifier.
 * subset_desc: the description of the subset.
-* uri_concept_part:
+* uri_concept_part: the uri concept part.
 * graph_uri: the URI of the subset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
 * links_graph_uri: the URI of the links graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
 * isql_commands_file_subset: full path of the ISQL commands subset file to execute.
