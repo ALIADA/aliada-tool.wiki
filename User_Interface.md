@@ -9,8 +9,8 @@ To summarize, the user interface component will interact with the rest of the co
 In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
 * Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the UI module.
 * Table `aliada`.`organisation`. This table is used for saving data of the organisation to create the URIs and the HTML pages.
-* Table `aliada`.`dataset`. 
-* Table `aliada`.`subset`.
+* Table `aliada`.`dataset`. This table is used for saving the dataset of the institutions. The administration are set by the UI module.
+* Table `aliada`.`subset`. This table is used for saving the subset of the datasets. The administration are set by the UI module.
 * Table `aliada`.`profile`. This table is used for saving the profiles to use in the import file and to validate it.
 * Table `aliada`.`template`. This table is used for saving the templates to use in the conversion data. 
 * Table `aliada`.`xml_tag`. This table is used for saving the different tags, that the end-user could select to use in the conversion or not.
