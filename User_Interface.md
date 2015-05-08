@@ -172,17 +172,33 @@ This table contains the following fields:
 * xml_tag_type_description: the xml tag type description.
 
 ## Table aliada.user_session
+This table contains the following fields:
+* user_name: 
+* file_name: 
+* datafile: 
+* profile: 
+* template: 
+* graph: 
+* status: 
+* job_id: 
 
 ## Table aliada.rdfizer_job_instances
+This table contains the following fields:
 
 ## Table aliada.rdfizer_job_stats
+This table contains the following fields:
 
 ## Table aliada.rdfizer_validation_messages
+This table contains the following fields:
 
 ## Table aliada.linkeddataserver_job_instances
+This table contains the following fields:
 
 ## Table aliada.linksdiscovery_job_instances
+This table contains the following fields:
 
 ## Table aliada.linksdiscovery_subjob_instances
+This table contains the following fields:
 
 ## Table aliada.ckancreation_job_instances
+This table contains the following fields:
