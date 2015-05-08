@@ -75,6 +75,10 @@ This table contains the following fields:
 * isql_commands_file_dataset_creation: 
 * aliada_tool_hostname: 
 
+## Table aliada.dataset
+
+## Table aliada.subset
+
 ## Table aliada.profile
 This table contains the following fields:
 * profile_id: the profile identifier.
