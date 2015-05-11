@@ -65,9 +65,11 @@ This page allows to manage the users: adding, editing or deleting them.
 
 #### Add User
 To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
+![Add a user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersAdd.png)
 
 #### Edit User
 To edit a user the ALIADA user must select a user from the list and then click the edit button. After that the user must do the changes and click the save button.
+![Edit a user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersEdit.png)
 
 #### Delete user
 To delete a user the ALIADA user must select a user from the list and click the delete button.
