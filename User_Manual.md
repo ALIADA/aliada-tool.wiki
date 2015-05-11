@@ -27,12 +27,15 @@ This page functionality is very similar to the users' page, it allows to add, se
 
 #### Add profile
 To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
+![Add a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesAdd.png)
 
 #### See profile
 This option lets you view the information of the selected profile without enabling the edition.
+![See a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesSee.png)
 
 #### Edit profile
 To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
+![Edit a profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesEdit.png)
 
 #### Delete profile
 To delete a profile the user must select a profile from the list and click the delete button.
