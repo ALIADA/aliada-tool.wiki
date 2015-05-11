@@ -46,12 +46,15 @@ This pages functionality is very similar to the profile management it allows to 
 
 #### Add template
 To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
+![Add a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesAdd.png)
 
 #### See template
 This option lets you view the information of the selected template without enabling the edition.
+![See a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesSee.png)
 
 #### Edit template
 To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
+![Edit a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesEdit.png)
 
 #### Delete template
 To delete a template the user must select a template from the list and click the delete button.
