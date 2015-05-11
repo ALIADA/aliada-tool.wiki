@@ -13,14 +13,17 @@ Every page has the options to:
 ![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
 ## Jobs
+![Jobs](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/tasks.png)
 
 ## Tabbed panel
 
 ### Institution configuration
-This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
+This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page.
+![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/instittutionConfiguration.png)
 
 ### Profiles management
 This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
+![Profiles](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesConfiguration.png)
 
 #### Add profile
 To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
@@ -36,6 +39,7 @@ To delete a profile the user must select a profile from the list and click the d
 
 ### Templates management
 This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
+![Templates](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesConfiguration.png)
 
 #### Add template
 To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
@@ -51,6 +55,7 @@ To delete a template the user must select a template from the list and click the
 
 ### Users' page
 This page allows to manage the users: adding, editing or deleting them.
+![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersConfiguration.png)
 
 #### Add User
 To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
@@ -62,8 +67,10 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button.
 
 ### Datasets and subsets management
+![Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
 
 ### External datasets reload management
+![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration)
 
 ## File importation
 This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process, if the process went wrong the error log button will be enabled to see the given errors. Also, there is another button to guide you to the profile management page. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
