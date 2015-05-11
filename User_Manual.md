@@ -19,7 +19,7 @@ Every page has the options to:
 
 ### Institution configuration
 This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page.
-![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/instittutionConfiguration.png)
+![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ### Profiles management
 This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
