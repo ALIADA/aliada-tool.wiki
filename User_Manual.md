@@ -11,46 +11,73 @@ Every page has the options to:
 
 ![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
-## Institution configuration
+## Jobs
+
+## Tabbed panel
+
+### Institution configuration
 This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page. 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
-## Users' page
+### Profiles management
+This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
+![Profile list](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profileList.png)
+
+#### Add profile
+To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
+![Add profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profile.png)
+
+#### See profile
+This option lets you view the information of the selected profile without enabling the edition. 
+![See profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeProfile.png)
+
+#### Edit profile
+To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
+
+#### Delete profile
+To delete a profile the user must select a profile from the list and click the delete button.
+
+### Templates management
+This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
+![Templates management](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templates.png)
+
+#### Add template
+To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
+![Add template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/addTemplate.png)
+
+#### See template
+This option lets you view the information of the selected template without enabling the edition. 
+![See template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeTemplate.png)
+
+#### Edit template
+To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
+![Edit template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/editTemplate.png)
+
+#### Delete template
+To delete a template the user must select a template from the list and click the delete button.
+
+### Users' page
 This page allows to manage the users: adding, editing or deleting them.
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/users.png)
 
-### Add User
+#### Add User
 To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
 ![Add user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersAdd.png)
 
-### Edit User
+#### Edit User
 To edit a user the ALIADA user must select a user from the list and then click the edit button. After that the user must do the changes and click the save button.
 ![Edit user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersEdit.png)
 
-### Delete user
+#### Delete user
 To delete a user the ALIADA user must select a user from the list and click the delete button.
+
+### Datasets and subsets management
+
+### External datasets reload management
 
 ## File importation
 This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process, if the process went wrong the error log button will be enabled to see the given errors. Also, there is another button to guide you to the profile management page. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
 ![Import file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
-
-## Profiles management
-This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
-![Profile list](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profileList.png)
-
-### Add profile
-To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
-![Add profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profile.png)
-
-### See profile
-This option lets you view the information of the selected profile without enabling the edition. 
-![See profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeProfile.png)
-
-### Edit profile
-To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
-
-### Delete profile
-To delete a profile the user must select a profile from the list and click the delete button.
 
 ## Conversion to RDF
 This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. To manage the templates the user can click the templates button. Also, the user has to select the graph where the data is going to store, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he want to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
@@ -62,24 +89,6 @@ After, that it will show a check button, to check the status of the conversion.
 
 In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next buttons will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
-
-## Template management
-This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
-![Templates management](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templates.png)
-
-### Add template
-To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
-![Add template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/addTemplate.png)
-
-### See template
-This option lets you view the information of the selected template without enabling the edition. 
-![See template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/seeTemplate.png)
-### Edit template
-To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
-![Edit template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/editTemplate.png)
-
-### Delete template
-To delete a template the user must select a template from the list and click the delete button.
 
 ## Query page
 This pages gives the option to make queries to virtuoso and see the data that has been generated.
@@ -98,3 +107,9 @@ This page shows the information of the discovery process (on the right side) and
 
 When this two processes finish the button add another file is enable to return to the import page and select another file to process.
 ![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
+
+## Linking validation
+
+## Dataset Web
+
+## Publication
