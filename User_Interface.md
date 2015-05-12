@@ -38,30 +38,30 @@ This table contains the following fields:
 ## Table aliada.organisation
 This table contains the following fields:
 * organisationId: the organisation identifier.
-* org_name: organisation name for publish the data in the Cloud.
+* org_name: organization name in CKAN Datahub.
 * org_path: the directory where the file will be imported.
 * org_logo: the logo of the organisation, by default it is ALIADA's logo.
 * org_catalog_url: the url of the organisation catalog.
-* org_description: the description of the organisation.
-* org_home_page: the institution page.
-* aliada_ontology: the url of ALIADA's ontology. It is used by RDF-izer module.
-* tmp_dir: the name of the temporary folder to be used by the Links Discovery module.
-* linking_client_app_bin_dir: the name of the folder where the links-discovery-task-runner.sh shell script has been installed.
-* linking_client_app_user: the machine´s user to execute the links-discovery-task-runner.sh shell script.
+* org_description: organization description.
+* org_home_page: organization home page.
+* aliada_ontology: the url of ALIADA's ontology. It is used by the RDF-izer and CKAN Datahub Page Creation modules.
+* tmp_dir: the name of the temporary folder to be used by the Links Discovery and CKAN Datahub Page Creation modules.
+* linking_client_app_bin_dir: the name of the folder where the `links-discovery-task-runner.sh` shell script has been installed.
+* linking_client_app_user: the machine´s user to execute the `links-discovery-task-runner.sh shell` script.
 * store_ip: IP address of the machine where the RDF store resides.
 * store_sql_port: port of the RDF store for SQL access.
 * sql_login: the login of the SQL access.
 * sql_password: the password of the SQL access.
 * isql_command_path: full path to the ISQL command.
-* isql_commands_file_dataset_default: full path of the ISQL commands dataset file to execute.
-* isql_commands_file_subset_default: full path of the ISQL commands subset file to execute.
-* isql_commands_file_graph_dump: full path of the ISQL commands graph dump file to execute.
-* virtuoso_http_server_root: the location of the virtuoso server.
-* ckan_api_url: the url of the ckan.
-* ckan_api_key: the key of the ckan.
-* ckan_org_url: the ckan of the organisation.
-* dataset_author: the author of the dataset.
-* isql_commands_file_dataset_creation: full path of the ISQL commands dataset creation file to execute.
+* isql_commands_file_dataset_default: full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used.
+* isql_commands_file_subset_default: full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used.
+* isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file.
+* virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset resides.
+* ckan_api_url: URL of the RESTful API of CKAN Datahub.
+* ckan_api_key:  Key to use the RESTful API of CKAN Datahub.
+* ckan_org_url: URL of the organization in CKAN Datahub. The value of this field will be written by the CKAN Datahub Page Creation module.
+* dataset_author: dataset default author name. E.g.: Aliada Consortium.
+* isql_commands_file_dataset_creation: full path of the ISQL commands file to execute when creating a new dataset.
 * aliada_tool_hostname: the hostname of the ALIADA tool.
 
 ## Table aliada.dataset
