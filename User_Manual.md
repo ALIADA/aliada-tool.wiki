@@ -175,9 +175,14 @@ This page shows the information about the selected dataset.
 ![Dataset Web](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetWeb.png)
 
 ## Publication
+This process is the step to publish the dataset at the Semantic Web. The tool where upload the data is Datahub. Firstly, you clicked in the publish button and the tool does the publication. 
 
 ![Publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/Publication.png)
 
+Then, this page shows the link to the datahub page where the dataset is been published.
+
 ![CKAN publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANPublication.png)
+
+Finally, this page is the dataset with a predefined license to distribute.
 
 ![CKAN Dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANDataset.png)
