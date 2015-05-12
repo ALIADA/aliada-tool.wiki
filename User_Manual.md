@@ -92,7 +92,11 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button. The user can´t delete the current user in the session.
 
 ### Datasets and subsets management
+
+
 ![Datasets tab](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
+
+This page shows some information about the datasets and gives the option to add, see, edit and delete a dataset.
 
 ![Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsConfiguration.png)
 
@@ -101,6 +105,8 @@ To delete a user the ALIADA user must select a user from the list and click the 
 ![See a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsSee.png)
 
 ![Edit a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsEdit.png)
+
+This page shows some information about the datasets and gives the option to add, see, edit and delete a dataset.
 
 ![Subsets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsConfiguration.png)
 
