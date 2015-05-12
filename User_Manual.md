@@ -77,6 +77,20 @@ To delete a user the ALIADA user must select a user from the list and click the 
 ### Datasets and subsets management
 ![Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
 
+![Add a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsAdd.png)
+
+![See a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsSee.png)
+
+![Edit a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsEdit.png)
+
+![Subsets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsConfiguration.png)
+
+![Add a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsAdd.png)
+
+![See a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsSee.png)
+
+![Edit a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsEdit.png)
+
 ### External datasets reload management
 ![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration1.png)
 
