@@ -114,18 +114,22 @@ To delete a user the ALIADA user must select a user from the list and click the 
 ![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration.png)
 
 ## File importation
-This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process, if the process went wrong the error log button will be enabled to see the given errors. Also, there is another button to guide you to the profile management page. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
+This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
+
 ![Import a file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
 ## Conversion to RDF
-This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. To manage the templates the user can click the templates button. Also, the user has to select the graph where the data is going to store, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he want to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
-Once the necessary template and graph are selected, the user can click the RDF-ize button to start the conversion.
+This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. Also, the user has to select the dataset and subset where the data is going to store, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he want to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
+Once the necessary template, dataset and subset are selected, the user can click the RDF-ize button to start the conversion.
+
 ![Conversion a file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
 
 After, that it will show a check button, to check the status of the conversion.
+
 ![Conversion checked](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png)
 
-In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next buttons will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
+In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next button will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
+
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
 
 ## Query page
