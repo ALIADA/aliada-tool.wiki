@@ -68,37 +68,37 @@ This table contains the following fields:
 This table contains the following fields:
 * datasetId: the dataset identifier.
 * organisationId: the identifier of the organisation to which the dataset belongs.
-* dataset_desc: the description of dataset.  
-* domain_name: the name of the domain. 
-* uri_id_part: the identifier uri parameter.
-* uri_doc_part: the document uri parameter.  
-* uri_def_part: the ontology uri parameter.
-* uri_concept_part: the uri concept part.
-* uri_set_part: the set uri parameter.
-* listening_host: the address of the network interface the Virtuoso HTTP  server uses to listen and accept connections.  
-* virtual_host: the address of the network interface the Virtuoso HTTP server uses to listen and accept connections.  
-* sparql_endpoint_uri: the URI of the administration SPARQL endpoint of ALIADA.
-* sparql_endpoint_login: the login of the SPARQL access.
-* sparql_endpoint_password: the password of the SPARQL access.
-* public_sparql_endpoint_uri: the URI of the public SPARQL endpoint of ALIADA. 
+* dataset_desc: dataset name/short description.  
+* domain_name: dataset domain name, e.g.: data.artium.org. This value will be configured by the systems administrator of the organization for the domain name to exist and to correspond  with the port number specified in `dataset`.`listening_host`field.
+* uri_id_part: used to generate Identifier URI-s, e.g.: ”id”, URI: http://data.szepmuveszeti.hu/id/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 
+* uri_doc_part: used to generate Document URI-s, e.g.: ”doc”, URI: http://data.szepmuveszeti.hu/doc/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL, only if `dataset`.`uri_concept_part` is not NULL. 
+* uri_def_part: used to generate the Ontology URI-s, e.g.: ”def”, URI: http://data.szepmuveszeti.hu/def/museumcollection
+* uri_concept_part: used in all URI types as a prefix to give a description of the dataset in the URI, e.g.:  ”data”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29 . It can be NULL, only if `dataset`.`uri_doc_part` is not NULL.
+* uri_set_part: used to generate the subsets URI-s, e.g.: ”set” URI: http://data.artium.org/set/library/bib 
+* listening_host: The address of the network interface the Virtuoso HTTP server uses to listen and accept connections. It will have the form of ":port_number". When creating a new dataset, it will never be located in the default port of Virtuoso indicated in “virtuoso.ini” file (8890 by default), because the default page of Virtuoso would be overridden. Possible values: 8891, 8892, 8893, 8894 ...
+* virtual_host: It will be the virtual host name that the browser presents as Host: entry in the request headers. i.e. Name-based virtual hosting. It will have the same value than `dataset`.`domain_name`.
+* sparql_endpoint_uri: SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql-auth”.
+* sparql_endpoint_login:  SPARQL endpoint user name. The value of this field will be the "SPARQL-AUTH USERNAME" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
+* sparql_endpoint_password: SPARQL endpoint password. The value of this field will be the "SPARQL-AUTH PASSWORD" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
+* public_sparql_endpoint_uri: public SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql”.
 * dataset_author: the author of the dataset.
-* ckan_dataset_name: the name of the ckan.
-* dataset_long_desc: the description of the dataset.
-* dataset_source_url: the url of the OPAC catalogue.
-* license_ckan_id: the type of the license in the ckan.
-* license_url: the url of the license description.
-* isql_commands_file_dataset: full path of the ISQL commands dataset file to execute. 
-* dataset_web_page_root: the location of the url dataset web.
+* ckan_dataset_name: dataset name in CKAN datahub. It cannot contain neither upper-case characters nor spaces. E.g.: datos-artium-org
+* dataset_long_desc: dataset long description to be used in CKAN datahub.
+* dataset_source_url: URL of the data source from where the dataset has been generated.
+* license_ckan_id: CKAN license identifier of the dataset to be published in CKAN datahub. E.g.: cc-zero. See [http://opendefinition.org/licenses/](http://opendefinition.org/licenses/) and [http://datahub.io/api/action/license_list](http://datahub.io/api/action/license_list) for possible values of the licences in CKAN Datahub.
+* license_url: license URL of the dataset to be published in CKAN datahub. E.g.: http://creativecommons.org/publicdomain/zero/1.0/
+* isql_commands_file_dataset: full path of the ISQL commands file to execute for the dataset. If it is null or it does not exist, the `organisation`.`isql_commands_file_dataset_default` field will be used.
+* dataset_web_page_root: full path of the dataset web page folder.
   
 ## Table aliada.subset
 This table contains the following fields:
 * datasetId: the identifier of the dataset to which the subset belongs.
 * subsetId: the subset identifier.
 * subset_desc: the description of the subset.
-* uri_concept_part: the uri concept part.
-* graph_uri: the URI of the subset graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
-* links_graph_uri: the URI of the links graph to be accessed through the SPARQL endpoint indicated by the sparql_endpoint_uri field or public_sparql_endpoint_uri field in `aliada`.`dataset`.
-* isql_commands_file_subset: full path of the ISQL commands subset file to execute.
+* uri_concept_part: used in all URI types as a prefix to give a description of the subset in the URI, e.g.: ”museumcollection”, URI: http://data.szepmuveszeti.hu/id/data/museumcollection/E18_Physical_Thing/szepmuveszeti.hu_object_29.
+* graph_uri: URI of the graph in Virtuoso where the generated RDF triples are saved.
+* links_graph_uri: URI of the graph in Virtuoso where the discovered links are saved.
+* isql_commands_file_subset: full path of the ISQL commands file to execute for the subset. If it is null or it does not exist, the `linkeddataserver_job_instances`.`isql_commands_file_subset_default` field will be used.
 
 ## Table aliada.profile
 This table contains the following fields:
