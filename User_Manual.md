@@ -154,24 +154,29 @@ This page shows the information of the discovery process (on the right side) and
 When this two processes finish you can done the previous options:
 * the button links validation is enable to show the generated links by the selected external datasets.
 * the button queries is also enable to make queries to virtuoso.
-* the button add another file is enable to return to the import page and select another file to process.
 * the button Dataset Web is enable to show the dataset web page.
+* the button add another file is enable to return to the import page and select another file to process.
 * the button publish is enable to do the dataset publication.
 
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
 ## Linking validation
+This page shows the generated links by the selected external datasets where the user can delete one by one.
+
 ![Links validation](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksValidation.png)
+
+In addition, in the queries page can see the external links with the predifined query.
 
 ![Links query](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksQuery.png)
 
 ## Dataset Web
+
 ![Dataset Web](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetWeb.png)
 
 ## Publication
+
 ![Publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/Publication.png)
 
 ![CKAN publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANPublication.png)
 
 ![CKAN Dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANDataset.png)
-
