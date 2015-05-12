@@ -114,7 +114,17 @@ When this two processes finish the button add another file is enable to return t
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
 ## Linking validation
+![Links validation](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksValidation.png)
+
+![Links query](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksQuery.png)
 
 ## Dataset Web
+![Dataset Web](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetWeb.png)
 
 ## Publication
+![Publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/Publication.png)
+
+![CKAN publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANPublication.png)
+
+![CKAN Dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/CKANDataset.png)
+
