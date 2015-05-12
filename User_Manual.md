@@ -13,7 +13,7 @@ Every page has the options to:
 
 ![Log out](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/logout.png)
 
-## Jobs panel control
+## Job panel control
 This page has the options to: 
 * Delete the not finished jobs with the current session.
 * Choose one job to finish the process with the current session.
