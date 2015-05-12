@@ -55,14 +55,14 @@ This table contains the following fields:
 * isql_command_path: full path to the ISQL command.
 * isql_commands_file_dataset_default: full path of the ISQL commands default file to execute for the dataset. If the `dataset`.`isql_commands_file_dataset` field is null or it does not exist, this one will be used.
 * isql_commands_file_subset_default: full path of the ISQL commands default file to execute for the subset. If the `subset`.`isql_commands_file_subset` field is null or it does not exist, this one will be used.
-* isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file.
-* virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset resides.
-* ckan_api_url: URL of the RESTful API of CKAN Datahub.
-* ckan_api_key:  Key to use the RESTful API of CKAN Datahub.
+* isql_commands_file_graph_dump: full path of the ISQL commands file to dump the triples of a graph in Virtuoso into a compressed file, used in CKAN Datahub Page Creation module
+* virtuoso_http_server_root: full path of Virtuoso HTTP server root folder, where the web page for the dataset will be created from the Linked Data Server module
+* ckan_api_url: URL of the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module
+* ckan_api_key:  Key to use the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module.
 * ckan_org_url: URL of the organization in CKAN Datahub. The value of this field will be written by the CKAN Datahub Page Creation module.
 * dataset_author: dataset default author name. E.g.: Aliada Consortium.
-* isql_commands_file_dataset_creation: full path of the ISQL commands file to execute when creating a new dataset.
-* aliada_tool_hostname: the hostname of the ALIADA tool.
+* isql_commands_file_dataset_creation: full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool.
+* aliada_tool_hostname: the web server name where the aliada tool UI is installed; it will be used to allow to redirect URL requests from ALIADA tool to the SPARQL endpoint of Virtuoso. This is related to "Cross-Origin Resource Sharing" issue. 
 
 ## Table aliada.dataset
 This table contains the following fields:
