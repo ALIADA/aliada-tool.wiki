@@ -6,3 +6,4 @@ This section describes how each of the components of ALIADA tool is implemented 
 * [RDFizer] (RDFizer)
 * [Links Discovery] (Links_Discovery)
 * [Linked Data Server] (Linked_Data_server)
+* [CKAN Datahub Page Creation] (CKAN_Datahub_Page_Creation)
