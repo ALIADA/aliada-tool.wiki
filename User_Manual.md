@@ -111,7 +111,7 @@ To delete a user the ALIADA user must select a user from the list and click the 
 ![Edit a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsEdit.png)
 
 ### External datasets reload management
-This pages functionality is according to the linking process with the external datasets. Here, it can select the external datasets that want to reload at the linking process.
+This pages functionality is according to the linking process with the external datasets. Here, it can select the external datasets that want to reload at the linking process. The user must know the process takes a long time. It´s only required the first time the linking process is performed in the tool.
 
 ![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration.png)
 
