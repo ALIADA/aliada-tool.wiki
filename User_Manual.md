@@ -92,7 +92,7 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button. The user can´t delete the current user in the session.
 
 ### Datasets and subsets management
-
+This page is the tab where the user can manage the tool's datasets and subsets.
 
 ![Datasets tab](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
 
@@ -100,21 +100,37 @@ This page shows some information about the datasets and gives the option to add,
 
 ![Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsConfiguration.png)
 
+To add a dataset the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
+
 ![Add a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsAdd.png)
+
+This option lets you view the information of the selected dataset.
 
 ![See a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsSee.png)
 
+To edit a dataset the user must select a dataset from the list and then click the edit button. After that the user must do the changes and click the edit button.
+
 ![Edit a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsEdit.png)
+
+To delete a dataset the user must select a dataset from the list and click the delete button. If the user delete a dataset, the subsets also are deleted.
 
 This page shows some information about the datasets and gives the option to add, see, edit and delete a dataset.
 
 ![Subsets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsConfiguration.png)
 
+To add a subset the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
+
 ![Add a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsAdd.png)
+
+This option lets you view the information of the selected subset.
 
 ![See a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsSee.png)
 
+To edit a subset the user must select a subset from the list and then click the edit button. After that the user must do the changes and click the edit button.
+
 ![Edit a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsEdit.png)
+
+To delete a subset the user must select a subset from the list and click the delete button.
 
 ### External datasets reload management
 This pages functionality is according to the linking process with the external datasets. Here, it can select the external datasets that want to reload at the linking process. The user must know the process takes a long time. It´s only required the first time the linking process is performed in the tool.
