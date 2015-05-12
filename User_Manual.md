@@ -43,12 +43,12 @@ This option lets you view the information of the selected profile without enabli
 ![See a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesSee.png)
 
 #### Edit profile
-To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
+To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button. The user can´t edit the predefined profiles.
 
 ![Edit a profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesEdit.png)
 
 #### Delete profile
-To delete a profile the user must select a profile from the list and click the delete button. You can´t delete the predefined profiles.
+To delete a profile the user must select a profile from the list and click the delete button. The user can´t delete the predefined profiles.
 
 ### Templates management
 This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
@@ -66,12 +66,12 @@ This option lets you view the information of the selected template without enabl
 ![See a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesSee.png)
 
 #### Edit template
-To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
+To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button. The user can´t edit the predefined templates.
 
 ![Edit a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesEdit.png)
 
 #### Delete template
-To delete a template the user must select a template from the list and click the delete button. You can´t delete the predefined templates.
+To delete a template the user must select a template from the list and click the delete button. The user can´t delete the predefined templates.
 
 ### Users' page
 This page allows to manage the users: adding, editing or deleting them.
@@ -89,7 +89,7 @@ To edit a user the ALIADA user must select a user from the list and then click t
 ![Edit a user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersEdit.png)
 
 #### Delete user
-To delete a user the ALIADA user must select a user from the list and click the delete button. You can´t delete the current user in the session.
+To delete a user the ALIADA user must select a user from the list and click the delete button. The user can´t delete the current user in the session.
 
 ### Datasets and subsets management
 ![Datasets tab](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
