@@ -94,7 +94,7 @@ To delete a user the ALIADA user must select a user from the list and click the 
 ![Edit a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsEdit.png)
 
 ### External datasets reload management
-![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration1.png)
+![External Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/externalDatasetsConfiguration.png)
 
 ## File importation
 This page imports and validates files that will be used in the process. These files are validated depending in their format so there are different kinds of validation. These validations are defined in the profiles that can be selected. So if the user tries to import a MARC bibliographic file he must select a corresponding profile for it and then click the import file. When, import is done, ALIADA will provide a message with the information of the process, if the process went wrong the error log button will be enabled to see the given errors. Also, there is another button to guide you to the profile management page. The imported files will be displaying in a list, where it can see the status of the file at start it will have a clock icon but when the file has been already imported the state will show a tick icon. To advance, the user must select one of the files and click the next button.
@@ -124,7 +124,7 @@ After the link button is clicked check button is enabled.
 
 ## Linking information
 This page shows the information of the discovery process (on the right side) and URI creation process (on the left side).
-![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingInfo1.png)
+![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingInfo.png)
 
 When this two processes finish the button add another file is enable to return to the import page and select another file to process.
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
