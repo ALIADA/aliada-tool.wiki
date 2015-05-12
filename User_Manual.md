@@ -142,15 +142,22 @@ In this page the user can click with all the external datasets and then must cli
 
 ![Linking with external datasets](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
 
-After the link button is clicked check button is enabled.
+After the link button is clicked, check button is enabled.
 
 ![Linking checked](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingChecked.png)
 
 ## Linking information
 This page shows the information of the discovery process (on the right side) and URI creation process (on the left side).
+
 ![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingInfo.png)
 
-When this two processes finish the button add another file is enable to return to the import page and select another file to process.
+When this two processes finish you can done the previous options:
+* the button links validation is enable to show the generated links by the selected external datasets.
+* the button queries is also enable to make queries to virtuoso.
+* the button add another file is enable to return to the import page and select another file to process.
+* the button Dataset Web is enable to show the dataset web page.
+* the button publish is enable to do the dataset publication.
+
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
 ## Linking validation
