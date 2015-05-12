@@ -169,7 +169,7 @@ On Apache Tomcat you can just drop the war file onto the webapps folder. Once th
 
 ### RDFizer
 The RDFizer is configured in two different places. 
-First, it needs, as described below, something on the hosting environment: a datasource reference within the hosting Application Server or Servlet Engine and a couple of directories for working with data files.   
+First, it needs, as described below, something on the hosting environment: a datasource reference within the hosting Application Server or Servlet Engine and several directories for working with data files.   
 
 Then, it can be configured using a simple configuration file described [here](https://github.com/ALIADA/aliada-tool/wiki/RDFizer#module-configuration).
 
@@ -187,12 +187,18 @@ RDFizer needs a datasource with a JNDI name "jdbc/aliada" defined in the Servlet
 		maxIdle="2"/> 
 
 #### Data directories
-RDFizer needs a couple of work directories where datafiles will be placed and moved. 
+RDFizer needs several work directories where datafiles will be placed and moved. 
 
 * /var/data/pipeline/input/marcxml: MARCXML datafiles working directory;
+* /var/data/pipeline/input/auth: MARCXML authorities datafiles working directory;
 * /var/data/pipeline/input/lido: LIDO datafiles working directory;
+* /var/data/pipeline/input/dc: Dublin Core datafiles working directory;
 
 The user who is running RDFIzer is supposed to have all permissions on those folders.
+
+It also uses a directory for the Named Entity Recognition, where the classifier will be located.
+
+All these work directories are specified [here](https://github.com/ALIADA/aliada-tool/wiki/RDFizer#module-configuration).
 
 #### Deployment
 The RDFizer is a standard JEE 6 web module so the deployment task is quite trivial. It effectively depends on the target Servlet Enginge / Application Server. 
