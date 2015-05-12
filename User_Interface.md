@@ -140,13 +140,13 @@ This table contains the following fields:
 ## Table aliada.t_external_dataset
 This table contains the following fields:
 * external_dataset_code: the external dataset identifier.
-* external_dataset_name: the external dataset name.
-* external_dataset_description: the external dataset description.
-* external_dataset_homepage: the external dataset homepage.
-* external_dataset_linkingfile: the external dataset linking file.
-* external_dataset_linkingnumthreads: the external dataset linking number of threads.
-* external_dataset_linkingreloadtarget: the external dataset linking reload target.
-* external_dataset_linkingreloadsource: the external dataset linking reload source.
+* external_dataset_name: the external dataset name (e.g.: DBPedia).
+* external_dataset_description: the external dataset description (e.g.: Linked Data version of Wikipedia).
+* external_dataset_homepage: the external dataset homepage (e.g.: http://dbpedia.org).
+* external_dataset_linkingfile: template file to create the SILK configuration file (e.g.: /home/aliada/links-discovery/config/silk/aliada_dbpedia_config.xml).
+* external_dataset_linkingnumthreads:  number of threads to configure the SILK process for searching links in the corresponding external dataset.
+* external_dataset_linkingreloadtarget: flag indicating whether the external dataset should be reloaded or not. It will be 0 by default, as the external dataset won´t change that much and it takes long to load it. It is enough to set this flag on once a year or so.
+* external_dataset_linkingreloadsource: flag indicating whether the ALIADA dataset should be reloaded or not. It will be 1 by default, as the imported dataset with ALIADA tool may change.
 
 ## Table aliada.t_file_format
 This table contains the following fields:
