@@ -104,7 +104,7 @@ To add a dataset the user must click the add button to display the form and then
 
 ![Add a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsAdd.png)
 
-This option lets you view the information of the selected dataset.
+This option lets you view the information of the selected dataset. Furthermore, the user can manage the subsets.
 
 ![See a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsSee.png)
 
