@@ -199,8 +199,8 @@ The module configuration is very simple. The RDFizer configuration has just few 
 ```
 marcxml.input.dir=/work/data/aliada/marcxml
 lido.input.dir=/work/data/aliada/lido
-dc.input.dir=/work/data/aliada/lido
-auth.input.dir=/work/data/aliada/lido
+dc.input.dir=/work/data/aliada/dc
+auth.input.dir=/work/data/aliada/auth
 ner.classifier=/work/data/aliada/classifiers/english.all.7class.distsim.crf.ser.gz
 ```
 Property | Description
