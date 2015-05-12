@@ -6,25 +6,25 @@ ALIADA´s target users are librarians, curators and IT staff using a library or 
 To summarize, the user interface component will interact with the rest of the components of ALIADA to provide the user commands into ALIADA and to show ALIADA`s feedback to the user.
 
 # Relational DB tables used
-In this module, the end-user configure the different settings to work with the ALIADA's tool. The list of the tables is: 
-* Table `aliada`.`user`. This table is used for saving the users' account of the application. The administration are set by the UI module.
-* Table `aliada`.`organisation`. This table is used for saving data of the organisation to create the URIs and the HTML pages.
-* Table `aliada`.`dataset`. This table is used for saving the dataset of the institutions. The administration are set by the UI module.
-* Table `aliada`.`subset`. This table is used for saving the subset of the datasets. The administration are set by the UI module.
-* Table `aliada`.`profile`. This table is used for saving the profiles to use in the import file and to validate it.
-* Table `aliada`.`template`. This table is used for saving the templates to use in the conversion data. 
+In this module, the end-user configures the different settings to work with ALIADA tool. The tables used are the following: 
+* Table `aliada`.`user`. This table is used to save the application's users accounts. This table is managed from the UI module.
+* Table `aliada`.`organisation`. This table is used to save data related to the organisation and data related to the URIs and HTML pages creation processes.
+* Table `aliada`.`dataset`. This table is used to save data related to the datasets belonging to the institutions. This table is managed from the UI module.
+* Table `aliada`.`subset`. This table is used to save data related to the subsets belonging to the datasets. This table is managed from the UI module.
+* Table `aliada`.`profile`. This table is used for saving the profiles to be used in the file importing and validation process.
+* Table `aliada`.`template`. This table is used for saving the templates to be used in the conversion process. 
 * Table `aliada`.`xml_tag`. This table is used for saving the different tags, that the end-user could select to use in the conversion or not.
 * Table `aliada`.`template_xml_tag`. This table is used for saving the selected tags in the template.
-* Table `aliada`.`t_character_set`. This table is a type table for saving the different character set that ALIADA's tool could use for the conversion module.
-* Table `aliada`.`t_external_dataset`. This table is a type table for saving the external datasets that the ALIADA's tool could use for the linking module.
-* Table `aliada`.`t_file_format`. This table is a type table for saving the file formats that the tool could ALIADA's use for the conversion module.
-* Table `aliada`.`t_file_type`. This table is a type table for saving the file types that the ALIADA's tool could use for the conversion module.
-* Table `aliada`.`t_metadata_scheme`. This table is a type table for saving the file formats that the ALIADA's tool could use for the conversion module.
-* Table `aliada`.`t_profile_type`. This table is a type table for saving the profile types that the ALIADA's tool could use for the conversion module.
-* Table `aliada`.`t_user_role`. This table is a type table for saving the user roles.
-* Table `aliada`.`t_user_type`. This table is a type table for saving the user types.
-* Table `aliada`.`t_xml_tag_type`. This table is a type table for saving the xml tag types.
-* Table `aliada`.`user_session`. This table is used for saving the users' jobs. The administration are set by the UI module.
+* Table `aliada`.`t_character_set`. This table is a type table for saving the different character sets that ALIADA's tool could use for the conversion module.
+* Table `aliada`.`t_external_dataset`. This table is used for saving the external datasets that ALIADA tool could use for the linking module.
+* Table `aliada`.`t_file_format`. This table is used for saving the file formats that ALIADA tool could use for the conversion module.
+* Table `aliada`.`t_file_type`. This table is used for saving the file types that ALIADA tool could use for the conversion module.
+* Table `aliada`.`t_metadata_scheme`. This table is used for saving the file formats that ALIADA tool could use for the conversion module.
+* Table `aliada`.`t_profile_type`. This table is used for saving the profile types that ALIADA tool could use for the conversion module.
+* Table `aliada`.`t_user_role`. This table is used for saving the user roles.
+* Table `aliada`.`t_user_type`. This table is used for saving the user types.
+* Table `aliada`.`t_xml_tag_type`. This table is used for saving the xml tag types.
+* Table `aliada`.`user_session`. This table is used for saving the users' jobs. This table is managed from the UI module.
 
 ## Table aliada.user
 This table contains the following fields:
