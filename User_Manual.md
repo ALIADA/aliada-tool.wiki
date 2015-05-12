@@ -17,28 +17,34 @@ Every page has the options to:
 This page has the options to: 
 * Delete the not finished jobs with the current session.
 * Choose one job to finish the process with the current session.
+
 ![Jobs](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/tasks.png)
 
 ## ALIADA settings tabbed panel
 
 ### Institution configuration
 This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page.
+
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ### Profiles management
 This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
+
 ![Profiles](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesConfiguration.png)
 
 #### Add profile
 To add a profile the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
+
 ![Add a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesAdd.png)
 
 #### See profile
 This option lets you view the information of the selected profile without enabling the edition.
+
 ![See a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesSee.png)
 
 #### Edit profile
 To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
+
 ![Edit a profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesEdit.png)
 
 #### Delete profile
@@ -46,18 +52,22 @@ To delete a profile the user must select a profile from the list and click the d
 
 ### Templates management
 This pages functionality is very similar to the profile management it allows to add, edit and delete templates. These templates will be used in the RDF conversion.
+
 ![Templates](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesConfiguration.png)
 
 #### Add template
 To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
+
 ![Add a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesAdd.png)
 
 #### See template
 This option lets you view the information of the selected template without enabling the edition.
+
 ![See a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesSee.png)
 
 #### Edit template
 To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
+
 ![Edit a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesEdit.png)
 
 #### Delete template
@@ -65,14 +75,17 @@ To delete a template the user must select a template from the list and click the
 
 ### Users' page
 This page allows to manage the users: adding, editing or deleting them.
+
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersConfiguration.png)
 
 #### Add User
 To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
+
 ![Add a user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersAdd.png)
 
 #### Edit User
 To edit a user the ALIADA user must select a user from the list and then click the edit button. After that the user must do the changes and click the save button.
+
 ![Edit a user](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersEdit.png)
 
 #### Delete user
