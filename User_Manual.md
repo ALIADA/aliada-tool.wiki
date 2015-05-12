@@ -96,39 +96,59 @@ This page is the tab where the user can manage the tool's datasets and subsets.
 
 ![Datasets tab](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
 
+#### Datasets management
+
 This page shows some information about the datasets and gives the option to add, see, edit and delete a dataset.
 
 ![Datasets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsConfiguration.png)
+
+#### Add a dataset
 
 To add a dataset the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
 
 ![Add a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsAdd.png)
 
+#### See a dataset
+
 This option lets you view the information of the selected dataset. Furthermore, the user can manage the subsets.
 
 ![See a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsSee.png)
+
+#### Edit a dataset
 
 To edit a dataset the user must select a dataset from the list and then click the edit button. After that the user must do the changes and click the edit button.
 
 ![Edit a dataset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsEdit.png)
 
+#### Delete a dataset
+
 To delete a dataset the user must select a dataset from the list and click the delete button. If the user delete a dataset, the subsets also are deleted.
+
+#### Subsets management
 
 This page shows some information about the datasets and gives the option to add, see, edit and delete a dataset.
 
 ![Subsets configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsConfiguration.png)
 
+#### Add a subset
+
 To add a subset the user must click the add button to display the form and then complete it and click the add button. If any value is wrong it will display an error message.
 
 ![Add a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsAdd.png)
+
+#### See a subset
 
 This option lets you view the information of the selected subset.
 
 ![See a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsSee.png)
 
+#### Edit a subset
+
 To edit a subset the user must select a subset from the list and then click the edit button. After that the user must do the changes and click the edit button.
 
 ![Edit a subset](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SubsetsEdit.png)
+
+#### Delete a subset
 
 To delete a subset the user must select a subset from the list and click the delete button.
 
