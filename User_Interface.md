@@ -28,12 +28,12 @@ In this module, the end-user configures the different settings to work with ALIA
 
 ## Table aliada.user
 This table contains the following fields:
-* user_name: end-user name for log in the application.
+* user_name: end-user name to log in the application.
 * user_password: end-user password.
 * user_email: the email of the end-user.
 * user_type_code: end-user user type.
 * user_role_code: end-user user role.
-* organisationId: the identifier of the organisation to which belongs the user.
+* organisationId: the identifier of the organisation to which the user belongs to.
 
 ## Table aliada.organisation
 This table contains the following fields:
