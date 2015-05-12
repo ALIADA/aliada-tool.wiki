@@ -97,16 +97,21 @@ In case this button is clicked the conversion information is displayed. When the
 
 ## Query page
 This pages gives the option to make queries to virtuoso and see the data that has been generated.
+![Queries](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/queries.png)
 
 ## Linking page
 In this page the user can click in the link button to start the discovery of the links and creation of the URIs.
+![Linking with external datasets](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
 
 After the link button is clicked check button is enabled.
+![Linking checked](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingChecked.png)
 
 ## Linking information
 This page shows the information of the discovery process (on the right side) and URI creation process (on the left side).
+![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingInfo1.png)
 
 When this two processes finish the button add another file is enable to return to the import page and select another file to process.
+![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
 ## Linking validation
 
