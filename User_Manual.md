@@ -134,13 +134,16 @@ In case this button is clicked the conversion information is displayed. When the
 
 ## Query page
 This pages gives the option to make queries to virtuoso and see the data that has been generated.
+
 ![Queries](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/queries.png)
 
 ## Linking page
-In this page the user can click in the link button to start the discovery of the links and creation of the URIs.
+In this page the user can click with all the external datasets and then must click in the link button to start the discovery of the links and creation of the URIs.
+
 ![Linking with external datasets](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linking.png)
 
 After the link button is clicked check button is enabled.
+
 ![Linking checked](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingChecked.png)
 
 ## Linking information
