@@ -170,6 +170,7 @@ In addition, in the queries page can see the external links with the predifined 
 ![Links query](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksQuery.png)
 
 ## Dataset Web
+This page shows the information about the selected dataset.
 
 ![Dataset Web](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetWeb.png)
 
