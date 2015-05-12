@@ -175,7 +175,7 @@ This page shows the information about the selected dataset.
 ![Dataset Web](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetWeb.png)
 
 ## Publication
-This process is the step to publish the dataset at the Semantic Web. Firstly, clicked in the publish button and the tool does the publication. The tool where upload the data is Datahub.
+This process is the step to publish the dataset at the Semantic Web. Firstly, clicked in the publish button and the tool does the publication. The tool where uploads the data is Datahub.
 
 ![Publication](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/Publication.png)
 
