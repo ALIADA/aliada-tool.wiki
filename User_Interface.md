@@ -106,8 +106,8 @@ This table contains the following fields:
 * profile_name: the profile name.
 * profile_type_code: the profile type code. The options are: ILS, TMS, Drupal.
 * profile_description: the profile description.
-* metadata_scheme_code: the metadata scheme code. The options are: MARC21, LIDO, Dublin Core.
-* file_type_code: the file type code. The options are: Bibliographic, Authority, Museum Resource.
+* metadata_scheme_code: the metadata scheme code. The options are: MARC21 Bibliographic, MARC21 Authority,LIDO, Dublin Core.
+* file_type_code: the file type code. The options are: Bibliographic, Authority, Museum Resource, Dublin Core.
 * file_format_code: the file format code. The option is: XML.
 * character_set_code: the character set code. The options are: MARC standard, AMICUS, Latin1.
 
@@ -194,9 +194,9 @@ This table contains the following fields:
 
 ## Table aliada.user_session
 This table contains the following fields:
-* user_name: end-user name for log in the application.
-* file_name: the file name to saving in the application.
-* datafile: the location of the file.
+* user_name: end-user name logged in the application.
+* file_name: the imported file name.
+* datafile: the folder where the imported file is located.
 * profile: the selected profile identifier.
 * template: the selected template identifier.
 * graph: the graph identifier of the selected subset.
