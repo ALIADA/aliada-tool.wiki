@@ -194,7 +194,7 @@ This table contains the following fields:
 
 ## Table aliada.user_session
 This table contains the following fields:
-* user_name: end-user name logged in the application.
+* user_name: name of the end-user logged in the application.
 * file_name: the imported file name.
 * datafile: the folder where the imported file is located.
 * profile: the selected profile identifier.
