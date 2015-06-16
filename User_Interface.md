@@ -201,3 +201,5 @@ This table contains the following fields:
 * graph: the graph identifier of the selected subset.
 * status: the status of the process.
 * job_id: the job identifier.
+* links_disc_job_id: the links discovery job identifier.
+* linked_data_server_job_id: the linked data server job identifier.
