@@ -122,8 +122,7 @@ The fields in `aliada`.`organisation` table are the following:
  * ckan_api_key: 'xxxxxx' (Key to use the RESTful API of CKAN Datahub, used in CKAN Datahub Page Creation module)
  * ckan_org_url: URL of the organization in CKAN Datahub. The value of this field will be written by the CKAN Datahub Page Creation module.
  * dataset_author: 'Aliada Consortium' (author of the generated RDF dataset with ALIADA tool)
- * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql' (full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool) 
- * aliada_tool_hostname: 'aliada.scanbit.net' (the web server name where the aliada tool UI is installed; it will  be used to allow to redirect URL requests from ALIADA tool to the SPARQL endpoint of Virtuoso. This is related to "Cross-Origin Resource Sharing" issue)
+ * isql_commands_file_dataset_creation: '/home/aliada/bin/aliada_new_dataset.sql' (full path of the ISQL commands file to create a dataset physically in Virtuoso. It will be called when the dataset is created from the admin area of the UI of ALIADA tool).
 
 This script will also create several rows in `aliada`.`t_external_dataset` table, one for each external dataset where the Links Discovery process searchs for links: Europeana, BNB, BNE, Freebase, Dbpedia, NSZL, Geonames and MARC Code Lists, Openlibray, Lobid, Viaf and LCSH. This table contains the following fields:
 * external_dataset_name: name of the external dataset (e.g.: DBPedia).
@@ -353,12 +352,12 @@ To create a dataset, the following values must be provided, which correspond to 
 When a dataset is created, the UI executes the ISQL commands file specified in `organisation`.`isql_commands_file_dataset_creation` DB field, which value is the file `aliada_new_dataset.sql` located in the [resources](https://github.com/ALIADA/aliada-tool/tree/master/aliada/aliada-user-interface/src/main/resources) folder of the UI module. This file is executed in the following way:
 
 ```
-${organisation.isql_command_path} ${organisation.store_ip}:${organisation.store_sql_port} ${organisation.sql_login} ${organisation.sql_password} ${organisation.isql_commands_file_dataset_creation} -i -u lhost=${dataset.listening_host} vhost=${dataset.virtual_host} aliada_tool_host=${organisation.aliada_tool_hostname}
+${organisation.isql_command_path} ${organisation.store_ip}:${organisation.store_sql_port} ${organisation.sql_login} ${organisation.sql_password} ${organisation.isql_commands_file_dataset_creation} -i -u lhost=${dataset.listening_host} vhost=${dataset.virtual_host}
 ```
 
 E.g.:
 ```
-/home/virtuoso/bin/isql localhost:1111 dba dba /home/aliada/bin/aliada_new_dataset.sql -i -u lhost=:8892 vhost=data.artium.org aliada_tool_host=aliada.artium.org
+/home/virtuoso/bin/isql localhost:1111 dba dba /home/aliada/bin/aliada_new_dataset.sql -i -u lhost=:8892 vhost=data.artium.org
 
 ```
 To create a subset, the following values must be provided, which correspond to the following `aliada`.`subset` table fields:
