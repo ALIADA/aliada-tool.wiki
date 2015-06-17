@@ -200,6 +200,6 @@ This table contains the following fields:
 * template: the selected template identifier.
 * graph: the graph identifier of the selected subset.
 * status: the status of the process.
-* job_id: the job identifier to recovery a rdfizer process.
+* job_id: the job identifier to recovery the rdfizer process.
 * links_disc_job_id: the links discovery job identifier to recovery the linking process.
 * linked_data_server_job_id: the linked data server job identifier to recovery the linking process.
