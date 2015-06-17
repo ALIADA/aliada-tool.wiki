@@ -6,8 +6,8 @@ This is the starting page of ALIADA. To access to the ALIADA tool it's necessary
 
 ## Log out
 Every page has the options to:
-* Jobs panel control.
 * Change the ALIADA settings.
+* Jobs panel control.
 * Access to the user manual.
 * Log out and close the session.
 
@@ -15,6 +15,7 @@ Every page has the options to:
 
 ## Job panel control
 This page has the options to: 
+* Delete all the jobs with the current session.
 * Delete the not finished jobs with the current session.
 * Choose one job to finish the process with the current session.
 
@@ -92,9 +93,6 @@ To edit a user the ALIADA user must select a user from the list and then click t
 To delete a user the ALIADA user must select a user from the list and click the delete button. The user can´t delete the current user in the session.
 
 ### Datasets and subsets management
-This page is the tab where the user can manage the tool's datasets and subsets.
-
-![Datasets tab](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/DatasetsTab.png)
 
 #### Datasets management
 
@@ -168,10 +166,6 @@ Once the necessary template, dataset and subset are selected, the user can click
 
 ![Conversion a file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
 
-After, that it will show a check button, to check the status of the conversion.
-
-![Conversion checked](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionChecked.png)
-
 In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next button will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
 
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
@@ -204,14 +198,10 @@ When this two processes finish you can done the previous options:
 
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
-## Linking validation
+## Linking validation (Ambiguous links and all the links)
 This page shows the generated links by the selected external datasets where the user can delete one by one.
 
 ![Links validation](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksValidation.png)
-
-In addition, in the queries page can see the external links with the predifined query.
-
-![Links query](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linksQuery.png)
 
 ## Dataset Web
 This page shows the information about the selected dataset.
