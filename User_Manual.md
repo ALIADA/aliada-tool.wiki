@@ -82,6 +82,7 @@ This page allows to manage the users: adding, editing or deleting them.
 The types of users are:
 - Advanced : It allows to link him with the datasets he decides on the list of those I select datasets are stored in the database for general users.
 - Basic: This role does not allow linking to the datasets chosen by the user.
+
 Then there are the roles of each user who is user information. The roles of users are:
 - Administrator
 - Administrative Officer
