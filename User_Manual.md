@@ -80,6 +80,8 @@ To delete a template the user must select a template from the list and click the
 ### Users' page
 This page allows to manage the users: adding, editing or deleting them.
 
+![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersConfiguration.png)
+
 The types of users are:
 - Advanced : It allows to link him with the datasets he decides on the list of those. The selected datasets are stored in the database for basic users. 
 - Basic: This role does not allow linking to the datasets chosen by the user (only with the selected by any advanced user previously).
@@ -94,8 +96,6 @@ Then there are the roles of each user who is information. The roles of users are
 - Cataloguer
 - Supervisor
 - Library Director
-
-![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersConfiguration.png)
 
 #### Add User
 To create a new user the ALIADA user must click the add button first to display the form and then, complete it with the correct values, among them a valid e-mail. Finally, it has to click the add button. If any value is wrong it will display an error message.
