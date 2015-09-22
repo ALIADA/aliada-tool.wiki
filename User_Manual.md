@@ -6,8 +6,8 @@ This is the starting page of ALIADA. To access to the ALIADA tool it's necessary
 
 ## Log out
 Every page has the options to:
-* Change the ALIADA settings.
 * Change the language.
+* Change the ALIADA settings.
 * Jobs panel control.
 * Access to the user manual.
 * Log out and close the session.
