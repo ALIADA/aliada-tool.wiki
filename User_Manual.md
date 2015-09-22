@@ -79,11 +79,12 @@ To delete a template the user must select a template from the list and click the
 
 ### Users' page
 This page allows to manage the users: adding, editing or deleting them.
-The types of users are:
-- Advanced : It allows to link him with the datasets he decides on the list of those I select datasets are stored in the database for general users.
-- Basic: This role does not allow linking to the datasets chosen by the user.
 
-Then there are the roles of each user who is user information. The roles of users are:
+The types of users are:
+- Advanced : It allows to link him with the datasets he decides on the list of those. The selected datasets are stored in the database for basic users. 
+- Basic: This role does not allow linking to the datasets chosen by the user (only with the selected by any advanced user previously).
+
+Then there are the roles of each user who is information. The roles of users are:
 - Administrator
 - Administrative Officer
 - Programmer
