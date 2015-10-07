@@ -38,7 +38,7 @@ The input data must be available on a file, and that file needs to be checked in
 In addition, once invoked (with an identifier), the _newJob_ service will look for a database row in _rdfizer_job_instances_ table. That row is supposed to contain all information needed for a proper  translation.   
 
 ### Records count
-The incoming stream needs to be "sized". This is not strictly important for the conversion itself but for monitoring, in order to communicate and understand the progress percentage of the overall job.
+The incoming stream needs to be "sized". This is not strictly important for the conversion itself but for monitoring, in order to communicate and understand the progress percentage of the overall job. So this is the first important phase of the conversion process. Without this information, the RDFizer cannot know the progression of the overall job and therefore it is not able to understand when a conversion has been completed. 
 
 ### RDF Validation
 Although the Semantic Web follows the AAA principle (Anyone can say Anything on Any topic), the module offers a complementary validation service, that checks a formal adherence to the ALIADA ontology of the produced triples. In case one ore more violations are raised, the job is stopped and the validation messages are stored within the job definition. In this way, a requestor can see and analyze those messages using the getJob REST service (described below).     
