@@ -51,7 +51,7 @@ As briefly explained, this step, valid only for MARCML records, detects the FRBR
 The entity detection rules can be found within the ALIADA configuration files. Each entity has been associated with one or more "extractors" that are in charge to select values from the bibliografic record and use them for identifying that entity. Keep in mind that if, at the end of this process, for a given record,  it hasn't been possible to detect at least one entity of the first FRBR group, the record will be discarded. This event is printed out in the RDFizer log file.
 
 ### Conversion 
-By means of a conversion template, associated to a given record by the engine, the conversion happens. The output of this step is a set of RDF triples in N3 format. 
+By means of a conversion template, associated to a given record by the engine, the conversion happens. The output of this step is a set of RDF triples in N3 format. ALIADA uses Apache Velocity as a templating language for creating conversion templates; it is easy, fast and it allowed us to create a kind of internal DSL; that would make possible an easy extension of the overall templating engine (if for example, you may want to manage different MARC dialects). 
 
 ### NER
 As part of the conversion process, we integrated (in release 2.0) a Named Entities Extractor, which detects a set of entities from the unstructured fields of the input records (e.g. a note field on a MARC record). The extracted information (i.e. entities) are then converted in RDF following the ALIADA ontology. This is just an example:
