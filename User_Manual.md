@@ -189,7 +189,7 @@ In case this button is clicked the conversion information is displayed. When the
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
 
 ## Query page
-This pages gives the option to make queries to virtuoso and see the data that has been generated.
+This page gives the option to make queries to virtuoso and see the data that has been generated.
 
 ![Queries](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/queries.png)
 
@@ -208,11 +208,11 @@ This page shows the information of the discovery process (on the right side) and
 ![Linking information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingInfo.png)
 
 When this two processes finish you can done the previous options:
-* the button links validation is enable to show the generated links by the selected external datasets.
-* the button queries is also enable to make queries to virtuoso.
-* the button Dataset Web is enable to show the dataset web page.
-* the button add another file is enable to return to the import page and select another file to process.
-* the button publish is enable to do the dataset publication.
+* "Links validation" button is enabled to show the generated links by the selected external datasets.
+* "Queries" button is also enabled to make queries to virtuoso.
+* "Dataset Web" button is enabled to show the dataset web page.
+* "Add another file" button is enabled to return to the import page and select another file to process.
+* "Publish" button is enabled to do the dataset publication.
 
 ![Linking information status finished](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/linkingStatusFinished.png)
 
