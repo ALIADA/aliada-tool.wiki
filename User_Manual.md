@@ -27,12 +27,12 @@ This page has the options to:
 ![Settings Tabbed Panel](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/SettingsTabbedPanel.png)
 
 ### Institution configuration
-This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, it has to click the edit button to take effect this changes. If the changes has been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page.
+This page shows some information about the institution and gives the option to change some of them as the logo or the URL of the catalogue. When the user has made the changes, he has to click the “Save” button for these changes to take effect. If the changes have been applied well, it will display a changes apply message, otherwise it will show an error message. At the bottom, it’s the users’ button to access to the users' page and a next button to advance to the file importation page.
 
 ![Institution configuration](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/institutionConfiguration.png)
 
 ### Profiles management
-This page functionality is very similar to the users' page, it allows to add, see, edit and delete profiles. These profiles will be used in the file importation.
+This page functionality is very similar to the users' one; it allows adding, seeing, editing and deleting profiles. These profiles will be used in the file importation.
 
 ![Profiles](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesConfiguration.png)
 
@@ -78,12 +78,12 @@ To edit a template the user must select a template from the list and then click 
 To delete a template the user must select a template from the list and click the delete button. The user can´t delete the predefined templates.
 
 ### Users' page
-This page allows to manage the users: adding, editing or deleting them.
+This page allows managing the users: adding, editing or deleting them.
 
 ![Users](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/usersConfiguration.png)
 
 The types of users are:
-- Advanced : It allows to link him with the datasets he decides on the list of those. The selected datasets are stored in the database for basic users. 
+- Advanced : It allows linking with the datasets he decides on the list of those. The selected datasets are stored in the database for basic users. 
 - Basic: This role does not allow linking to the datasets chosen by the user (only with the selected by any advanced user previously).
 
 Then there are the roles of each user who is information. The roles of users are:
@@ -179,12 +179,12 @@ This page imports and validates files that will be used in the process. These fi
 ![Import a file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/import.png)
 
 ## Conversion to RDF
-This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. Also, the user has to select the dataset and subset where the data is going to store, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he want to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
+This page does the conversion to RDF of the records of the imported file. This conversion can be different depending on the template selected. Also, the user has to select the dataset and subset where the data is going to be stored, there is an option to clean the graph and remove all the data that is stored there previously. For that, the user has to select the graph that he wants to clean and click the clean button, after the user has to confirm the action and then it will appear a message telling that the graph has been cleared.
 Once the necessary template, dataset and subset are selected, the user can click the RDF-ize button to start the conversion.
 
 ![Conversion a file](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversion.png)
 
-In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next button will be enabled. The first one, allows the user to go to the query page and the second one advance to the linking page.
+In case this button is clicked the conversion information is displayed. When the conversion is finished the query and the next button will be enabled. The former allows the user to go to the query page and the latter to go to the linking page.
 
 ![Conversion information](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/conversionInfo.png)
 
