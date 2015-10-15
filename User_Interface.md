@@ -81,6 +81,7 @@ This table contains the following fields:
 * sparql_endpoint_password: SPARQL endpoint password. The value of this field will be the "SPARQL-AUTH PASSWORD" specified in [Step 1: Install and configure Open Link Virtuoso](Installation_Guide#step-1-install-and-configure-open-link-virtuoso).
 * public_sparql_endpoint_uri: public SPARQL endpoint URI. The value of this field will be: http:// + `dataset`.`virtual_host` + “/sparql”.
 * dataset_author: the author of the dataset.
+* dataset_author_email: the e-mail of the author of the dataset.
 * ckan_dataset_name: dataset name in CKAN datahub. It cannot contain neither upper-case characters nor spaces. E.g.: datos-artium-org
 * dataset_long_desc: dataset long description to be used in CKAN datahub.
 * dataset_source_url: URL of the data source from where the dataset has been generated.
