@@ -140,7 +140,8 @@ This table contains the following fields:
 ## Table aliada.t_external_dataset
 This table contains the following fields:
 * external_dataset_code: the external dataset identifier.
-* external_dataset_name: the external dataset name (e.g.: DBPedia).
+* external_dataset_name: the external dataset name (e.g.: DBPedia, BNE).
+* external_dataset_name_ckan: the external dataset name in CKAN Datahub (e.g.: dbpedia, datos-bne-es).
 * external_dataset_description: the external dataset description (e.g.: Linked Data version of Wikipedia).
 * external_dataset_homepage: the external dataset homepage (e.g.: http://dbpedia.org).
 * external_dataset_linkingfile: template file to create the SILK configuration file (e.g.: /home/aliada/links-discovery/config/silk/aliada_dbpedia_config.xml).
