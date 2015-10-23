@@ -39,6 +39,10 @@ where `VIRTUOSO_DIRS_ALLOWED` will be a folder name included in the `DirsAllowed
       --------------------------------
       DB.DBA.USER_CREATE ("SPARQL-AUTH USERNAME", "SPARQL-AUTH PASSWORD", vector('SQL_ENABLE', 1, 'DAV_ENABLE', 1));
       GRANT SPARQL_UPDATE TO "SPARQL-AUTH USERNAME";
+      --------------------------------
+      --Add resource Type (mime type) for downloading correctly the generated triples from CKAN Datahub
+      --------------------------------
+      INSERT INTO WS.WS.SYS_DAV_RES_TYPES (T_EXT, T_TYPE) VALUES ('gz', 'application/x-ntriples');
 
 
 The "aliada-ontology.owl" file contains ALIADA ontology.
