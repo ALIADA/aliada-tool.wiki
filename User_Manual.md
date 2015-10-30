@@ -60,7 +60,7 @@ This pages functionality is very similar to the profile management it allows to 
 ![Templates](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesConfiguration.png)
 
 #### Add template
-To add a template the user must click the add button to display the form and then fill the gaps, select the fields that he wants to take into account and click the add button.
+To add a template the user must click the add button to display the form and then fill the gaps, select the fields sorted by entities that he wants to take into account and click the add button.
 
 ![Add a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesAdd.png)
 
