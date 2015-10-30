@@ -25,6 +25,8 @@ In this module, the end-user configures the different settings to work with ALIA
 * Table `aliada`.`t_user_type`. This table is used for saving the user types.
 * Table `aliada`.`t_xml_tag_type`. This table is used for saving the xml tag types.
 * Table `aliada`.`user_session`. This table is used for saving the users' jobs. This table is managed from the UI module.
+* Table `aliada`.`t_language`. This table is used fo saving the available languages.
+* Table `aliada`.`t_template_entity`. This table is used for saving the entities of the templates.
 
 ## Table aliada.user
 This table contains the following fields:
@@ -124,7 +126,9 @@ This table contains the following fields:
 * xml_tag_id: the xml tag identifier.
 * xml_tag_mandatory: if the xml tag is mandatory or not.
 * xml_tag_description: the xml tag description.
+* template_entity_code: the entity type code. The options are differents depending on the xml_tag_type_code.
 * xml_tag_type_code: the xml tag type code. The options are: MARC21 Bibliographic, MARC21 Authority, LIDO, DC.
+* language: the current language.
 
 ## Table aliada.template_xml_tag 
 This table contains the following fields:
@@ -136,6 +140,7 @@ This table contains the following fields:
 * character_set_code: the character set identifier.
 * character_set_name: the character set name.
 * character_set_description: the character set description.
+* language: the current language.
 
 ## Table aliada.t_external_dataset
 This table contains the following fields:
@@ -148,12 +153,14 @@ This table contains the following fields:
 * external_dataset_linkingnumthreads:  number of threads to configure the SILK process for searching links in the corresponding external dataset.
 * external_dataset_linkingreloadtarget: flag indicating whether the external dataset should be reloaded or not. It will be 0 by default, as the external dataset won´t change that much and it takes long to load it. It is enough to set this flag on once a year or so.
 * external_dataset_linkingreloadsource: flag indicating whether the ALIADA dataset should be reloaded or not. It will be 1 by default, as the imported dataset with ALIADA tool may change.
+* language: the current language.
 
 ## Table aliada.t_file_format
 This table contains the following fields:
 * file_format_code: the file format identifier.
 * file_format_name: the file format name.
 * file_format_description: the file format description.
+* language: the current language.
 
 ## Table aliada.t_file_type
 This table contains the following fields:
@@ -161,6 +168,7 @@ This table contains the following fields:
 * file_type_name: the file type name.
 * file_type_description: the file type description.
 * file_type_conversion_file: the file type conversion file for the input validation.
+* language: the current language.
 
 ## Table aliada.t_metadata_scheme
 This table contains the following fields:
@@ -168,30 +176,35 @@ This table contains the following fields:
 * metadata_name: the metadata scheme name.
 * metadata_description: the metadata scheme description.
 * metadata_conversion_file: the metadata scheme conversion file for the input validation.
+* language: the current language.
 
 ## Table aliada.t_profile_type
 This table contains the following fields:
 * profile_code: the profile identifier.
 * profile_name: the profile name.
 * profile_description: the profile description.
+* language: the current language.
 
 ## Table aliada.t_user_role
 This table contains the following fields:
 * user_role_code: the user role identifier.
 * user_role: the user role name.
 * user_role_descprition: the user role description.
+* language: the current language.
 
 ## Table aliada.t_user_type
 This table contains the following fields:
 * user_type_code: the user type identifier.
 * user_type: the user type name.
 * user_type_description: the user type description.
+* language: the current language.
 
 ## Table aliada.t_xml_tag_type
 This table contains the following fields:
 * xml_tag_type_code: the xml tag type identifier.
 * xml_tag_type_name: the xml tag type name.
 * xml_tag_type_description: the xml tag type description.
+* language: the current language.
 
 ## Table aliada.user_session
 This table contains the following fields:
@@ -205,3 +218,20 @@ This table contains the following fields:
 * job_id: the job identifier to recovery the rdfizer process.
 * links_disc_job_id: the links discovery job identifier to recovery the linking process.
 * linked_data_server_job_id: the linked data server job identifier to recovery the linking process.
+
+## Table aliada.t_template_entity
+This table contains the following fields:
+* template_entity_code: The entity identifier.
+* template_entity_name: The entity name.
+* template_entity_description: The entity description.
+* xml_tag_type_code: The xml tag type identifier.
+* language: the current language.
+
+## Table aliada.t_language
+This table contains the following fields:
+* language_code: The language code.
+* lang_code: Another language code.
+* lang_country: The language country.
+* language_name: The language name.
+* language_description: the language description.
+* language: the language identifier.
