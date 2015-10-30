@@ -20,5 +20,10 @@
 * [CKAN Datahub Page Creation] (CKAN_Datahub_Page_Creation)
 
 #### [Release Notes](Release_Notes)
+* [Release Notes 1.0] (Release_Notes1)
+* [Release Notes 2.0] (Release_Notes2)
+* [Release Notes 2.1] (Release_Notes_Final)
+
+
 #### [RoadMap](RoadMap)
 #### [Links](Links)
