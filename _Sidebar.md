@@ -18,6 +18,6 @@
 * [Links Discovery] (Links_Discovery)
 * [Linked Data Server] (Linked_Data_server)
 * [CKAN Datahub Page Creation] (CKAN_Datahub_Page_Creation)
-
+#### [Release Notes](Release_Notes)
 #### [RoadMap](RoadMap)
 #### [Links](Links)
