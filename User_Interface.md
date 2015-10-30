@@ -25,8 +25,8 @@ In this module, the end-user configures the different settings to work with ALIA
 * Table `aliada`.`t_user_type`. This table is used for saving the user types.
 * Table `aliada`.`t_xml_tag_type`. This table is used for saving the xml tag types.
 * Table `aliada`.`user_session`. This table is used for saving the users' jobs. This table is managed from the UI module.
-* Table `aliada`.`t_language`. This table is used fo saving the available languages.
 * Table `aliada`.`t_template_entity`. This table is used for saving the entities of the templates.
+* Table `aliada`.`t_language`. This table is used fo saving the available languages.
 
 ## Table aliada.user
 This table contains the following fields:
