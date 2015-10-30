@@ -47,7 +47,7 @@ This option lets you view the information of the selected profile without enabli
 ![See a new profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesSee.png)
 
 #### Edit profile
-To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button. The user can´t edit the predefined profiles.
+To edit a profile the user must select a profile from the list and then click the edit button. After that the user must do the changes and click the edit button.
 
 ![Edit a profile](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/profilesEdit.png)
 
@@ -70,7 +70,7 @@ This option lets you view the information of the selected template without enabl
 ![See a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesSee.png)
 
 #### Edit template
-To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button. The user can´t edit the predefined templates.
+To edit a template the user must select a template from the list and then click the edit button. After that the user must do the changes and click the edit button.
 
 ![Edit a template](https://github.com/ALIADA/aliada-tool/blob/master/aliada/src/site/screenshots/templatesEdit.png)
 
