@@ -27,9 +27,9 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 * Check the links for all the selected external datasets.
 * Workflow of dataset publication. 
 * Translation of **DublinCore XML** and **MARC XML Authorities**.
-* NER (Named Entity Recognition) for some text free elements of the MARC and LIDO records.
+* **NER (Named Entity Recognition)** for some text free elements of the MARC and LIDO records.
 * Validation of RDF dataset consistency.
-* Ad-hoc linking to some of the listed external datasets , which do not provide a SPARQL endpoint: VIAF, LOBID, Open Library and Library of Congress Subject Headings.
+* **Ad-hoc linking** to some of the listed external datasets , which do not provide a SPARQL endpoint: **VIAF**, **LOBID**, **Open Library** and **Library of Congress Subject Headings**.
 * Show links validation (Ambiguous links and all the links).
 * **Links disambiguation**: the end user can decide which discovered links are acceptable and which ones are rejected.
 * Additional URI de-referencing and a web page for the generated dataset.
