@@ -1,5 +1,9 @@
 # Release notes – 2nd Release
 
+## FIXED BUGS
+## NEW FEATURES
+## DATA MODEL CHANGES
+
 * DB tables new structure
 * Multilanguage (hungarian and italian)
 * Task management
