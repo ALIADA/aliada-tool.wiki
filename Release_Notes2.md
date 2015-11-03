@@ -1,7 +1,7 @@
 # Release notes – 2nd Release
 
 * DB tables new structure
-* Multilanguage
+* Multilanguage (hungarian and italian)
 * Task management
 * Logo organization view
 * Administration settings with tabs
@@ -21,3 +21,10 @@
 * Workflow of dataset publication
 * All the new css
 * Update the wiki
+* Translation of DublinCore XML and MARC XML Authorities
+* Validation of RDF dataset consistency
+* Ad-hoc linking to some of the listed external datasets , which do not provide a SPARQL endpoint: VIAF, LOBID, Open Library and Library of Congress Subject Headings
+* Links disambiguation: the end user can decide which discovered links are acceptable and which ones are rejected.
+* Additional URI de-referencing and a web page for the generated dataset.
+* Publication in CKAN of the created linked dataset.
+* Offer the possibility to update the linked datasets published 
