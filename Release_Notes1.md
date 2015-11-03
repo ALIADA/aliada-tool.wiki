@@ -26,7 +26,7 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 * Files **validation**.
 * RDF-izer of **MARCXML (Bibliographic records)** and **LIDO**.
 * Use of graphical elements to display the status of the different processes while they are running.
-* Linking to following datasets: **Europeana**, **BNB**, **BNE**, **Freebase**, **Dbpedia**, **NSZL**, **Geonames **and **MARC Code Lists**.
+* Linking to following datasets: **Europeana**, **BNB**, **BNE**, **Freebase**, **Dbpedia**, **NSZL**, **Geonames** and **MARC Code Lists**.
 * Linked data server creation over **Virtuoso triple store** + **SPARQL endpoint** + **dereferencing URIs**.
 * Linked dataset validation: through a number of SPARQL queries.
 
