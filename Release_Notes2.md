@@ -22,6 +22,7 @@
 * All the new css
 * Update the wiki
 * Translation of DublinCore XML and MARC XML Authorities
+* NER (Named Entity Recognition) for some text free elements of the MARC and LIDO records
 * Validation of RDF dataset consistency
 * Ad-hoc linking to some of the listed external datasets , which do not provide a SPARQL endpoint: VIAF, LOBID, Open Library and Library of Congress Subject Headings
 * Links disambiguation: the end user can decide which discovered links are acceptable and which ones are rejected.
