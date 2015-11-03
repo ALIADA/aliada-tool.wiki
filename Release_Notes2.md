@@ -17,23 +17,23 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 
 ## NEW FEATURES
 
-* User interface in Hungarian and Italian.
+* User interface in **Hungarian **and **Italian**.
 * Tool settings UI with tabs.
 * Datasets and subsets settings.
 * Reload external datasets settings.
 * Select a dataset and a subset for the conversion process.
-* Clean the graph and the links graph from the subset.
+* **Clean** the graph and the links graph from the subset.
 * Link with the **selected** external datasets UI.
 * Check the links for all the selected external datasets.
 * Workflow of dataset publication. 
-* Translation of DublinCore XML and MARC XML Authorities.
+* Translation of **DublinCore XML** and **MARC XML Authorities**.
 * NER (Named Entity Recognition) for some text free elements of the MARC and LIDO records.
 * Validation of RDF dataset consistency.
 * Ad-hoc linking to some of the listed external datasets , which do not provide a SPARQL endpoint: VIAF, LOBID, Open Library and Library of Congress Subject Headings.
 * Show links validation (Ambiguous links and all the links).
-* Links disambiguation: the end user can decide which discovered links are acceptable and which ones are rejected.
+* **Links disambiguation**: the end user can decide which discovered links are acceptable and which ones are rejected.
 * Additional URI de-referencing and a web page for the generated dataset.
-* Publication in CKAN of the created linked dataset.
+* Publication in **CKAN** of the created linked dataset.
 * Offer the possibility to update the linked datasets published.
 
 ## DATA MODEL CHANGES
