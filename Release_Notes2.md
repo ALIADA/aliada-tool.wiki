@@ -38,5 +38,5 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 
 ## DATA MODEL CHANGES
 
-* DB tables new structure
+* DB tables new structure.
 
