@@ -1,8 +1,20 @@
 # Release notes – 2nd Release
 
+The second prototype of ALIADA was finished in June. A set of usability tests were performed by the museums, librarians and IT developers from the partners in the Consortium. The partners responsible for that monitoring assessed the results and provided the requirements for the second release. Therefore, technical also added minor bugs and urgent improvement to the workflow before launching the second release of ALIADA.
+
+Here are the main fixed bugs, workflow improvements and data model changes included in ALIADA v.2.0.
+
 ## FIXED BUGS
+
+* 
+
 ## NEW FEATURES
+
+* 
+
 ## DATA MODEL CHANGES
+
+* 
 
 * DB tables new structure
 * Multilanguage (hungarian and italian)
