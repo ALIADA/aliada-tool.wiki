@@ -1,5 +1,9 @@
 # Release notes – Final Release
 
+## FIXED BUGS
+## NEW FEATURES
+## DATA MODEL CHANGES
+
 * Update DB tables
 * Add Datatables, that is a plug-in for the jQuery Javascript library, to check the links
 * Update ambiguous translations with Adam Horvath
