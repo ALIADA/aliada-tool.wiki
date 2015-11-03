@@ -8,3 +8,5 @@
 * Improve the templates group by entities
 * Add the author of the dataset and email to improve the process of publication in the CKAN
 * Update the wiki
+* Changed some of the URI dereferencing rules, such as that when accessing for example to the resource: http://data.szepmuveszeti.hu/id/collections/museum/E18_Physical_Thing/szepmuveszeti.hu_object_29, the URI remains in the Browser URL input box, and not the URI of the web service that implements the translation of RDF into HTML format.
+
