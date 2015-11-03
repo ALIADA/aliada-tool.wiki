@@ -17,7 +17,7 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 
 ## NEW FEATURES
 
-* User interface in **Hungarian ** and **Italian**.
+* User interface in **Hungarian** and **Italian**.
 * Tool settings UI with tabs.
 * Datasets and subsets settings.
 * Reload external datasets settings.
