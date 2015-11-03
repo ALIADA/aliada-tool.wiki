@@ -7,7 +7,7 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 ## FIXED BUGS 
 
 * Don´t allow to delete the current user.
-* Passwords are now encrypted for greater security.
+* Passwords are now **encrypted** for greater security.
 * When RDF conversion started, it was not possible to view the select to change the profile or the graph.
 * Disable some navigation buttons when they are not allowed and highlight the most important ones in each screen.
 * Don´t allow to change the path in the server. 
@@ -18,16 +18,16 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 * Allow user to select the graph or dataset to wich generated triples will be added.
 * Allow to clean the graphs of the user´s institution.
 * AJAX call to gather the information about the status of the RDF conversion, linking and URI creation processes.
-* User interface in Spanish and English.
+* User interface in **Spanish** and **English**.
 * Users can select their institution.
 * A 'breadcrumb' trail has been added to the screens.
 * New options to close session and access to the user manual.
 * Allow to view profiles and templates without editing them.
-* Files validation.
-* RDF-izer of MARCXML (Bibliographic records) and LIDO.
+* Files **validation**.
+* RDF-izer of **MARCXML (Bibliographic records)** and **LIDO**.
 * Use of graphical elements to display the status of the different processes while they are running.
-* Linking to following datasets: Europeana, BNB, BNE, Freebase, Dbpedia, NSZL, Geonames and MARC Code Lists.
-* Linked data server creation over Virtuoso triple store + SPARQL endpoint + dereferencing URIs.
+* Linking to following datasets: **Europeana**, **BNB**, **BNE**, **Freebase**, **Dbpedia**, **NSZL**, **Geonames **and **MARC Code Lists**.
+* Linked data server creation over **Virtuoso triple store** + **SPARQL endpoint** + **dereferencing URIs**.
 * Linked dataset validation: through a number of SPARQL queries.
 
 ## DATA MODEL CHANGES
