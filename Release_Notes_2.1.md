@@ -1,6 +1,6 @@
 # Release notes – Final Release
 
-The final prototype of ALIADA was finished in October. A webinar and a workshop were performed by the community from the partners in the Consortium. The partners responsible for that monitoring assessed the results and provided the requirements for the final release. Therefore, thecnical partners added minor bugs and urgent improvements to the workflow before launching the final release of ALIADA.
+The final prototype of ALIADA was finished in October. A webinar and a workshop were performed by the community from the partners in the Consortium. The partners responsible for that monitoring assessed the results and provided the requirements for the final release. Therefore, technical partners added minor bugs and urgent improvements to the workflow before launching the final release of ALIADA.
 
 Here are the main fixed bugs, workflow improvements and data model changes included in _ALIADA v.2.1_.
 
