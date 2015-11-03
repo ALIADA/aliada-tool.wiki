@@ -145,7 +145,7 @@ Status Code | HTTP Label | Description
 500 |Internal Server Error | This is a general not-well-unknown and catch-all error. System administator can check the log file in order to see exactly what happened. Most probably the client is not supposed to retry the request since this is a permanent failure. 
 
 In case of 200 OK the job data can be returned, depending on the client accept header, in JSON or XML format. System defaults to XML. This is an example of a response 
-```
+```xml
     <job>
         <id>1</id>
         <completed>false</completed>
