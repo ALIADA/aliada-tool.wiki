@@ -20,5 +20,5 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 
 ## DATA MODEL CHANGES
 
-* Update DB tables
+* Update DB tables.
 
