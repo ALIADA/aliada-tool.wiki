@@ -9,7 +9,7 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 * Show the instituion logo and check the upload image went well.
 * Some data can´t delete, like profiles, templates...
 * Remove RDFizer validation UI.
-* Upload files management.
+* **Upload files** management.
 * A correct workflow with any file.
 * Workflow for adding another file.
 * Workflow for recovery any session file.
