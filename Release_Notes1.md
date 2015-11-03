@@ -1,12 +1,10 @@
 # Release notes – 1st Release
 
+* User interface in Spanish and English
 * Login
 * Settings
 * Importation – Validation
-* RDFizer
-* Queries RDF triple store (predefines)
-* Linking and creation URIs
-* Queries links (predefines)
-* Navigate the htmls (json, turtle)
-* Virtuoso: triple store – Real SPARQL queries
-* Show dataset with a graphic representation like Pubby
+* RDF-izer of MARCXML (Bibliographic records) and LIDO
+* Linking to following datasets: Europeana, BNB, BNE, Freebase, Dbpedia, NSZL, Geonames and MARC Code Lists
+* Linked data server creation over Virtuoso triple store + SPARQL endpoint + dereferencing URIs
+* Linked dataset validation: through a number of SPARQL queries
