@@ -2,7 +2,7 @@
 
 The second prototype of ALIADA was finished in June. A set of usability tests were performed by the museums, librarians and IT developers from the partners in the Consortium. The partners responsible for that monitoring assessed the results and provided the requirements for the second release. Therefore, technical also added minor bugs and urgent improvement to the workflow before launching the second release of ALIADA.
 
-Here are the main fixed bugs, workflow improvements and data model changes included in ALIADA v.2.0.
+Here are the main fixed bugs, workflow improvements and data model changes included in _ALIADA v.2.0_.
 
 ## FIXED BUGS
 
@@ -32,7 +32,7 @@ Here are the main fixed bugs, workflow improvements and data model changes inclu
 * **Ad-hoc linking** to some of the listed external datasets , which do not provide a SPARQL endpoint: **VIAF**, **LOBID**, **Open Library** and **Library of Congress Subject Headings**.
 * Show links validation (Ambiguous links and all the links).
 * **Links disambiguation**: the end user can decide which discovered links are acceptable and which ones are rejected.
-* Additional URI de-referencing and a web page for the generated dataset.
+* Additional URI de-referencing and a web page for the generated **dataset**.
 * Publication in **CKAN** of the created linked dataset.
 * Offer the possibility to update the linked datasets published.
 
